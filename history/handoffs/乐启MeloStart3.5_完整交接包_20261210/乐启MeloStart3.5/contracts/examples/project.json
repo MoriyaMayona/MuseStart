@@ -1,0 +1,246 @@
+{
+  "kind": "Project",
+  "data": {
+    "id": "project-1",
+    "schemaVersion": 1,
+    "revision": 1,
+    "title": "Synthetic contract fixture",
+    "createdAt": "2026-12-08T01:00:00Z",
+    "updatedAt": "2026-12-08T01:00:00Z",
+    "sections": {
+      "section-A": {
+        "id": "section-A",
+        "name": "A",
+        "settings": {
+          "bpm": 90,
+          "meter": "4/4",
+          "tonic": 0,
+          "scaleId": "major",
+          "styleId": "pop",
+          "chordPatternId": "legacy",
+          "melodyInstrument": {
+            "id": "synthetic-piano",
+            "version": "fixture-1",
+            "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "chordInstrument": {
+            "id": "synthetic-piano",
+            "version": "fixture-1",
+            "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "drumKit": {
+            "id": "synthetic-piano",
+            "version": "fixture-1",
+            "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "preset": {
+            "id": "synthetic-piano",
+            "version": "fixture-1",
+            "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+          }
+        },
+        "plannedBars": 1,
+        "lengthBeats": 4,
+        "tracks": {
+          "melody": {
+            "baseLayerId": "melody-base",
+            "selectedLayerId": "melody-base",
+            "layers": [
+              {
+                "id": "melody-base",
+                "name": "基础层",
+                "muted": false,
+                "gain": 1,
+                "activeTakeId": "take-1",
+                "takeIds": [
+                  "take-1"
+                ]
+              }
+            ]
+          },
+          "drums": {
+            "baseLayerId": "drums-base",
+            "selectedLayerId": "drums-base",
+            "layers": [
+              {
+                "id": "drums-base",
+                "name": "基础层",
+                "muted": false,
+                "gain": 1,
+                "activeTakeId": null,
+                "takeIds": []
+              }
+            ]
+          },
+          "chords": {
+            "baseLayerId": "chords-base",
+            "selectedLayerId": "chords-base",
+            "layers": [
+              {
+                "id": "chords-base",
+                "name": "基础层",
+                "muted": false,
+                "gain": 1,
+                "activeTakeId": null,
+                "takeIds": []
+              }
+            ]
+          }
+        }
+      }
+    },
+    "takes": {
+      "take-1": {
+        "id": "take-1",
+        "sectionId": "section-A",
+        "track": "melody",
+        "layerId": "melody-base",
+        "parentTakeId": null,
+        "operationId": "op-1",
+        "createdAt": "2026-12-08T01:00:00Z",
+        "status": "complete",
+        "stopReason": "recordKey",
+        "range": {
+          "start": 0,
+          "end": 4
+        },
+        "initialSnapshot": {
+          "settings": {
+            "bpm": 90,
+            "meter": "4/4",
+            "tonic": 0,
+            "scaleId": "major",
+            "styleId": "pop",
+            "chordPatternId": "legacy",
+            "melodyInstrument": {
+              "id": "synthetic-piano",
+              "version": "fixture-1",
+              "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+            },
+            "chordInstrument": {
+              "id": "synthetic-piano",
+              "version": "fixture-1",
+              "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+            },
+            "drumKit": {
+              "id": "synthetic-piano",
+              "version": "fixture-1",
+              "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+            },
+            "preset": {
+              "id": "synthetic-piano",
+              "version": "fixture-1",
+              "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+            }
+          },
+          "drumBits": "00000000000000000000000000000000",
+          "drumsEnabled": false,
+          "activeChord": null,
+          "heldNotes": [],
+          "trackGains": {
+            "melody": 1,
+            "drums": 1,
+            "chords": 1
+          }
+        },
+        "events": [
+          {
+            "id": "e1",
+            "position": 0,
+            "sequence": 1,
+            "value": {
+              "kind": "note",
+              "noteId": "note-1",
+              "midi": 60,
+              "duration": 1,
+              "velocity": 0.8,
+              "instrument": {
+                "id": "synthetic-piano",
+                "version": "fixture-1",
+                "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+              }
+            }
+          }
+        ],
+        "renderEvents": [],
+        "renderer": {
+          "id": "fixture",
+          "version": "1",
+          "sampleRate": 48000
+        },
+        "captureId": "capture-1",
+        "derivedFromTakeId": null,
+        "timing": "raw",
+        "quantization": {
+          "enabled": false,
+          "gridBeats": 0.25,
+          "strength": 1,
+          "pitchCorrection": false,
+          "algorithmVersion": "quantize-1"
+        },
+        "corrections": []
+      }
+    },
+    "arrangement": [
+      {
+        "instanceId": "A-first",
+        "sectionId": "section-A",
+        "repeatCount": 1,
+        "pinnedTakes": {
+          "melody": [],
+          "drums": [],
+          "chords": []
+        }
+      }
+    ],
+    "captures": {
+      "capture-1": {
+        "id": "capture-1",
+        "audioStartMonotonicMs": 1000,
+        "onsetGraceMs": 120,
+        "stopSeconds": 1,
+        "lastCheckpointSeconds": 1,
+        "events": [
+          {
+            "relativeSeconds": -0.03,
+            "input": {
+              "deviceId": "fixture",
+              "sequence": 1,
+              "connectionEpoch": 1,
+              "receivedMonotonicMs": 970,
+              "deviceMonotonicMs": null,
+              "value": {
+                "kind": "piano",
+                "index": 0,
+                "pressed": true
+              }
+            }
+          },
+          {
+            "relativeSeconds": 0.9,
+            "input": {
+              "deviceId": "fixture",
+              "sequence": 2,
+              "connectionEpoch": 1,
+              "receivedMonotonicMs": 1900,
+              "deviceMonotonicMs": null,
+              "value": {
+                "kind": "piano",
+                "index": 0,
+                "pressed": false
+              }
+            }
+          }
+        ]
+      }
+    },
+    "assets": [
+      {
+        "id": "synthetic-piano",
+        "version": "fixture-1",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    ],
+    "lessonSource": null
+  }
+}

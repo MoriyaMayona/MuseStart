@@ -1,0 +1,9 @@
+{
+  "actualDeepSeek": true,
+  "physicalLocationToolCalled": true,
+  "manualFarthestConfirmed": true,
+  "chordOneFarEndConfirmed": true,
+  "calls": [
+    "locate_control"
+  ]
+}

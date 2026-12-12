@@ -1,0 +1,2 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {checkDrumMatrix as check} from '../../src/drum-matrix-check.ts';
+test('missing and surplus cells report correct instrument and column without changing target',()=>{const current='1'+'0'.repeat(31),target='0'.repeat(31)+'1',r=check(current,target);assert.deepEqual(r.open,[31]);assert.deepEqual(r.close,[0]);assert.ok(r.message.includes('开启：底鼓第8格'));assert.ok(r.message.includes('关闭：开镲第1格'));assert.equal(check(target,target).matches,true);assert.throws(()=>check('0',target));});

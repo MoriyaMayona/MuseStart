@@ -1,0 +1,11 @@
+{
+  "microphoneAccessed": false,
+  "audioSaved": false,
+  "sessionCreated": true,
+  "audioBytes": 160096,
+  "eventTypes": [
+    "response.output_audio.started",
+    "response.output_audio.delta",
+    "response.output_audio.done"
+  ]
+}

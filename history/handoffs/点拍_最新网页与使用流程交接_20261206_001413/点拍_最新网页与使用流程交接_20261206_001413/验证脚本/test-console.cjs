@@ -1,0 +1,15 @@
+const {chromium}=require('C:/Users/moria/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright-core');
+const assert=require('node:assert/strict'),fs=require('fs');
+(async()=>{const browser=await chromium.launch({headless:true,executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',args:['--autoplay-policy=no-user-gesture-required']});try{
+ const page=await browser.newPage({viewport:{width:1366,height:768}}),errors=[];page.on('pageerror',e=>errors.push(e.message));await page.goto('http://127.0.0.1:8791');await page.waitForFunction(()=>window.ConsolePrototype&&window.AssistantAttention);
+ await page.evaluate(()=>StudyEntry.close());assert.equal(await page.locator('#matrixGrid button').count(),32);assert.equal(await page.locator('#piano button').count(),14);assert.equal(await page.locator('#chords button').count(),8);
+ assert(await page.evaluate(()=>document.documentElement.scrollHeight<=innerHeight&&document.documentElement.scrollWidth<=innerWidth),'默认1366桌面必须一屏显示');
+ console.log('初始边界',await page.evaluate(()=>({width:innerWidth,height:innerHeight,scrollHeight:document.documentElement.scrollHeight,scrollWidth:document.documentElement.scrollWidth,side:document.querySelector('.side-surface').getBoundingClientRect().toJSON(),front:document.querySelector('.front-surface').getBoundingClientRect().toJSON()})));
+ await page.locator('[data-preset="1"]').click();assert.equal(await page.evaluate(()=>Workstation.getState().selected.drum),1);await page.locator('#matrixGrid button').nth(24).click();assert.equal(await page.evaluate(()=>Workstation.getState().selected.matrixBits[24]),'1');
+ await page.locator('#chords button').nth(3).click();assert.equal(await page.evaluate(()=>Workstation.getState().selected.chord),3);
+ await page.evaluate(()=>Workstation.operate('stop'));await page.locator('#consolePlay').click();await page.locator('#consolePlay').click();assert.equal(await page.evaluate(()=>Workstation.debug.context.state),'suspended');await page.locator('#consolePlay').click();await page.waitForFunction(()=>Workstation.debug.context.state==='running');assert.equal(await page.evaluate(()=>Workstation.debug.context.state),'running');await page.evaluate(()=>Workstation.operate('stop'));
+ await page.locator('#openDetails').click();assert.equal(await page.locator('#detailPanel').evaluate(e=>e.open),true);await page.keyboard.press('Escape');assert.equal(await page.evaluate(()=>document.activeElement.id),'openDetails');
+ fs.mkdirSync('verification',{recursive:true});await page.screenshot({path:'verification/console-1366.png',fullPage:true});
+ for(const size of [{width:1920,height:1080},{width:683,height:384},{width:390,height:844}]){await page.setViewportSize(size);await page.screenshot({path:`verification/console-${size.width}.png`,fullPage:true});console.log('视口',size,'宽度',await page.evaluate(()=>document.documentElement.scrollWidth))}
+ assert.deepEqual(errors,[]);console.log('PASS: 数量、真实鼓点/和弦操作、面板焦点恢复与页面无异常；截图待视觉检查。');
+ }finally{await browser.close()}})().catch(e=>{console.error(e);process.exitCode=1});

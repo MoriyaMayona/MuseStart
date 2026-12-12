@@ -1,0 +1,2355 @@
+{
+  "checks": [
+    {
+      "name": "十种风格、30个原鼓点、每风格3个固定进行映射和自动试听"
+    },
+    {
+      "name": "重复点击选中方案可重听；单独试听保持模式，停止清理所有声部"
+    },
+    {
+      "name": "真实离线音频：30个鼓点 × 6个鼓组，均有声音且无削波"
+    },
+    {
+      "name": "原和弦十风格 × 八种拍号实际音频渲染"
+    },
+    {
+      "name": "真实浏览器出声：drums",
+      "rms": 0.025085919885683147,
+      "peak": 0.16741882264614105,
+      "part": "drums"
+    },
+    {
+      "name": "真实浏览器出声：chords",
+      "rms": 0.011340579526105043,
+      "peak": 0.08480854332447052,
+      "part": "chords"
+    },
+    {
+      "name": "真实浏览器出声：ensemble",
+      "rms": 0.032109006979089035,
+      "peak": 0.1812867671251297,
+      "part": "ensemble"
+    },
+    {
+      "name": "一个线性总增益控制两部分、音乐为零静音；助手ducking独立且恢复"
+    },
+    {
+      "name": "循环更换鼓点、和弦、速度：等待态和下一小节应用，保留合奏"
+    },
+    {
+      "name": "12小节以上真实持续循环：统一起点与时钟，无累积漂移",
+      "bars": 13,
+      "maxError": 3.637978807091713e-12,
+      "drum": 36.07066666666667,
+      "chord": 36.07066666666667
+    },
+    {
+      "name": "停止取消待切换和任务，等待后无声音恢复"
+    },
+    {
+      "name": "完整教学：启动→风格→鼓点完整试听→和弦完整试听→合奏循环→速度和总音量→停止"
+    },
+    {
+      "name": "11条指定文字指令执行、真实状态诊断、无密钥降级"
+    },
+    {
+      "name": "1440px桌面、390px手机布局与无水平溢出"
+    },
+    {
+      "name": "测试供应商：真实录音→转写文本→同一控制接口；结束对话保留音乐"
+    },
+    {
+      "name": "测试供应商：对话动作落地与服务异常不影响基础音乐"
+    }
+  ],
+  "errors": [],
+  "limits": [
+    "未配置真实对话/STT密钥；语音链路用明确标注的测试供应商验证，不代表真实识别或API可用。",
+    "自动化不代替真人听感和真实手机触摸验收。"
+  ],
+  "drumRenders": [
+    {
+      "pattern": "pop-soft",
+      "kit": "acoustic",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.02345197170954014,
+      "peak": 0.27596214413642883
+    },
+    {
+      "pattern": "pop-soft",
+      "kit": "rock",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023446468640002233,
+      "peak": 0.20178508758544922
+    },
+    {
+      "pattern": "pop-soft",
+      "kit": "jazz",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023445838973809984,
+      "peak": 0.27634358406066895
+    },
+    {
+      "pattern": "pop-soft",
+      "kit": "electronic_808",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023448254972981846,
+      "peak": 0.1345183551311493
+    },
+    {
+      "pattern": "pop-soft",
+      "kit": "vintage_linn",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023446583323574015,
+      "peak": 0.3260616064071655
+    },
+    {
+      "pattern": "pop-soft",
+      "kit": "jazz_brush",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.0234482242839434,
+      "peak": 0.2896368205547333
+    },
+    {
+      "pattern": "pop-standard",
+      "kit": "acoustic",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.02348442989500098,
+      "peak": 0.22620294988155365
+    },
+    {
+      "pattern": "pop-standard",
+      "kit": "rock",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023489737044770122,
+      "peak": 0.1660834103822708
+    },
+    {
+      "pattern": "pop-standard",
+      "kit": "jazz",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.0234415979580775,
+      "peak": 0.26381915807724
+    },
+    {
+      "pattern": "pop-standard",
+      "kit": "electronic_808",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023449181635205773,
+      "peak": 0.1145685538649559
+    },
+    {
+      "pattern": "pop-standard",
+      "kit": "vintage_linn",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023430243462516157,
+      "peak": 0.25482288002967834
+    },
+    {
+      "pattern": "pop-standard",
+      "kit": "jazz_brush",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023354733960443453,
+      "peak": 0.2242342233657837
+    },
+    {
+      "pattern": "pop-drive",
+      "kit": "acoustic",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.02674790024273074,
+      "peak": 0.2902553677558899
+    },
+    {
+      "pattern": "pop-drive",
+      "kit": "rock",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.02671837557287594,
+      "peak": 0.216222882270813
+    },
+    {
+      "pattern": "pop-drive",
+      "kit": "jazz",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.026750453848810845,
+      "peak": 0.29378533363342285
+    },
+    {
+      "pattern": "pop-drive",
+      "kit": "electronic_808",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.0267474370735858,
+      "peak": 0.1436159759759903
+    },
+    {
+      "pattern": "pop-drive",
+      "kit": "vintage_linn",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.02673672970047055,
+      "peak": 0.3150252401828766
+    },
+    {
+      "pattern": "pop-drive",
+      "kit": "jazz_brush",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.026685625913002147,
+      "peak": 0.35952216386795044
+    },
+    {
+      "pattern": "rock-straight",
+      "kit": "acoustic",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023388155593676907,
+      "peak": 0.2855548560619354
+    },
+    {
+      "pattern": "rock-straight",
+      "kit": "rock",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023416315294966922,
+      "peak": 0.26717501878738403
+    },
+    {
+      "pattern": "rock-straight",
+      "kit": "jazz",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.02334360604520948,
+      "peak": 0.31009283661842346
+    },
+    {
+      "pattern": "rock-straight",
+      "kit": "electronic_808",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023424335548768774,
+      "peak": 0.13812722265720367
+    },
+    {
+      "pattern": "rock-straight",
+      "kit": "vintage_linn",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023437879919538517,
+      "peak": 0.3600565791130066
+    },
+    {
+      "pattern": "rock-straight",
+      "kit": "jazz_brush",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.02338028248070036,
+      "peak": 0.3188081979751587
+    },
+    {
+      "pattern": "rock-heavy",
+      "kit": "acoustic",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023440854843137467,
+      "peak": 0.18517780303955078
+    },
+    {
+      "pattern": "rock-heavy",
+      "kit": "rock",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023424527885248334,
+      "peak": 0.18343259394168854
+    },
+    {
+      "pattern": "rock-heavy",
+      "kit": "jazz",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.02342235036262026,
+      "peak": 0.2507869601249695
+    },
+    {
+      "pattern": "rock-heavy",
+      "kit": "electronic_808",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.02345459080774637,
+      "peak": 0.11084118485450745
+    },
+    {
+      "pattern": "rock-heavy",
+      "kit": "vintage_linn",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023398177184026855,
+      "peak": 0.25006774067878723
+    },
+    {
+      "pattern": "rock-heavy",
+      "kit": "jazz_brush",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023443126226919256,
+      "peak": 0.31018760800361633
+    },
+    {
+      "pattern": "rock-drive",
+      "kit": "acoustic",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.026746819803257094,
+      "peak": 0.24372978508472443
+    },
+    {
+      "pattern": "rock-drive",
+      "kit": "rock",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.026750758814914427,
+      "peak": 0.1861044019460678
+    },
+    {
+      "pattern": "rock-drive",
+      "kit": "jazz",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.026721892773469865,
+      "peak": 0.23215998709201813
+    },
+    {
+      "pattern": "rock-drive",
+      "kit": "electronic_808",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.026751798893599323,
+      "peak": 0.12381942570209503
+    },
+    {
+      "pattern": "rock-drive",
+      "kit": "vintage_linn",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.026789063459517967,
+      "peak": 0.24937596917152405
+    },
+    {
+      "pattern": "rock-drive",
+      "kit": "jazz_brush",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.026739743110097126,
+      "peak": 0.2980450391769409
+    },
+    {
+      "pattern": "blues-slow",
+      "kit": "acoustic",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023518530995403773,
+      "peak": 0.3014403283596039
+    },
+    {
+      "pattern": "blues-slow",
+      "kit": "rock",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.02350410887578489,
+      "peak": 0.2162960022687912
+    },
+    {
+      "pattern": "blues-slow",
+      "kit": "jazz",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023423313630935992,
+      "peak": 0.3389817476272583
+    },
+    {
+      "pattern": "blues-slow",
+      "kit": "electronic_808",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023475739589721316,
+      "peak": 0.13376544415950775
+    },
+    {
+      "pattern": "blues-slow",
+      "kit": "vintage_linn",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023419056800669653,
+      "peak": 0.36353209614753723
+    },
+    {
+      "pattern": "blues-slow",
+      "kit": "jazz_brush",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.02362811332793509,
+      "peak": 0.3391284644603729
+    },
+    {
+      "pattern": "blues-medium",
+      "kit": "acoustic",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.02338124595638264,
+      "peak": 0.29028376936912537
+    },
+    {
+      "pattern": "blues-medium",
+      "kit": "rock",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023441732950622657,
+      "peak": 0.2641027867794037
+    },
+    {
+      "pattern": "blues-medium",
+      "kit": "jazz",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023395172661325157,
+      "peak": 0.3042614459991455
+    },
+    {
+      "pattern": "blues-medium",
+      "kit": "electronic_808",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.02344121489556612,
+      "peak": 0.14908382296562195
+    },
+    {
+      "pattern": "blues-medium",
+      "kit": "vintage_linn",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023398972109587378,
+      "peak": 0.32351210713386536
+    },
+    {
+      "pattern": "blues-medium",
+      "kit": "jazz_brush",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023567316893576065,
+      "peak": 0.3833025395870209
+    },
+    {
+      "pattern": "blues-twelve",
+      "kit": "acoustic",
+      "meter": [
+        12,
+        8
+      ],
+      "rms": 0.023517546433564903,
+      "peak": 0.3341657817363739
+    },
+    {
+      "pattern": "blues-twelve",
+      "kit": "rock",
+      "meter": [
+        12,
+        8
+      ],
+      "rms": 0.02346680996267463,
+      "peak": 0.2270698845386505
+    },
+    {
+      "pattern": "blues-twelve",
+      "kit": "jazz",
+      "meter": [
+        12,
+        8
+      ],
+      "rms": 0.02340854063018985,
+      "peak": 0.3404184877872467
+    },
+    {
+      "pattern": "blues-twelve",
+      "kit": "electronic_808",
+      "meter": [
+        12,
+        8
+      ],
+      "rms": 0.023453544020199026,
+      "peak": 0.15075667202472687
+    },
+    {
+      "pattern": "blues-twelve",
+      "kit": "vintage_linn",
+      "meter": [
+        12,
+        8
+      ],
+      "rms": 0.02367021549111915,
+      "peak": 0.44106653332710266
+    },
+    {
+      "pattern": "blues-twelve",
+      "kit": "jazz_brush",
+      "meter": [
+        12,
+        8
+      ],
+      "rms": 0.023473996099663743,
+      "peak": 0.41368868947029114
+    },
+    {
+      "pattern": "rnb-space",
+      "kit": "acoustic",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023447042618333518,
+      "peak": 0.2674560844898224
+    },
+    {
+      "pattern": "rnb-space",
+      "kit": "rock",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023447871807022378,
+      "peak": 0.19313153624534607
+    },
+    {
+      "pattern": "rnb-space",
+      "kit": "jazz",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023449122081999882,
+      "peak": 0.2782615125179291
+    },
+    {
+      "pattern": "rnb-space",
+      "kit": "electronic_808",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023447760640804716,
+      "peak": 0.13413801789283752
+    },
+    {
+      "pattern": "rnb-space",
+      "kit": "vintage_linn",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023450639483424237,
+      "peak": 0.3115694224834442
+    },
+    {
+      "pattern": "rnb-space",
+      "kit": "jazz_brush",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023446073090091415,
+      "peak": 0.2940640449523926
+    },
+    {
+      "pattern": "rnb-sync",
+      "kit": "acoustic",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023457933983943524,
+      "peak": 0.2139076292514801
+    },
+    {
+      "pattern": "rnb-sync",
+      "kit": "rock",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023423369717724216,
+      "peak": 0.1728338748216629
+    },
+    {
+      "pattern": "rnb-sync",
+      "kit": "jazz",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.02339468055114294,
+      "peak": 0.2361363023519516
+    },
+    {
+      "pattern": "rnb-sync",
+      "kit": "electronic_808",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023455939643150778,
+      "peak": 0.13195863366127014
+    },
+    {
+      "pattern": "rnb-sync",
+      "kit": "vintage_linn",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023409535436001733,
+      "peak": 0.21059881150722504
+    },
+    {
+      "pattern": "rnb-sync",
+      "kit": "jazz_brush",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.02355548242000149,
+      "peak": 0.22648562490940094
+    },
+    {
+      "pattern": "rnb-swing",
+      "kit": "acoustic",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.02347402618417268,
+      "peak": 0.25189656019210815
+    },
+    {
+      "pattern": "rnb-swing",
+      "kit": "rock",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023437851240403283,
+      "peak": 0.21534302830696106
+    },
+    {
+      "pattern": "rnb-swing",
+      "kit": "jazz",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023409297604111454,
+      "peak": 0.22979800403118134
+    },
+    {
+      "pattern": "rnb-swing",
+      "kit": "electronic_808",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023444778044899434,
+      "peak": 0.1518637090921402
+    },
+    {
+      "pattern": "rnb-swing",
+      "kit": "vintage_linn",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.02342269095913879,
+      "peak": 0.2737123370170593
+    },
+    {
+      "pattern": "rnb-swing",
+      "kit": "jazz_brush",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.02363259794761225,
+      "peak": 0.2604624032974243
+    },
+    {
+      "pattern": "reggae-one-drop",
+      "kit": "acoustic",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023443176048860065,
+      "peak": 0.3625449538230896
+    },
+    {
+      "pattern": "reggae-one-drop",
+      "kit": "rock",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.02344752594278169,
+      "peak": 0.3346416652202606
+    },
+    {
+      "pattern": "reggae-one-drop",
+      "kit": "jazz",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023443307938845578,
+      "peak": 0.4524368345737457
+    },
+    {
+      "pattern": "reggae-one-drop",
+      "kit": "electronic_808",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023447665535917584,
+      "peak": 0.253780335187912
+    },
+    {
+      "pattern": "reggae-one-drop",
+      "kit": "vintage_linn",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.020985441670500152,
+      "peak": 0.4724770188331604
+    },
+    {
+      "pattern": "reggae-one-drop",
+      "kit": "jazz_brush",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023449680599828437,
+      "peak": 0.45657986402511597
+    },
+    {
+      "pattern": "reggae-rockers",
+      "kit": "acoustic",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.02344932617658426,
+      "peak": 0.2570115625858307
+    },
+    {
+      "pattern": "reggae-rockers",
+      "kit": "rock",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023445101806685898,
+      "peak": 0.2515152394771576
+    },
+    {
+      "pattern": "reggae-rockers",
+      "kit": "jazz",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023445116021495325,
+      "peak": 0.31728824973106384
+    },
+    {
+      "pattern": "reggae-rockers",
+      "kit": "electronic_808",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.02344676370883156,
+      "peak": 0.17129890620708466
+    },
+    {
+      "pattern": "reggae-rockers",
+      "kit": "vintage_linn",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023453946730902144,
+      "peak": 0.38987046480178833
+    },
+    {
+      "pattern": "reggae-rockers",
+      "kit": "jazz_brush",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023450737356407857,
+      "peak": 0.33372461795806885
+    },
+    {
+      "pattern": "reggae-steppers",
+      "kit": "acoustic",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.02344783260022141,
+      "peak": 0.18923430144786835
+    },
+    {
+      "pattern": "reggae-steppers",
+      "kit": "rock",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023449164610509856,
+      "peak": 0.16027989983558655
+    },
+    {
+      "pattern": "reggae-steppers",
+      "kit": "jazz",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023447871191222124,
+      "peak": 0.22812548279762268
+    },
+    {
+      "pattern": "reggae-steppers",
+      "kit": "electronic_808",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023448332876935554,
+      "peak": 0.11496210098266602
+    },
+    {
+      "pattern": "reggae-steppers",
+      "kit": "vintage_linn",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023444993926785777,
+      "peak": 0.2716253995895386
+    },
+    {
+      "pattern": "reggae-steppers",
+      "kit": "jazz_brush",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.0234475457134763,
+      "peak": 0.24083945155143738
+    },
+    {
+      "pattern": "hiphop-boom",
+      "kit": "acoustic",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023517687407478283,
+      "peak": 0.25001323223114014
+    },
+    {
+      "pattern": "hiphop-boom",
+      "kit": "rock",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023481484569178604,
+      "peak": 0.19037356972694397
+    },
+    {
+      "pattern": "hiphop-boom",
+      "kit": "jazz",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023415305665082275,
+      "peak": 0.24791669845581055
+    },
+    {
+      "pattern": "hiphop-boom",
+      "kit": "electronic_808",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023451057973764004,
+      "peak": 0.11472787708044052
+    },
+    {
+      "pattern": "hiphop-boom",
+      "kit": "vintage_linn",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023392200430759735,
+      "peak": 0.28637683391571045
+    },
+    {
+      "pattern": "hiphop-boom",
+      "kit": "jazz_brush",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023585835409718158,
+      "peak": 0.26559409499168396
+    },
+    {
+      "pattern": "hiphop-sync",
+      "kit": "acoustic",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.026739533265606717,
+      "peak": 0.21078085899353027
+    },
+    {
+      "pattern": "hiphop-sync",
+      "kit": "rock",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.026741912755062283,
+      "peak": 0.14545808732509613
+    },
+    {
+      "pattern": "hiphop-sync",
+      "kit": "jazz",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.026756945548035024,
+      "peak": 0.2551654875278473
+    },
+    {
+      "pattern": "hiphop-sync",
+      "kit": "electronic_808",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.02675542876057273,
+      "peak": 0.11868186295032501
+    },
+    {
+      "pattern": "hiphop-sync",
+      "kit": "vintage_linn",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.02674155824162578,
+      "peak": 0.22666171193122864
+    },
+    {
+      "pattern": "hiphop-sync",
+      "kit": "jazz_brush",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.02672622504281733,
+      "peak": 0.2291974276304245
+    },
+    {
+      "pattern": "hiphop-half",
+      "kit": "acoustic",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.02342061027916695,
+      "peak": 0.26839756965637207
+    },
+    {
+      "pattern": "hiphop-half",
+      "kit": "rock",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.02344100312175863,
+      "peak": 0.1913042515516281
+    },
+    {
+      "pattern": "hiphop-half",
+      "kit": "jazz",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.02344542539696325,
+      "peak": 0.2734532654285431
+    },
+    {
+      "pattern": "hiphop-half",
+      "kit": "electronic_808",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023450514815751708,
+      "peak": 0.11826904863119125
+    },
+    {
+      "pattern": "hiphop-half",
+      "kit": "vintage_linn",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023470318138967966,
+      "peak": 0.3040143549442291
+    },
+    {
+      "pattern": "hiphop-half",
+      "kit": "jazz_brush",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023282796101876776,
+      "peak": 0.34078148007392883
+    },
+    {
+      "pattern": "classical-march",
+      "kit": "acoustic",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.02675690465814691,
+      "peak": 0.2814226448535919
+    },
+    {
+      "pattern": "classical-march",
+      "kit": "rock",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.026738979323055773,
+      "peak": 0.22834929823875427
+    },
+    {
+      "pattern": "classical-march",
+      "kit": "jazz",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.026809432281274616,
+      "peak": 0.3041335940361023
+    },
+    {
+      "pattern": "classical-march",
+      "kit": "electronic_808",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.026768242749579393,
+      "peak": 0.1338384598493576
+    },
+    {
+      "pattern": "classical-march",
+      "kit": "vintage_linn",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.02675949923546274,
+      "peak": 0.32338181138038635
+    },
+    {
+      "pattern": "classical-march",
+      "kit": "jazz_brush",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.026695695507520118,
+      "peak": 0.2997399866580963
+    },
+    {
+      "pattern": "classical-waltz",
+      "kit": "acoustic",
+      "meter": [
+        3,
+        4
+      ],
+      "rms": 0.02549509885023366,
+      "peak": 0.3140108585357666
+    },
+    {
+      "pattern": "classical-waltz",
+      "kit": "rock",
+      "meter": [
+        3,
+        4
+      ],
+      "rms": 0.025506935215134897,
+      "peak": 0.23375481367111206
+    },
+    {
+      "pattern": "classical-waltz",
+      "kit": "jazz",
+      "meter": [
+        3,
+        4
+      ],
+      "rms": 0.025497993048726308,
+      "peak": 0.33042094111442566
+    },
+    {
+      "pattern": "classical-waltz",
+      "kit": "electronic_808",
+      "meter": [
+        3,
+        4
+      ],
+      "rms": 0.025496390460070576,
+      "peak": 0.1659865379333496
+    },
+    {
+      "pattern": "classical-waltz",
+      "kit": "vintage_linn",
+      "meter": [
+        3,
+        4
+      ],
+      "rms": 0.025496973346676305,
+      "peak": 0.3779784142971039
+    },
+    {
+      "pattern": "classical-waltz",
+      "kit": "jazz_brush",
+      "meter": [
+        3,
+        4
+      ],
+      "rms": 0.025497710442836323,
+      "peak": 0.34068557620048523
+    },
+    {
+      "pattern": "classical-orchestra",
+      "kit": "acoustic",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.026718324466935853,
+      "peak": 0.3219773471355438
+    },
+    {
+      "pattern": "classical-orchestra",
+      "kit": "rock",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.02669516250863234,
+      "peak": 0.32336074113845825
+    },
+    {
+      "pattern": "classical-orchestra",
+      "kit": "jazz",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.02670191441452155,
+      "peak": 0.26001834869384766
+    },
+    {
+      "pattern": "classical-orchestra",
+      "kit": "electronic_808",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.026740333469340086,
+      "peak": 0.2791904807090759
+    },
+    {
+      "pattern": "classical-orchestra",
+      "kit": "vintage_linn",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.026759849206881667,
+      "peak": 0.30609455704689026
+    },
+    {
+      "pattern": "classical-orchestra",
+      "kit": "jazz_brush",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.02695381803736924,
+      "peak": 0.3181227445602417
+    },
+    {
+      "pattern": "funk-basic",
+      "kit": "acoustic",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.02345675931953466,
+      "peak": 0.26586759090423584
+    },
+    {
+      "pattern": "funk-basic",
+      "kit": "rock",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.02341607055082528,
+      "peak": 0.20717650651931763
+    },
+    {
+      "pattern": "funk-basic",
+      "kit": "jazz",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.02357376968382882,
+      "peak": 0.2693515419960022
+    },
+    {
+      "pattern": "funk-basic",
+      "kit": "electronic_808",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023468787213620848,
+      "peak": 0.1480405032634735
+    },
+    {
+      "pattern": "funk-basic",
+      "kit": "vintage_linn",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023429787043209954,
+      "peak": 0.33889034390449524
+    },
+    {
+      "pattern": "funk-basic",
+      "kit": "jazz_brush",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023462538322629612,
+      "peak": 0.2572842538356781
+    },
+    {
+      "pattern": "funk-sixteen",
+      "kit": "acoustic",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.02348234038233936,
+      "peak": 0.22516995668411255
+    },
+    {
+      "pattern": "funk-sixteen",
+      "kit": "rock",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023446026818538274,
+      "peak": 0.17800791561603546
+    },
+    {
+      "pattern": "funk-sixteen",
+      "kit": "jazz",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023493291829408958,
+      "peak": 0.2264842689037323
+    },
+    {
+      "pattern": "funk-sixteen",
+      "kit": "electronic_808",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023444787404786258,
+      "peak": 0.11817880719900131
+    },
+    {
+      "pattern": "funk-sixteen",
+      "kit": "vintage_linn",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.02345801491025672,
+      "peak": 0.201287642121315
+    },
+    {
+      "pattern": "funk-sixteen",
+      "kit": "jazz_brush",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.0234134984920215,
+      "peak": 0.22606736421585083
+    },
+    {
+      "pattern": "funk-ghost",
+      "kit": "acoustic",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023484344361117543,
+      "peak": 0.21832983195781708
+    },
+    {
+      "pattern": "funk-ghost",
+      "kit": "rock",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023466695207484022,
+      "peak": 0.15654002130031586
+    },
+    {
+      "pattern": "funk-ghost",
+      "kit": "jazz",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023416335926348415,
+      "peak": 0.26780956983566284
+    },
+    {
+      "pattern": "funk-ghost",
+      "kit": "electronic_808",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023444079502633736,
+      "peak": 0.10155671089887619
+    },
+    {
+      "pattern": "funk-ghost",
+      "kit": "vintage_linn",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.02342737613058946,
+      "peak": 0.25406011939048767
+    },
+    {
+      "pattern": "funk-ghost",
+      "kit": "jazz_brush",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023482095760022696,
+      "peak": 0.24518504738807678
+    },
+    {
+      "pattern": "jazz-swing",
+      "kit": "acoustic",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023334280621055314,
+      "peak": 0.369440495967865
+    },
+    {
+      "pattern": "jazz-swing",
+      "kit": "rock",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023483673526159515,
+      "peak": 0.3303282856941223
+    },
+    {
+      "pattern": "jazz-swing",
+      "kit": "jazz",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023508517594439556,
+      "peak": 0.4169875681400299
+    },
+    {
+      "pattern": "jazz-swing",
+      "kit": "electronic_808",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023436557679370463,
+      "peak": 0.26475051045417786
+    },
+    {
+      "pattern": "jazz-swing",
+      "kit": "vintage_linn",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.0234814759626492,
+      "peak": 0.39078909158706665
+    },
+    {
+      "pattern": "jazz-swing",
+      "kit": "jazz_brush",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023582466094740413,
+      "peak": 0.38070881366729736
+    },
+    {
+      "pattern": "jazz-soft",
+      "kit": "acoustic",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.021259548366477688,
+      "peak": 0.32620781660079956
+    },
+    {
+      "pattern": "jazz-soft",
+      "kit": "rock",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.02676232845319077,
+      "peak": 0.32896748185157776
+    },
+    {
+      "pattern": "jazz-soft",
+      "kit": "jazz",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.026617759474401235,
+      "peak": 0.4592787027359009
+    },
+    {
+      "pattern": "jazz-soft",
+      "kit": "electronic_808",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.02675199013746465,
+      "peak": 0.22115297615528107
+    },
+    {
+      "pattern": "jazz-soft",
+      "kit": "vintage_linn",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023252662561315283,
+      "peak": 0.3803141713142395
+    },
+    {
+      "pattern": "jazz-soft",
+      "kit": "jazz_brush",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.026575885111084097,
+      "peak": 0.42951399087905884
+    },
+    {
+      "pattern": "jazz-waltz",
+      "kit": "acoustic",
+      "meter": [
+        3,
+        4
+      ],
+      "rms": 0.02176952862669838,
+      "peak": 0.3426181674003601
+    },
+    {
+      "pattern": "jazz-waltz",
+      "kit": "rock",
+      "meter": [
+        3,
+        4
+      ],
+      "rms": 0.02180319097719874,
+      "peak": 0.2784397006034851
+    },
+    {
+      "pattern": "jazz-waltz",
+      "kit": "jazz",
+      "meter": [
+        3,
+        4
+      ],
+      "rms": 0.0219985361134404,
+      "peak": 0.3881222903728485
+    },
+    {
+      "pattern": "jazz-waltz",
+      "kit": "electronic_808",
+      "meter": [
+        3,
+        4
+      ],
+      "rms": 0.02180507383695301,
+      "peak": 0.1945965439081192
+    },
+    {
+      "pattern": "jazz-waltz",
+      "kit": "vintage_linn",
+      "meter": [
+        3,
+        4
+      ],
+      "rms": 0.021871091354144955,
+      "peak": 0.3807030916213989
+    },
+    {
+      "pattern": "jazz-waltz",
+      "kit": "jazz_brush",
+      "meter": [
+        3,
+        4
+      ],
+      "rms": 0.021745613706544594,
+      "peak": 0.33489876985549927
+    },
+    {
+      "pattern": "bossa-basic",
+      "kit": "acoustic",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.02344705886579943,
+      "peak": 0.20860755443572998
+    },
+    {
+      "pattern": "bossa-basic",
+      "kit": "rock",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.02344878095704169,
+      "peak": 0.1825505793094635
+    },
+    {
+      "pattern": "bossa-basic",
+      "kit": "jazz",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.02344598072234635,
+      "peak": 0.24091078341007233
+    },
+    {
+      "pattern": "bossa-basic",
+      "kit": "electronic_808",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023448174263447804,
+      "peak": 0.11897589266300201
+    },
+    {
+      "pattern": "bossa-basic",
+      "kit": "vintage_linn",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.02344760051163953,
+      "peak": 0.25582432746887207
+    },
+    {
+      "pattern": "bossa-basic",
+      "kit": "jazz_brush",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.02344787004392916,
+      "peak": 0.2853113114833832
+    },
+    {
+      "pattern": "bossa-space",
+      "kit": "acoustic",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023448856245017656,
+      "peak": 0.25704213976860046
+    },
+    {
+      "pattern": "bossa-space",
+      "kit": "rock",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023447225888345406,
+      "peak": 0.2241700142621994
+    },
+    {
+      "pattern": "bossa-space",
+      "kit": "jazz",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.02344638729013265,
+      "peak": 0.2905450463294983
+    },
+    {
+      "pattern": "bossa-space",
+      "kit": "electronic_808",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023448437448789446,
+      "peak": 0.15416814386844635
+    },
+    {
+      "pattern": "bossa-space",
+      "kit": "vintage_linn",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.0234462029001332,
+      "peak": 0.34239304065704346
+    },
+    {
+      "pattern": "bossa-space",
+      "kit": "jazz_brush",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.023444950866962903,
+      "peak": 0.3029574453830719
+    },
+    {
+      "pattern": "bossa-layers",
+      "kit": "acoustic",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.02674591199312956,
+      "peak": 0.25430262088775635
+    },
+    {
+      "pattern": "bossa-layers",
+      "kit": "rock",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.0267482120699543,
+      "peak": 0.15756459534168243
+    },
+    {
+      "pattern": "bossa-layers",
+      "kit": "jazz",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.02674882085353894,
+      "peak": 0.27072349190711975
+    },
+    {
+      "pattern": "bossa-layers",
+      "kit": "electronic_808",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.026748913310931804,
+      "peak": 0.12274006009101868
+    },
+    {
+      "pattern": "bossa-layers",
+      "kit": "vintage_linn",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.02674629592775537,
+      "peak": 0.2704818844795227
+    },
+    {
+      "pattern": "bossa-layers",
+      "kit": "jazz_brush",
+      "meter": [
+        4,
+        4
+      ],
+      "rms": 0.02674764389031882,
+      "peak": 0.284161239862442
+    }
+  ],
+  "chordRenders": [
+    {
+      "style": "pop",
+      "meter": "2/4",
+      "rms": 0.02023872469305387,
+      "peak": 0.23207974433898926
+    },
+    {
+      "style": "pop",
+      "meter": "3/4",
+      "rms": 0.022627219336040214,
+      "peak": 0.24643217027187347
+    },
+    {
+      "style": "pop",
+      "meter": "4/4",
+      "rms": 0.024189660407828394,
+      "peak": 0.2465292066335678
+    },
+    {
+      "style": "pop",
+      "meter": "5/4",
+      "rms": 0.02529823468890478,
+      "peak": 0.26286745071411133
+    },
+    {
+      "style": "pop",
+      "meter": "6/4",
+      "rms": 0.026127919938654383,
+      "peak": 0.268623948097229
+    },
+    {
+      "style": "pop",
+      "meter": "6/8",
+      "rms": 0.02023872471126424,
+      "peak": 0.23207975924015045
+    },
+    {
+      "style": "pop",
+      "meter": "9/8",
+      "rms": 0.022627219332754675,
+      "peak": 0.24643218517303467
+    },
+    {
+      "style": "pop",
+      "meter": "12/8",
+      "rms": 0.024189596904634673,
+      "peak": 0.25555408000946045
+    },
+    {
+      "style": "rock",
+      "meter": "2/4",
+      "rms": 0.02023852111327843,
+      "peak": 0.2117704153060913
+    },
+    {
+      "style": "rock",
+      "meter": "3/4",
+      "rms": 0.02262725513876277,
+      "peak": 0.21618516743183136
+    },
+    {
+      "style": "rock",
+      "meter": "4/4",
+      "rms": 0.02418956605440167,
+      "peak": 0.21945074200630188
+    },
+    {
+      "style": "rock",
+      "meter": "5/4",
+      "rms": 0.02529836164303686,
+      "peak": 0.22154450416564941
+    },
+    {
+      "style": "rock",
+      "meter": "6/4",
+      "rms": 0.02612785832767685,
+      "peak": 0.22358329594135284
+    },
+    {
+      "style": "rock",
+      "meter": "6/8",
+      "rms": 0.020238581768267535,
+      "peak": 0.20171768963336945
+    },
+    {
+      "style": "rock",
+      "meter": "9/8",
+      "rms": 0.02262732922003613,
+      "peak": 0.2047310769557953
+    },
+    {
+      "style": "rock",
+      "meter": "12/8",
+      "rms": 0.024189654218616043,
+      "peak": 0.20653954148292542
+    },
+    {
+      "style": "blues",
+      "meter": "2/4",
+      "rms": 0.020238524473440822,
+      "peak": 0.2520084083080292
+    },
+    {
+      "style": "blues",
+      "meter": "3/4",
+      "rms": 0.022627463890790973,
+      "peak": 0.28406861424446106
+    },
+    {
+      "style": "blues",
+      "meter": "4/4",
+      "rms": 0.024189824050605598,
+      "peak": 0.289956271648407
+    },
+    {
+      "style": "blues",
+      "meter": "5/4",
+      "rms": 0.02529823664438207,
+      "peak": 0.32191744446754456
+    },
+    {
+      "style": "blues",
+      "meter": "6/4",
+      "rms": 0.026127874053516336,
+      "peak": 0.33393338322639465
+    },
+    {
+      "style": "blues",
+      "meter": "6/8",
+      "rms": 0.02023852451405423,
+      "peak": 0.2520084083080292
+    },
+    {
+      "style": "blues",
+      "meter": "9/8",
+      "rms": 0.022627463917609815,
+      "peak": 0.28406861424446106
+    },
+    {
+      "style": "blues",
+      "meter": "12/8",
+      "rms": 0.024189825967862132,
+      "peak": 0.30541282892227173
+    },
+    {
+      "style": "rnb",
+      "meter": "2/4",
+      "rms": 0.02023864342427534,
+      "peak": 0.20849087834358215
+    },
+    {
+      "style": "rnb",
+      "meter": "3/4",
+      "rms": 0.0226273552455603,
+      "peak": 0.21288488805294037
+    },
+    {
+      "style": "rnb",
+      "meter": "4/4",
+      "rms": 0.02418981498088923,
+      "peak": 0.20121560990810394
+    },
+    {
+      "style": "rnb",
+      "meter": "5/4",
+      "rms": 0.02529824256631323,
+      "peak": 0.2166110873222351
+    },
+    {
+      "style": "rnb",
+      "meter": "6/4",
+      "rms": 0.026127961214959413,
+      "peak": 0.2175716906785965
+    },
+    {
+      "style": "rnb",
+      "meter": "6/8",
+      "rms": 0.020238472195269707,
+      "peak": 0.20763319730758667
+    },
+    {
+      "style": "rnb",
+      "meter": "9/8",
+      "rms": 0.022627402255130973,
+      "peak": 0.21152330935001373
+    },
+    {
+      "style": "rnb",
+      "meter": "12/8",
+      "rms": 0.024189762842956958,
+      "peak": 0.2135518491268158
+    },
+    {
+      "style": "reggae",
+      "meter": "2/4",
+      "rms": 0.020238673113680068,
+      "peak": 0.19499212503433228
+    },
+    {
+      "style": "reggae",
+      "meter": "3/4",
+      "rms": 0.022627433017953287,
+      "peak": 0.2167074978351593
+    },
+    {
+      "style": "reggae",
+      "meter": "4/4",
+      "rms": 0.02418968455348144,
+      "peak": 0.21150285005569458
+    },
+    {
+      "style": "reggae",
+      "meter": "5/4",
+      "rms": 0.025298124416270083,
+      "peak": 0.24050714075565338
+    },
+    {
+      "style": "reggae",
+      "meter": "6/4",
+      "rms": 0.026127876115173542,
+      "peak": 0.24778974056243896
+    },
+    {
+      "style": "reggae",
+      "meter": "6/8",
+      "rms": 0.020238653110661104,
+      "peak": 0.19081811606884003
+    },
+    {
+      "style": "reggae",
+      "meter": "9/8",
+      "rms": 0.02262735972019629,
+      "peak": 0.21458573639392853
+    },
+    {
+      "style": "reggae",
+      "meter": "12/8",
+      "rms": 0.024189794918700727,
+      "peak": 0.23036886751651764
+    },
+    {
+      "style": "hiphop",
+      "meter": "2/4",
+      "rms": 0.020238682862008382,
+      "peak": 0.1960984170436859
+    },
+    {
+      "style": "hiphop",
+      "meter": "3/4",
+      "rms": 0.02262742945695213,
+      "peak": 0.2125825583934784
+    },
+    {
+      "style": "hiphop",
+      "meter": "4/4",
+      "rms": 0.02418976786171135,
+      "peak": 0.2324265092611313
+    },
+    {
+      "style": "hiphop",
+      "meter": "5/4",
+      "rms": 0.025298024770995835,
+      "peak": 0.22809889912605286
+    },
+    {
+      "style": "hiphop",
+      "meter": "6/4",
+      "rms": 0.026127964817597746,
+      "peak": 0.23253534734249115
+    },
+    {
+      "style": "hiphop",
+      "meter": "6/8",
+      "rms": 0.02023870057936832,
+      "peak": 0.19937802851200104
+    },
+    {
+      "style": "hiphop",
+      "meter": "9/8",
+      "rms": 0.022627591355468105,
+      "peak": 0.21510998904705048
+    },
+    {
+      "style": "hiphop",
+      "meter": "12/8",
+      "rms": 0.024189929587640095,
+      "peak": 0.22464744746685028
+    },
+    {
+      "style": "classical",
+      "meter": "2/4",
+      "rms": 0.020238569579812214,
+      "peak": 0.13276562094688416
+    },
+    {
+      "style": "classical",
+      "meter": "3/4",
+      "rms": 0.022627340735297315,
+      "peak": 0.13290514051914215
+    },
+    {
+      "style": "classical",
+      "meter": "4/4",
+      "rms": 0.024189700590703356,
+      "peak": 0.13276466727256775
+    },
+    {
+      "style": "classical",
+      "meter": "5/4",
+      "rms": 0.02529814525358522,
+      "peak": 0.13284951448440552
+    },
+    {
+      "style": "classical",
+      "meter": "6/4",
+      "rms": 0.02612791873261961,
+      "peak": 0.13276466727256775
+    },
+    {
+      "style": "classical",
+      "meter": "6/8",
+      "rms": 0.020238569555073877,
+      "peak": 0.13276562094688416
+    },
+    {
+      "style": "classical",
+      "meter": "9/8",
+      "rms": 0.022627340723735196,
+      "peak": 0.13290514051914215
+    },
+    {
+      "style": "classical",
+      "meter": "12/8",
+      "rms": 0.02418970059426592,
+      "peak": 0.13276466727256775
+    },
+    {
+      "style": "funk",
+      "meter": "2/4",
+      "rms": 0.020238623755631163,
+      "peak": 0.24808745086193085
+    },
+    {
+      "style": "funk",
+      "meter": "3/4",
+      "rms": 0.022627443705602938,
+      "peak": 0.2341022938489914
+    },
+    {
+      "style": "funk",
+      "meter": "4/4",
+      "rms": 0.0241898399393592,
+      "peak": 0.2392808049917221
+    },
+    {
+      "style": "funk",
+      "meter": "5/4",
+      "rms": 0.02529828979575145,
+      "peak": 0.23469428718090057
+    },
+    {
+      "style": "funk",
+      "meter": "6/4",
+      "rms": 0.026127901716565594,
+      "peak": 0.2337539941072464
+    },
+    {
+      "style": "funk",
+      "meter": "6/8",
+      "rms": 0.020238566056482735,
+      "peak": 0.25526025891304016
+    },
+    {
+      "style": "funk",
+      "meter": "9/8",
+      "rms": 0.022627298308728207,
+      "peak": 0.24359211325645447
+    },
+    {
+      "style": "funk",
+      "meter": "12/8",
+      "rms": 0.024189749238166573,
+      "peak": 0.2469547688961029
+    },
+    {
+      "style": "jazz",
+      "meter": "2/4",
+      "rms": 0.02023857141204801,
+      "peak": 0.2642790675163269
+    },
+    {
+      "style": "jazz",
+      "meter": "3/4",
+      "rms": 0.02262729089830754,
+      "peak": 0.22166873514652252
+    },
+    {
+      "style": "jazz",
+      "meter": "4/4",
+      "rms": 0.02418984600214186,
+      "peak": 0.24130667746067047
+    },
+    {
+      "style": "jazz",
+      "meter": "5/4",
+      "rms": 0.02529832893322268,
+      "peak": 0.25804415345191956
+    },
+    {
+      "style": "jazz",
+      "meter": "6/4",
+      "rms": 0.026127911596380223,
+      "peak": 0.27156463265419006
+    },
+    {
+      "style": "jazz",
+      "meter": "6/8",
+      "rms": 0.02023848635491215,
+      "peak": 0.2715931832790375
+    },
+    {
+      "style": "jazz",
+      "meter": "9/8",
+      "rms": 0.022627415718984186,
+      "peak": 0.2266089767217636
+    },
+    {
+      "style": "jazz",
+      "meter": "12/8",
+      "rms": 0.02418961656642638,
+      "peak": 0.24395892024040222
+    },
+    {
+      "style": "bossa",
+      "meter": "2/4",
+      "rms": 0.020238595074155093,
+      "peak": 0.23705442249774933
+    },
+    {
+      "style": "bossa",
+      "meter": "3/4",
+      "rms": 0.02262741123300391,
+      "peak": 0.24341405928134918
+    },
+    {
+      "style": "bossa",
+      "meter": "4/4",
+      "rms": 0.024189740975410913,
+      "peak": 0.2552529573440552
+    },
+    {
+      "style": "bossa",
+      "meter": "5/4",
+      "rms": 0.025298069878981377,
+      "peak": 0.26130393147468567
+    },
+    {
+      "style": "bossa",
+      "meter": "6/4",
+      "rms": 0.026127989404332516,
+      "peak": 0.27925020456314087
+    },
+    {
+      "style": "bossa",
+      "meter": "6/8",
+      "rms": 0.020238680686343373,
+      "peak": 0.24201732873916626
+    },
+    {
+      "style": "bossa",
+      "meter": "9/8",
+      "rms": 0.022627278368436768,
+      "peak": 0.24689041078090668
+    },
+    {
+      "style": "bossa",
+      "meter": "12/8",
+      "rms": 0.02418982600361091,
+      "peak": 0.27359411120414734
+    }
+  ],
+  "passed": true
+}

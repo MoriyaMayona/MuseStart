@@ -1,0 +1,12 @@
+{
+  "provider": "doubao",
+  "model": "1.2.6.1",
+  "configured": false,
+  "textConfigured": false,
+  "configurationReadError": null,
+  "legacyMigrated": false,
+  "microphoneAccessed": false,
+  "audioSaved": false,
+  "attempted": false,
+  "reason": "未找到可用实时语音配置；未发起真实上游请求。"
+}

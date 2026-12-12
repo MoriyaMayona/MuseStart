@@ -1,0 +1,19 @@
+{
+  "name": "accompaniment-studio",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server/main.cjs",
+    "test": "node tests/browser.cjs && node tests/edge.cjs && node tests/voice-repair.cjs && node tests/startup.cjs",
+    "test:browser": "node tests/browser.cjs",
+    "test:edge": "node tests/edge.cjs",
+    "test:voice-repair": "node tests/voice-repair.cjs",
+    "test:startup": "node tests/startup.cjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "playwright-core": "1.58.2"
+  }
+}

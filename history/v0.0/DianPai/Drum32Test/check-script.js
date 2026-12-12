@@ -1,0 +1,13 @@
+
+import {Sound} from "./audio.mjs";
+const sound=new Sound();
+let cells=Array(32).fill(false),ctx,timer,step=0,port;const grid=document.querySelector('#grid'),log=document.querySelector('#log'),names=['开镲','闭镲','拍手','底鼓'];let buttons=[];
+async function audio(){await sound.ready();ctx=sound.ctx}function drum(row){sound.drum(row)}
+for(let r=0;r<4;r++){let l=document.createElement('span');l.textContent=names[r];grid.append(l);for(let c=0;c<8;c++){let i=r*8+c,b=document.createElement('button');b.className='cell';b.textContent=c+1;b.setAttribute('aria-label',names[r]+'第'+(c+1)+'步');b.onclick=async()=>{await audio();cells[i]=!cells[i];paint();if(cells[i])drum(r)};grid.append(b);buttons.push(b)}}
+function paint(){buttons.forEach((b,i)=>{b.classList.toggle('on',cells[i]);b.setAttribute('aria-pressed',cells[i])})}
+document.querySelector('#play').onclick=async()=>{await audio();if(timer){clearTimeout(timer);timer=null;buttons.forEach(b=>b.classList.remove('now'));return}step=0;function tick(){buttons.forEach((b,i)=>b.classList.toggle('now',i%8===step));for(let r=0;r<4;r++)if(cells[r*8+step])drum(r);step=(step+1)%8;timer=setTimeout(tick,30000/Math.max(30,Math.min(200,+document.querySelector('#bpm').value||100)))}tick()};
+let last=0,busy=false;
+async function request(path,body){let r=await fetch(path,body?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}:{});let d=await r.json();if(d.error)throw Error(d.error);return d}
+document.querySelector('#connect').onclick=async()=>{if(busy)return;busy=true;try{const s=await request('/status');let ps=s.ports.filter(p=>p.description.includes('CH343'));if(!ps.length)ps=s.ports;if(!ps.length)throw Error('未找到串口');let name=ps.length===1?ps[0].port:prompt('输入ESP32串口：'+ps.map(p=>p.port+' '+p.description).join(' / '),ps[0].port);if(!name)return;await request('/connect',{port:name});document.querySelector('#status').textContent='Python桥接已连接 '+name;await audio()}catch(e){document.querySelector('#status').textContent=e.message}finally{busy=false}};
+for(let r=0;r<4;r++){let b=document.createElement('button');b.textContent='试听 '+String.fromCharCode(65+r)+' · '+names[r];b.onclick=async()=>{await audio();drum(r)};grid.before(b)}
+let selectedPort='';setInterval(async()=>{try{let s=await request('/status');let snap=s.snapshot;if(snap&&snap.revision>last){last=snap.revision;for(let r=0;r<4;r++)for(let c=0;c<8;c++)cells[r*8+c]=snap.cells[r*12+c]==='1';paint()}log.textContent=Object.entries(s.devices).map(([p,d])=>p+' '+(d.connected?'已连接':'断开/重试')+' '+(d.error||'')+'\n'+(d.recentLines||[]).slice(-4).join('\n')).join('\n');}catch(e){document.querySelector('#status').textContent='桥接服务未运行'}},150);

@@ -1,0 +1,11 @@
+{
+  "actualDeepSeek": true,
+  "isolatedStorage": true,
+  "renamedExistingRecording": true,
+  "sourceIdUnchanged": true,
+  "takesPreserved": true,
+  "editableAndWavReady": true,
+  "toolCalls": [
+    "save_project"
+  ]
+}

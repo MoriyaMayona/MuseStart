@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-27",
+  "archiveSha256": "ea55b19eac84973b077b8c2da1de56734418be564e9a526192ef1139e2722f57",
+  "referenceCodecCopiesUnchanged": {
+    "voice-codec.mjs": true,
+    "voice-worklet.mjs": true,
+    "voice-state.mjs": true
+  },
+  "originalMusicModulesUnchanged": {
+    "js/utils.js": true,
+    "js/synth-engine.js": true,
+    "js/kits.js": true,
+    "js/demo-loops.js": true
+  },
+  "actualConfiguration": {
+    "provider": "doubao",
+    "model": "1.2.6.1",
+    "configFile": ".local/doubao.json",
+    "environmentKey": false,
+    "migrated": false,
+    "configured": false,
+    "textConfigured": false,
+    "voice": "zh_female_vv_jupiter_bigtts",
+    "speed": -10
+  },
+  "configurationVariableNames": [],
+  "activeEntry": "launch.py -> server.py + doubao.py",
+  "activeFrontend": "js/doubao-bootstrap.js -> static/workstation-assistant.mjs",
+  "legacySourcesPreserved": true,
+  "noActualMicrophoneAudioRecorded": true
+}

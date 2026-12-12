@@ -1,0 +1,27 @@
+test_boundaries (test_ai.AI.test_boundaries) ... ok
+test_missing_text_config (test_ai.AI.test_missing_text_config) ... ok
+test_old_text_provider_removed (test_ai.AI.test_old_text_provider_removed) ... ok
+test_private_config (test_ai.AI.test_private_config) ... ok
+test_roundtrip_and_cancel (test_ai.AI.test_roundtrip_and_cancel) ... ok
+test_actual_wave_and_cache (test_guide_speech.GuideSpeechTests.test_actual_wave_and_cache) ... ok
+test_input_is_bounded (test_guide_speech.GuideSpeechTests.test_input_is_bounded) ... ok
+test_bounds_and_pcm_validation (test_local_commands.LocalCommandTests.test_bounds_and_pcm_validation) ... ok
+test_real_grammar_and_reject_unrelated_speech (test_local_commands.LocalCommandTests.test_real_grammar_and_reject_unrelated_speech) ... skipped 'Requires normal-user Windows recognizer, opt-in integration run'
+test_archive_import_preserves_tracks_and_never_overwrites (test_repository.RepositoryTests.test_archive_import_preserves_tracks_and_never_overwrites) ... ok
+test_checkpoint_keeps_early_note (test_repository.RepositoryTests.test_checkpoint_keeps_early_note) ... ok
+test_composition_task_is_atomic_and_validates_section (test_repository.RepositoryTests.test_composition_task_is_atomic_and_validates_section) ... ok
+test_conflict_does_not_overwrite (test_repository.RepositoryTests.test_conflict_does_not_overwrite) ... ok
+test_invalid_json_numbers_rejected (test_repository.RepositoryTests.test_invalid_json_numbers_rejected) ... ok
+test_lease_blocks_other_writer (test_repository.RepositoryTests.test_lease_blocks_other_writer) ... ok
+test_revision_idempotency_and_reopen (test_repository.RepositoryTests.test_revision_idempotency_and_reopen) ... ok
+test_same_command_cannot_change_payload (test_repository.RepositoryTests.test_same_command_cannot_change_payload) ... ok
+test_undo_twice_restores_two_versions (test_repository.RepositoryTests.test_undo_twice_restores_two_versions) ... ok
+test_unknown_take_is_rejected (test_repository.RepositoryTests.test_unknown_take_is_rejected) ... ok
+test_initial_update_and_omitted_args_use_voice_adapter (test_voice_bridge.VoiceBridgeSchemaTests.test_initial_update_and_omitted_args_use_voice_adapter) ... ok
+test_missing_nullable_args_are_restored_without_weakening_validation (test_voice_tools.VoiceToolTests.test_missing_nullable_args_are_restored_without_weakening_validation) ... ok
+test_voice_schema_has_only_string_type_and_no_null_union (test_voice_tools.VoiceToolTests.test_voice_schema_has_only_string_type_and_no_null_union) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.961s
+
+OK (skipped=1)

@@ -1,0 +1,14 @@
+{
+  "checks": [
+    "unchanged control counts",
+    "actual page record button",
+    "early first note retained",
+    "raw and corrected saved",
+    "actual non-silent playback",
+    "reload restores committed revision"
+  ],
+  "peak": 0.10351897031068802,
+  "errors": [],
+  "manualListening": "not performed",
+  "hardware": "not connected"
+}

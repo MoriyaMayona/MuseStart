@@ -1,0 +1,26 @@
+{
+  "unchangedFiles": [
+    "js\\app.js",
+    "js\\balance.js",
+    "js\\chord-rules.js",
+    "js\\demo-loops.js",
+    "js\\kits.js",
+    "js\\legacy-patterns.js",
+    "js\\sample-bank.js",
+    "js\\synth-engine.js",
+    "static\\sample-acoustic_grand_piano.json",
+    "static\\sample-acoustic_guitar_nylon.json",
+    "static\\sample-alto_sax.json",
+    "static\\sample-catalog.json",
+    "static\\sample-cello.json",
+    "static\\sample-clarinet.json",
+    "static\\sample-electric_piano_1.json",
+    "static\\sample-flute.json",
+    "static\\sample-harmonica.json",
+    "static\\sample-string_ensemble_1.json",
+    "static\\sample-trumpet.json",
+    "static\\sample-vibraphone.json",
+    "static\\sample-violin.json"
+  ],
+  "count": 21
+}

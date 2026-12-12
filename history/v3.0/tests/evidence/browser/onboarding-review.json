@@ -1,0 +1,15 @@
+{
+  "onboardingLabelsDefaultOnWithoutQuestion": true,
+  "completionNoticeOnlyOnce": true,
+  "statusQueriesDoNotRepeatCompletion": true,
+  "reviewRequiresPhysicalP": true,
+  "cancelPreservesProgress": true,
+  "reviewRestartsFullInstructions": true,
+  "oldAttemptsAndRecordingsPreserved": true,
+  "unfinishedAttemptResumesAfterReload": true,
+  "completedRevisitOffersReview": true,
+  "reviewCannotPlayOldRecordingAsNew": true,
+  "failedReviewKeepsOldContext": true,
+  "errors": [],
+  "voice": "short WAV timing fixture; human listening pending"
+}

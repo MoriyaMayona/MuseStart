@@ -1,0 +1,67 @@
+{
+  "id": "T04.1",
+  "mode": "theoryLesson",
+  "courseId": "theory",
+  "chapterId": "T04",
+  "courseVersion": "1",
+  "title": "转位听辨",
+  "instruction": [
+    {
+      "id": "line-1",
+      "text": "比较相同和弦的两种低音。",
+      "audio": null
+    }
+  ],
+  "nextTaskIds": [],
+  "requiresNavigationConfirmation": true,
+  "kind": "listeningComparison",
+  "examples": [
+    {
+      "source": {
+        "kind": "section",
+        "projectId": "project-1",
+        "instanceId": "A-first",
+        "range": {
+          "start": 0,
+          "end": 4
+        }
+      },
+      "tracks": [
+        "melody",
+        "chords"
+      ],
+      "takeOverrides": {
+        "melody": [],
+        "drums": [],
+        "chords": []
+      },
+      "positionSeconds": 0,
+      "purpose": "audition",
+      "loop": false
+    },
+    {
+      "source": {
+        "kind": "section",
+        "projectId": "project-1",
+        "instanceId": "A-first",
+        "range": {
+          "start": 0,
+          "end": 4
+        }
+      },
+      "tracks": [
+        "melody",
+        "chords"
+      ],
+      "takeOverrides": {
+        "melody": [],
+        "drums": [],
+        "chords": []
+      },
+      "positionSeconds": 0,
+      "purpose": "audition",
+      "loop": false
+    }
+  ],
+  "prompt": "哪一种低音更低？"
+}

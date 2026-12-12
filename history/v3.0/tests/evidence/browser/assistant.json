@@ -1,0 +1,13 @@
+{
+  "configSavedWithoutKeyEcho": true,
+  "textTools": true,
+  "navigationRequiresPhysicalPlay": true,
+  "recordToolRejected": true,
+  "staleCancelled": true,
+  "workletCapturedFrames": 18,
+  "tracksEndedOnRelease": true,
+  "fastReleaseSafe": true,
+  "assistantInterruptPreservesUnadoptedDraft": true,
+  "cloud": "mocked",
+  "humanMicrophoneAndListening": "pending"
+}

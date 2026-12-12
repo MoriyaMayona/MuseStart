@@ -1,0 +1,25 @@
+{
+  "reason": "用户要求新增7/8和11/8拍，旧拍号行为等价测试通过；新拍号听检待完成。此表不替代历史人工音频认可。 用户后续同意使用非雅马哈授权实录音源，新增二胡/古筝/琵琶；旧样本未替换。",
+  "files": [
+    {
+      "file": "public/stable-engine/js/app.js",
+      "sha256": "d874401da739bb8fadd31cead78fccd3de46e660ec6a76dd1431832453a5b548"
+    },
+    {
+      "file": "public/stable-engine/js/chord-rules.js",
+      "sha256": "e3a69442c5d429500fb86b5487abec359ea1b203a99a8548a0a69f5e981d8a14"
+    },
+    {
+      "file": "public/legacy/chord-rules.js",
+      "sha256": "e3a69442c5d429500fb86b5487abec359ea1b203a99a8548a0a69f5e981d8a14"
+    },
+    {
+      "file": "public/legacy/sample-bank.js",
+      "sha256": "b1e8789a364d32eea4bc3b8efcf50481b1a07aaf94ef71d7a2b119362c675db0"
+    },
+    {
+      "file": "public/stable-engine/js/sample-bank.js",
+      "sha256": "b1e8789a364d32eea4bc3b8efcf50481b1a07aaf94ef71d7a2b119362c675db0"
+    }
+  ]
+}

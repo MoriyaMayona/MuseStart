@@ -1,0 +1,8 @@
+{
+  "knobsDuringAutomaticListening": true,
+  "volumeThenTempoThenMeter": true,
+  "tempo147Spoken": true,
+  "automaticNextChapter": true,
+  "errors": [],
+  "provider": "mock WebSocket, real browser; actual Doubao listening pending"
+}

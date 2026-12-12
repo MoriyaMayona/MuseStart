@@ -1,0 +1,15 @@
+{
+  "provider": "deepseek",
+  "model": "deepseek-flash",
+  "actualBrowser": true,
+  "actualCloud": true,
+  "statusQueryAnswered": true,
+  "chapterRecommendation": "T04",
+  "navigationWaitsForPlay": true,
+  "toolNames": [
+    "get_status",
+    "recommend_chapter"
+  ],
+  "voiceStillConfigured": true,
+  "errors": []
+}

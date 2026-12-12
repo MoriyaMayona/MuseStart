@@ -1,0 +1,124 @@
+#include <Arduino.h>
+#include <Wire.h>
+// MCP1 SDA40/SCL41: original five encoders.
+// MCP2 SDA36/SCL37: E6 SW/B0 A/B1 B/B2; E7 SW/B3 A/B4 B/B5.
+// MCP2 PA0..PA7: buttons K1..K8 to GND. All power = 3V3.
+// UART connector: USB CDC On Boot Disabled, Serial Monitor 115200.
+TwoWire secondBus(1);
+TwoWire* buses[2] = {&Wire, &secondBus};
+uint8_t addresses[2];
+bool ready[2] = {};
+const uint8_t busIndex[7] = {0,0,0,0,0,1,1};
+const uint8_t swPin[7] = {7,4,8,11,14,8,11};
+const uint8_t aPin[7] = {5,2,10,13,1,9,12};
+const uint8_t bPin[7] = {6,3,9,12,15,10,13};
+const int8_t lut[16] = {0,-1,1,0,1,0,0,-1,-1,0,0,1,0,1,-1,0};
+uint8_t previous[7];
+int movement[7] = {};
+long count[7] = {};
+bool pending = false;
+struct Button { bool raw; bool stable; uint32_t changed; };
+Button switches[7], keys[8];
+bool level(uint16_t ports, uint8_t pin) { return (ports >> pin) & 1; }
+uint8_t ab(uint16_t ports, int i) {
+  return (level(ports,aPin[i]) << 1) | level(ports,bPin[i]);
+}
+bool writeReg(int n, uint8_t reg, uint8_t value) {
+  TwoWire &bus = *buses[n];
+  bus.beginTransmission(addresses[n]); bus.write(reg); bus.write(value);
+  return bus.endTransmission() == 0;
+}
+bool readPorts(int n, uint16_t &ports) {
+  TwoWire &bus = *buses[n];
+  bus.beginTransmission(addresses[n]); bus.write(0x12);
+  if (bus.endTransmission(false) != 0) return false;
+  if (bus.requestFrom(addresses[n], (uint8_t)2) != 2) return false;
+  uint8_t a=bus.read(), b=bus.read();
+  ports = a | (uint16_t(b)<<8); return true;
+}
+bool updateButton(Button &button, bool value, uint32_t now) {
+  if (value != button.raw) { button.raw=value; button.changed=now; }
+  if (now-button.changed >= 30 && value != button.stable) {
+    button.stable=value; return true;
+  }
+  return false;
+}
+void startMCP(int n, int sda, int scl) {
+  TwoWire &bus = *buses[n];
+  Serial.printf("MCP%d starting: SDA%d SCL%d\n",n+1,sda,scl); Serial.flush();
+  bus.setTimeOut(30);
+  if (!bus.begin(sda,scl,100000)) { Serial.println("I2C begin failed"); return; }
+  int found=0;
+  for (uint8_t address=0x20; address<=0x27; ++address) {
+    bus.beginTransmission(address);
+    if (bus.endTransmission()==0) {
+      Serial.printf("MCP%d found 0x%02X\n", n+1,address);
+      addresses[n]=address; ++found;
+    }
+  }
+  if (found!=1) { Serial.printf("MCP%d: expected 1 device, found %d\n",n+1,found); return; }
+  // Power-cycle MCPs before test; use reset-default BANK=0.
+  bool ok=writeReg(n,0x0A,0);
+  ok &= writeReg(n,0x00,0xFF); ok &= writeReg(n,0x01,0xFF);
+  ok &= writeReg(n,0x02,0); ok &= writeReg(n,0x03,0);
+  ok &= writeReg(n,0x04,0); ok &= writeReg(n,0x05,0);
+  ok &= writeReg(n,0x0C,0xFF); ok &= writeReg(n,0x0D,0xFF);
+  uint16_t ports;
+  if (!ok || !readPorts(n,ports)) { Serial.println("MCP initialization failed"); return; }
+  for (int i=0;i<7;++i) if (busIndex[i]==n) {
+    previous[i]=ab(ports,i);
+    bool value=level(ports,swPin[i]);
+    switches[i]={value,value,millis()};
+  }
+  if (n==1) for (int i=0;i<8;++i) {
+    bool value=level(ports,i); keys[i]={value,value,millis()};
+  }
+  ready[n]=true;
+  Serial.printf("MCP%d READY\n",n+1);
+}
+void setup() {
+  Serial.begin(115200); delay(1500);
+  Serial.println("DUAL MCP: 7 encoders + 8 buttons");
+  startMCP(0,40,41); startMCP(1,36,37);
+}
+void loop() {
+  for (int n=0;n<2;++n) {
+    if (!ready[n]) continue;
+    uint16_t ports;
+    if (!readPorts(n,ports)) {
+      Serial.printf("MCP%d read error; reset after checking wiring\n",n+1);
+      ready[n]=false; continue;
+    }
+    uint32_t now=millis();
+    for (int i=0;i<7;++i) if (busIndex[i]==n) {
+      uint8_t current=ab(ports,i);
+      if (current!=previous[i]) {
+        if ((current^previous[i])==3) movement[i]=0;
+        else movement[i]+=lut[(previous[i]<<2)|current];
+        previous[i]=current;
+        // One full signal cycle per count, possibly two detents on some models.
+        if (movement[i]>=4 || movement[i]<=-4) {
+          count[i]+=movement[i]>0 ? 1 : -1; movement[i]=0; pending=true;
+        }
+      }
+      if (updateButton(switches[i],level(ports,swPin[i]),now)) {
+        Serial.printf("E%d %s\n",i+1,switches[i].stable ? "RELEASE" : "PRESS (reset)");
+        if (!switches[i].stable) { count[i]=0; movement[i]=0; pending=true; }
+      }
+    }
+    if (n==1) for (int i=0;i<8;++i) {
+      if (updateButton(keys[i],level(ports,i),now))
+        Serial.printf("K%d PA%d %s\n",i+1,i,keys[i].stable ? "RELEASE" : "PRESS");
+    }
+  }
+  uint32_t now=millis();
+  static uint32_t lastPrint=0, heartbeat=0;
+  if (pending && now-lastPrint>=50) {
+    for (int i=0;i<7;++i) Serial.printf("E%d=%ld ",i+1,count[i]);
+    Serial.println(); pending=false; lastPrint=now;
+  }
+  if (now-heartbeat>=2000) {
+    heartbeat=now; Serial.printf("[alive] MCP1=%d MCP2=%d\n",ready[0],ready[1]);
+  }
+  if (!ready[0] && !ready[1]) delay(10);
+}

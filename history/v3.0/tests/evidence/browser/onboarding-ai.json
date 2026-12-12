@@ -1,0 +1,11 @@
+{
+  "actualDeepSeek": true,
+  "isolatedStorage": true,
+  "locationAnswerCompletesOnlyLocationTask": true,
+  "nextChapterStillRequiresPlay": true,
+  "restartUsesRealTool": true,
+  "calls": [
+    "recommend_chapter",
+    "restart_practice"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "automaticWelcome": true,
+  "noOpeningButtons": true,
+  "automaticTenSecondCapture": true,
+  "firstUseDirectG01": true,
+  "microphoneClosedOnRoute": true,
+  "errors": [],
+  "provider": "mock WebSocket; real browser microphone lifecycle; actual Doubao listening pending"
+}

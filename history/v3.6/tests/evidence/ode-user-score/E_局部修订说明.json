@@ -1,0 +1,60 @@
+{
+  "status": "局部试听建议，尚未人工听检或写入课程",
+  "melody": [
+    {
+      "midi": 60,
+      "beat": 44,
+      "duration": 1
+    },
+    {
+      "midi": 62,
+      "beat": 45,
+      "duration": 1
+    },
+    {
+      "midi": 55,
+      "beat": 46,
+      "duration": 1
+    },
+    {
+      "midi": 64,
+      "beat": 47,
+      "duration": 2
+    },
+    {
+      "midi": 64,
+      "beat": 49,
+      "duration": 1
+    },
+    {
+      "midi": 65,
+      "beat": 50,
+      "duration": 1
+    },
+    {
+      "midi": 67,
+      "beat": 51,
+      "duration": 1
+    }
+  ],
+  "chords": [
+    [
+      44,
+      "Am"
+    ],
+    [
+      45,
+      "D"
+    ],
+    [
+      46,
+      "G"
+    ],
+    [
+      47,
+      "C"
+    ]
+  ],
+  "alignment": "第12小节1配Am、2配D、低音5配G、提前进入且跨小节保持的3配C；第13小节首拍不重新触发连音或和弦",
+  "duration": 8.2
+}

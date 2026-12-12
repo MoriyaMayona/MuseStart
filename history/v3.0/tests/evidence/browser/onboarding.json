@@ -1,0 +1,19 @@
+{
+  "realLocalSpeech": true,
+  "locationAnswerObserved": true,
+  "noAutoChapterJump": true,
+  "physicalPlayConfirmsNext": true,
+  "leftAndRightRequirePressRelease": true,
+  "wrongOrderDoesNotComplete": true,
+  "progressSurvivesReload": true,
+  "retryKeepsOldObservations": true,
+  "countInCancelDoesNotComplete": true,
+  "nonemptyRecordingMustBeSaved": true,
+  "playbackMustFinish": true,
+  "pauseDoesNotComplete": true,
+  "noSkillMasteryClaim": true,
+  "originalProjectUnchanged": true,
+  "errors": [],
+  "AI": "mocked response; actual audio engine and local speech",
+  "humanListeningAndAccessibilityTrial": "pending"
+}

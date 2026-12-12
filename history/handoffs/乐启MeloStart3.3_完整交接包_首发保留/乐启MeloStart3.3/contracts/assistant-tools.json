@@ -1,0 +1,635 @@
+[
+  {
+    "type": "function",
+    "name": "locate_control",
+    "description": "按演奏者面对设备的方向，查询实体控件位置和功能；以此工具位置为准，不依赖网页颜色或电脑键盘，不声称旧固件已校准",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "control": {
+          "type": "string",
+          "enum": [
+            "assistant",
+            "record",
+            "play",
+            "meter",
+            "volume",
+            "bpm",
+            "tonic",
+            "scale",
+            "style",
+            "tone",
+            "chords",
+            "piano",
+            "auditions",
+            "matrix",
+            "manual",
+            "presets"
+          ]
+        }
+      },
+      "required": [
+        "control"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "type": "function",
+    "name": "restart_practice",
+    "description": "仅引导模式：请求从头复习当前章。先询问确认，用户按原播放键后才重新讲解并操作；不立即重置，不声称已开始。保留原记录和录音",
+    "parameters": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    }
+  },
+  {
+    "type": "function",
+    "name": "recording_setup",
+    "description": "分轨入口逐步设置。new明确新建，existing继续，update补充或修改已明确的值，defaults仅用户明确同意推荐默认时使用，cancel取消。未说的字段必须null，不替用户猜值；按next逐项提问。仅暂存设置，最后请用户按录制键确认。",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "action": {
+          "type": "string",
+          "enum": [
+            "new",
+            "existing",
+            "update",
+            "defaults",
+            "cancel"
+          ]
+        },
+        "title": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 100
+        },
+        "meter": {
+          "anyOf": [
+            {
+              "type": "string",
+              "enum": [
+                "2/4",
+                "3/4",
+                "4/4",
+                "5/4",
+                "6/4",
+                "6/8",
+                "9/8",
+                "12/8"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "bpm": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 40,
+          "maximum": 180
+        },
+        "bars": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1,
+          "maximum": 1024
+        },
+        "tonic": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 11
+        },
+        "scaleId": {
+          "anyOf": [
+            {
+              "type": "string",
+              "enum": [
+                "major",
+                "minor",
+                "harmonicMinor",
+                "dorian",
+                "mixolydian",
+                "lydian",
+                "phrygian",
+                "locrian"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "projectId": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 128
+        }
+      },
+      "required": [
+        "action",
+        "title",
+        "meter",
+        "bpm",
+        "bars",
+        "tonic",
+        "scaleId",
+        "projectId"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "type": "function",
+    "name": "set_key_speech",
+    "description": "开启或关闭当前模式按键播报，不改变音乐音量或录制内容",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "enabled": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "enabled"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "type": "function",
+    "name": "save_project",
+    "description": "命名保存当前已录内容，不重新录制。rename重命名当前作品，copy另存独立副本保留原作；title为真实作品名；命名保存默认both：可编辑工程与全曲WAV。说保存为某名字但未区分重命名/副本时先澄清；仅新建空白项目不能代替保存当前录制。",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "operation": {
+          "type": "string",
+          "enum": [
+            "rename",
+            "copy"
+          ]
+        },
+        "formats": {
+          "type": "string",
+          "enum": [
+            "project",
+            "wav",
+            "both"
+          ]
+        }
+      },
+      "required": [
+        "title",
+        "operation",
+        "formats"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "type": "function",
+    "name": "create_project",
+    "description": "明确新建意图后创建独立作品，不覆盖当前作品；guided为true时准备三轨任务，用户按R才录制",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "bpm": {
+          "type": "integer",
+          "minimum": 40,
+          "maximum": 180
+        },
+        "meter": {
+          "type": "string",
+          "enum": [
+            "2/4",
+            "3/4",
+            "4/4",
+            "5/4",
+            "6/4",
+            "6/8",
+            "9/8",
+            "12/8"
+          ]
+        },
+        "bars": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1024
+        },
+        "tonic": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 11
+        },
+        "scaleId": {
+          "type": "string",
+          "enum": [
+            "major",
+            "minor",
+            "harmonicMinor",
+            "dorian",
+            "mixolydian",
+            "lydian",
+            "phrygian",
+            "locrian"
+          ]
+        },
+        "guided": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "title",
+        "bpm",
+        "meter",
+        "bars",
+        "tonic",
+        "scaleId",
+        "guided"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "type": "function",
+    "name": "open_project",
+    "description": "根据状态中的作品ID明确选择已有作品；不会录制",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "projectId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128
+        }
+      },
+      "required": [
+        "projectId"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "type": "function",
+    "name": "composition_task",
+    "description": "当前作品当前段的三轨任务：start开始或恢复；pause暂停；continue明确接受提前结束并继续下一轨；retry重录当前未完成轨；都不自动开录",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "action": {
+          "type": "string",
+          "enum": [
+            "start",
+            "pause",
+            "continue",
+            "retry"
+          ]
+        }
+      },
+      "required": [
+        "action"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "type": "function",
+    "name": "get_status",
+    "description": "查询当前模式、章节、段落、录制状态和设置",
+    "parameters": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    }
+  },
+  {
+    "type": "function",
+    "name": "recommend_chapter",
+    "description": "推荐章节；只准备跳转，请用户按播放键确认",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "chapterId": {
+          "type": "string",
+          "enum": [
+            "G01",
+            "G02",
+            "G03",
+            "G04",
+            "G05",
+            "G06",
+            "G07",
+            "P01",
+            "P02",
+            "P03",
+            "P04",
+            "P05",
+            "T01",
+            "T02",
+            "T03",
+            "T04",
+            "T05",
+            "T06",
+            "T07",
+            "T08"
+          ]
+        }
+      },
+      "required": [
+        "chapterId"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "type": "function",
+    "name": "select_mode",
+    "description": "选择功能；教学只准备跳转",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "mode": {
+          "type": "string",
+          "enum": [
+            "onboarding",
+            "performanceLesson",
+            "theoryLesson",
+            "multitrack",
+            "free"
+          ]
+        }
+      },
+      "required": [
+        "mode"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "type": "function",
+    "name": "prepare_recording",
+    "description": "参数问清后准备录制；不会开始录制，用户须按录制键。续写指用户继续演奏",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "track": {
+          "type": "string",
+          "enum": [
+            "melody",
+            "drums",
+            "chords"
+          ]
+        },
+        "meter": {
+          "type": "string",
+          "enum": [
+            "2/4",
+            "3/4",
+            "4/4",
+            "5/4",
+            "6/4",
+            "6/8",
+            "9/8",
+            "12/8"
+          ]
+        },
+        "bpm": {
+          "type": "integer",
+          "minimum": 40,
+          "maximum": 180
+        },
+        "bars": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1024
+        },
+        "edit": {
+          "type": "string",
+          "enum": [
+            "replace",
+            "overdub"
+          ]
+        }
+      },
+      "required": [
+        "track",
+        "meter",
+        "bpm",
+        "bars",
+        "edit"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "type": "function",
+    "name": "select_tracks",
+    "description": "选择回听声部，不自动播放",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "tracks": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "melody",
+              "drums",
+              "chords"
+            ]
+          },
+          "minItems": 1,
+          "maxItems": 3,
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "tracks"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "type": "function",
+    "name": "set_playback_range",
+    "description": "选择全曲、当前段、小节或自由伴奏循环；不自动播放。非bars时fromBar/toBar填1即可",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "scope": {
+          "type": "string",
+          "enum": [
+            "section",
+            "bars",
+            "song",
+            "live"
+          ]
+        },
+        "fromBar": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1024
+        },
+        "toBar": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1024
+        }
+      },
+      "required": [
+        "scope",
+        "fromBar",
+        "toBar"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "type": "function",
+    "name": "transport",
+    "description": "播放、暂停、停止；不能启动录制或确认教学跳转",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "action": {
+          "type": "string",
+          "enum": [
+            "play",
+            "pause",
+            "stop"
+          ]
+        }
+      },
+      "required": [
+        "action"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "type": "function",
+    "name": "report_understanding",
+    "description": "记录掌握反馈；继续只推荐下一章，需播放键确认",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "report": {
+          "type": "string",
+          "enum": [
+            "understood",
+            "unsure",
+            "repeat",
+            "skip",
+            "continue"
+          ]
+        }
+      },
+      "required": [
+        "report"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "type": "function",
+    "name": "explanation",
+    "description": "控制固定教程讲解，与音乐播放独立；引导模式repeat或已完成后resume仅请求复习确认，待用户按播放键，不直接开始",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "action": {
+          "type": "string",
+          "enum": [
+            "resume",
+            "repeat",
+            "pause",
+            "exit"
+          ]
+        }
+      },
+      "required": [
+        "action"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "type": "function",
+    "name": "set_music_parameter",
+    "description": "调整已有控件，使用状态给出的选项ID",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "parameter": {
+          "type": "string",
+          "enum": [
+            "volume",
+            "bpm",
+            "tonic",
+            "scale",
+            "meter",
+            "style",
+            "tone"
+          ]
+        },
+        "value": {
+          "type": "string",
+          "maxLength": 100
+        }
+      },
+      "required": [
+        "parameter",
+        "value"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "type": "function",
+    "name": "undo",
+    "description": "撤销最近一次已保存编辑",
+    "parameters": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    }
+  },
+  {
+    "type": "function",
+    "name": "cancel_navigation",
+    "description": "取消待确认教学跳转",
+    "parameters": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    }
+  }
+]

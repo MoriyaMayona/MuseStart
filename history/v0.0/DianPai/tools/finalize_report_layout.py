@@ -1,0 +1,2 @@
+from pathlib import Path
+p=Path('DianPai/tools/build_design_report.py');s=p.read_text(encoding='utf-8');s=s.replace('gap.paragraph_format.line_spacing=Pt(1);','gap.paragraph_format.line_spacing=Pt(6);');s=s.replace('旋转结束后仅播报最终值，不连续朗读中间读数。','旋转结束后仅播报最终值，不连续朗读中间读数。操作播报自锁键用于开启或关闭非矩阵操作提示。');s=s.replace('再试听音色、按格编排、播放或暂停、选择乐段，最后保存与导出。','再试听音色、按格编排、选择乐段，最后保存与导出。播放可继续当前位置，暂停保留位置，从头播放则立即返回起点；循环重复当前乐段，串联按作品顺序播放多个乐段。');p.write_text(s,encoding='utf-8')

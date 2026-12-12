@@ -1,0 +1,15 @@
+{
+  "noEntryForm": true,
+  "realSpokenOpening": true,
+  "oneQuestionPerMissingField": true,
+  "changesBeforeConfirmation": true,
+  "originalUntouchedBeforeR": true,
+  "physicalRConfirms": true,
+  "threeTracksCompleted": true,
+  "continueReadsExistingSettings": true,
+  "existingWorkPreserved": true,
+  "cancelSafe": true,
+  "errors": [],
+  "cloud": "tool boundary exercised; provider tested separately",
+  "humanListening": "pending"
+}

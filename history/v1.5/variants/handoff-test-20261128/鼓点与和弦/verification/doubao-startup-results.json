@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "checks": [
+    "Python实际启动HTTP及WebSocket",
+    "旧点拍占用端口时自动另选实际HTTP地址",
+    "HTTP与WS就绪后才允许打开页面",
+    "私有配置不被静态服务暴露",
+    "启动脚本调用Python依赖检查入口"
+  ],
+  "configured": true,
+  "textConfigured": false,
+  "limitations": [
+    "未自动点击Windows批处理图标或验证系统默认浏览器。"
+  ]
+}

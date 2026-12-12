@@ -1,0 +1,13 @@
+{
+  "frontPanelTasks": true,
+  "sidePanelTasks": true,
+  "topStyleToneAndAudition": true,
+  "presetThenManualThenMatrix": true,
+  "matrixInputOnlyAdoptedAfterConfirmation": true,
+  "manualAtFarthestWebPosition": true,
+  "locationToolUsesPhysicalAnchors": true,
+  "originalProjectUnchanged": true,
+  "errors": [],
+  "realHardware": "not connected or flashed",
+  "humanListening": "pending"
+}

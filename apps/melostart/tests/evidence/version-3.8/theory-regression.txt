@@ -1,0 +1,2 @@
+PASS theory entry without menu through physical play and voice
+PASS wrong input, stored recovery, own versus demo distinction, matrix feedback

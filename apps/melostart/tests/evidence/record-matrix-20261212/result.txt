@@ -1,0 +1,3 @@
+PASS announcement completes before count-in; repeated R cancels and stale callback cannot start; P15 matrix query and record gate identify surplus cells
+
+Unit:106 passed; first browser assertion failed because immediate speech completion advanced caption and unchanged target matched. Retested with actual surplus cell and full speech text: passed. Real speech/hardware pending.

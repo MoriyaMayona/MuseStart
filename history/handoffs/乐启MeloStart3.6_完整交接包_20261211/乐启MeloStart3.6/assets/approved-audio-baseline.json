@@ -1,0 +1,102 @@
+{
+  "confirmation": "用户确认迁入新页面后的听感没问题",
+  "date": "2026-12-08",
+  "files": [
+    {
+      "file": "public/stable-engine/js/app.js",
+      "sha256": "f95b0908ef1274c9142ab0ba60b65f0367d1c987b5e4c37591b464742602580d"
+    },
+    {
+      "file": "public/stable-engine/js/balance.js",
+      "sha256": "3698bac051e3135f30627dcc4f0a44518161d3968dc7e7585c1ae3cd8f751c63"
+    },
+    {
+      "file": "public/stable-engine/js/chord-data.js",
+      "sha256": "46f96c6ad4cba50b7bd55339decaaf5adce1754d2aaa3def1d244da658a968cf"
+    },
+    {
+      "file": "public/stable-engine/js/chord-rules.js",
+      "sha256": "cc45f57f77c4276de6d0e9282873f4d981243846a130fec54076ac30bda83ec2"
+    },
+    {
+      "file": "public/stable-engine/js/chord-ui.js",
+      "sha256": "f28356f19ee2a46d1484125be45381ef1e32bd99073d121e3d28c374146af8f1"
+    },
+    {
+      "file": "public/stable-engine/js/demo-loops.js",
+      "sha256": "6fa70b73205f23ee3e7a233c82c2274e8e99f69751f238c9ba3dae27d3db37d4"
+    },
+    {
+      "file": "public/stable-engine/js/kits.js",
+      "sha256": "c6d24968e495bf39d616e6c1f8845dd1767629b0b8333590730830eebe6875b1"
+    },
+    {
+      "file": "public/stable-engine/js/legacy-patterns.js",
+      "sha256": "f75e45dab3bf8e1ef5ad01438ca925e75ab9914395d164a42235596c7d683695"
+    },
+    {
+      "file": "public/stable-engine/js/sample-bank.js",
+      "sha256": "a7e8821af1003f4c99f10c712e95bdb060678c86acda41c8f4376dcbecc87945"
+    },
+    {
+      "file": "public/stable-engine/js/synth-engine.js",
+      "sha256": "945fa30dfb32bd795ae7b6a8677df1b7f35fbdbae25f0f186d28a2bed1b00807"
+    },
+    {
+      "file": "public/stable-engine/js/utils.js",
+      "sha256": "2016e7543cef2ad8f961585f7fd217579b352e6ae0a49581f1d517486621a664"
+    },
+    {
+      "file": "public/static/sample-acoustic_grand_piano.json",
+      "sha256": "72ccd735d9cbb81b82becf0f2b61aeb6683d2fd5ba2f78288eddb688aabe866c"
+    },
+    {
+      "file": "public/static/sample-acoustic_guitar_nylon.json",
+      "sha256": "8d98a2d8bd940de8a814bb974e2dfb341b9cd663e73da79a0237d3c476969f73"
+    },
+    {
+      "file": "public/static/sample-alto_sax.json",
+      "sha256": "89879bbd2375e8c4c66ea0632570edb11a137b67f8d317e699841d109393e7dd"
+    },
+    {
+      "file": "public/static/sample-catalog.json",
+      "sha256": "073fef168b1c4b09ba37627d6c700a36b79819005aac864025153caf18743785"
+    },
+    {
+      "file": "public/static/sample-cello.json",
+      "sha256": "5185919efa315e07b7d082f5e34fba6a953317fb182a71dce1b7c82224ff275e"
+    },
+    {
+      "file": "public/static/sample-clarinet.json",
+      "sha256": "989ca8ae6989a3cca50277795f70a741f7fec34969f30635f411be3f1c7cdca8"
+    },
+    {
+      "file": "public/static/sample-electric_piano_1.json",
+      "sha256": "f16e42e368f22032950af3dd3fb30f70de9937de98adae832f0c2f6495adcecf"
+    },
+    {
+      "file": "public/static/sample-flute.json",
+      "sha256": "dc3789513938afd085a67e18c79556620aea955af5f848aef22435a95f490cc5"
+    },
+    {
+      "file": "public/static/sample-harmonica.json",
+      "sha256": "cf6ad3576759d9e77c996389201cff82cb116df5f78d47eb6d01d7154a9b9b18"
+    },
+    {
+      "file": "public/static/sample-string_ensemble_1.json",
+      "sha256": "46483059cbe20e88a64c2de3104f3ec51783e200422a8ccc05168cb7d7b68baa"
+    },
+    {
+      "file": "public/static/sample-trumpet.json",
+      "sha256": "f9a6278f4ff3e57f6ca20b548be6f2cf79a523ec2ee7b5ddcd5dd57e2edffcef"
+    },
+    {
+      "file": "public/static/sample-vibraphone.json",
+      "sha256": "32520b33acd93aa56897e58b7b9d46c2285b2906e08e1700a7e811f5db6103d9"
+    },
+    {
+      "file": "public/static/sample-violin.json",
+      "sha256": "2eeb9539b2ffbc36dcbcd65b96163d138aef129d1b1f296f0f12c556513aff50"
+    }
+  ]
+}

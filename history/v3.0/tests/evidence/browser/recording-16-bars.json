@@ -1,0 +1,13 @@
+{
+  "realTimeTest": true,
+  "meter": "4/4",
+  "bpm": 60,
+  "bars": 16,
+  "recordedSeconds": 64,
+  "countInSeconds": 4,
+  "wallSeconds": 68.505,
+  "progressAfter17Seconds": "录制 5/16小节 · 剩余46.8秒",
+  "stopReason": "natural",
+  "nextTrack": "drums",
+  "noManualStop": true
+}

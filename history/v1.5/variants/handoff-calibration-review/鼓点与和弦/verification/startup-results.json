@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "pageStatus": 200,
+  "service": "accompaniment-studio",
+  "dialogueConfigured": false,
+  "sttConfigured": false,
+  "checks": [
+    "真实独立Node启动入口",
+    "同源HTTP网页及API",
+    "启动脚本切换到自身目录并要求自动打开HTTP页面"
+  ],
+  "limitations": [
+    "自动化未点击Windows批处理图标或验证系统默认浏览器选择。"
+  ]
+}

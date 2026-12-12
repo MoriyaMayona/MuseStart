@@ -1,0 +1,10 @@
+{
+  "drum": {
+    "events": 2,
+    "live": true
+  },
+  "simulatedPhysicalKey": 8,
+  "pressedAndReleased": true,
+  "actualSerialHardware": "not connected",
+  "manualListening": "not performed"
+}

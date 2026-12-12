@@ -1,0 +1,12 @@
+node_modules/
+.npm-cache/
+tests/tmp/
+dist/
+__pycache__/
+*.pyc
+.env
+.local/
+runtime/
+*.sqlite*
+*.log
+releases/*

@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-27",
+  "passed": true,
+  "pythonProtocolTestsPassed": 13,
+  "javascriptControlTestsPassed": 9,
+  "browserChecksPassed": 21,
+  "startupChecksPassed": 5,
+  "browserErrors": [],
+  "realCloudAttempted": false,
+  "realCloudConfigurationPresent": false,
+  "microphonePrivacy": "Only explicitly started Chrome fake audio device in automated tests; no real microphone recording or audio files.",
+  "oldSourcesPreserved": true,
+  "notes": [
+    "Previous Node/OpenAI tests and source remain historical; default startup and npm test now use the Python/Doubao migration.",
+    "Real user ASR, speaker echo cancellation and real cloud text/voice remain unverified due to absent credentials."
+  ]
+}

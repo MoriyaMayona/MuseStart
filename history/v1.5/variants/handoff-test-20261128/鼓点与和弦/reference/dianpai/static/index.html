@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#15191c">
+  <title>点拍 · 音乐工作台</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#instrument-area">跳到演奏区</a>
+<header class="app-header">
+  <a class="brand" href="#instrument-area" aria-label="点拍音乐工作台">
+    <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    <span class="brand-name">点拍<span class="brand-caption">让音乐，触手可及</span></span>
+  </a>
+  <nav class="main-nav" aria-label="工作台导航"><a class="nav-current" href="#instrument-area">演奏工作台</a><a href="#edit-area">作品编辑</a><a href="#hardware-panel">设备连接</a></nav>
+  <div class="header-actions"><span id="connection" class="connection-pill">本地运行</span><button id="audio" class="audio-enable">开启声音</button><button id="voice-open-settings" class="quiet-button">豆包设置</button><button id="help" class="quiet-button">操作说明</button></div>
+</header>
+<main>
+<section class="workspace" aria-label="音乐创作工作台">
+  <div class="workspace-heading" id="instrument-area"><div><p class="eyebrow">音乐创作工作台</p><h1 id="project-name">我的第一段音乐<span class="project-dot" aria-hidden="true"></span></h1><p class="workspace-description">从一个拍点、一段旋律，开始你的创作。</p></div><a class="teacher-shortcut" href="#teacher-panel"><span aria-hidden="true">✦</span> 找教学伙伴</a></div>
+  <div class="toolbar" aria-label="播放控制">
+    <div class="transport-buttons"><button data-action="play" class="primary play-button"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m7 4 9 6-9 6z" fill="currentColor"/></svg>播放</button><button data-action="pause"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 4h3v12H6zm5 0h3v12h-3z" fill="currentColor"/></svg>暂停</button><button data-action="restart" class="restart-button" title="从当前小节开头播放"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 4v12m10-12-9 6 9 6z" fill="currentColor" stroke="currentColor"/></svg>从头</button></div>
+    <span class="toolbar-divider" aria-hidden="true"></span><select id="playmode" aria-label="播放方式"><option value="bar">当前小节循环</option><option value="chain">前四小节串联循环</option></select>
+    <div class="position-display"><span class="position-led" aria-hidden="true"></span><span id="clock">第1小节 · 待播放</span></div><button data-action="query" class="quiet-button query-position">查询位置</button>
+  </div>
+  <section class="key-teaching" aria-labelledby="key-teaching-title">
+    <div class="section-heading"><div><p class="eyebrow">实体琴键 · 固定音高</p><h2 id="key-teaching-title">和豆包聊一聊，学会找到每个音</h2></div><span id="hardware-link" class="grid-badge">等待 USB 连接</span></div>
+    <p class="fine">使用者视角：第一排远离身体，第二排靠近身体。排列示意，不表示两排的横向对齐距离；点击音名仅在网页试听。</p>
+    <div class="row natural-voice-start"><button id="key-voice-start" class="primary">和豆包开始对话</button><button id="key-voice-stop" disabled>结束对话</button><label class="inline-label"><input type="checkbox" id="key-auto-voice">教学模式（报音名并示范琴音）</label><span id="key-voice-state" class="fine">连接后直接说话，豆包会结合实际按键与你交流。</span></div>
+    <p id="teaching-mode-status" class="mode-status" role="status" aria-live="polite">普通演奏 · 按键只发琴音</p>
+    <p class="fine">直接说“开启教学模式”“关闭教学模式”“把豆包音量调小一点”或“琴键音量调到80%”。只说“调大音量”时，豆包会先问你要调整哪一种。</p>
+    <div class="audio-levels"><label for="piano-volume">电脑琴音 / 音乐 <output id="piano-volume-value">85%</output><input id="piano-volume" type="range" min="0" max="100" value="85" aria-label="电脑琴音与音乐音量"></label><label for="voice-volume">豆包音量 <output id="voice-volume-value">45%</output><input id="voice-volume" type="range" min="0" max="100" value="45" aria-label="豆包音量"></label></div>
+    <div class="physical-row"><span>第一排 · 远</span><div id="physical-row-1" class="physical-key-row"></div><small>右端</small></div>
+    <div class="physical-row"><span>第二排 · 近</span><div id="physical-row-2" class="physical-key-row"></div></div>
+    <p id="key-current" role="status" aria-live="polite">等待实体琴键。</p><p id="hw-audio-warning" hidden>还未开启电脑声音，请点页面顶部“开启声音”。按键信息仍会正常记录。</p>
+    <div class="row key-teaching-actions"><label for="key-target">目标音</label><select id="key-target"></select><button id="key-locate">告诉我位置</button><button id="key-guide-start" class="primary">开始寻键练习</button><button id="key-guide-stop" disabled>结束寻键</button></div>
+    <p id="key-feedback" role="status" aria-live="polite"></p>
+    <div class="row"><button id="key-identify">我按了什么</button><button id="key-layout">查看按键排布</button><button id="key-verify">逐键核对接线</button><label class="inline-label"><input type="checkbox" id="key-narration">普通演奏也显示音名记录</label></div>
+    <p class="fine">开始对话后，可以自由提问：“我刚按了什么？”“比它高一个八度在哪？”“没听懂，换个方法教我。”默认普通演奏，按键只发琴音。开启教学模式后，每次实体按键由豆包主动报音名，再由电脑播放准确琴音；教学时请等琴音结束再按下一个键。自由提问和位置指导同时可用；下方按钮也可单独显示文字提示。只检测按下与松开，不能检测手指触摸。</p>
+  </section>
+  <div class="faces">
+    <section class="face top" aria-labelledby="top-title">
+      <div class="face-heading"><div class="panel-title"><span class="panel-number">01</span><div><h2 id="top-title">节奏与旋律</h2><p>顶面演奏区</p></div></div><span id="grid-caption" class="grid-badge">4/4 · 细分2 · 8格有效</span></div>
+      <div class="top-content">
+        <div class="matrix-section"><div class="subsection-heading"><h3>节奏矩阵</h3><span>12 × 4</span></div><div class="matrix-labels"><i></i><span>开镲</span><span>闭镲</span><span>拍手</span><span>底鼓</span></div><div id="matrix"></div><div class="matrix-footer"><p id="alignment">实体与作品已对齐</p><button id="matrix-mode" class="small-button">矩阵：鼓点</button></div></div>
+        <div class="melody"><div class="subsection-heading"><h3>旋律键组</h3><span>14 KEYS</span></div><div class="keyboard-legend"><span>音级</span><span>音名</span></div><div id="keys"></div><p class="key-hint"><span class="tiny-dot" aria-hidden="true"></span>第8键固定为中央 C（C4）</p></div>
+      </div>
+      <div class="panel-footnote"><span class="footnote-mark" aria-hidden="true">↳</span>按住琴键试听，松开结束。旋律通过“确认写入”加入作品。</div>
+    </section>
+    <section class="face front" aria-labelledby="front-title">
+      <div class="face-heading"><div class="panel-title"><span class="panel-number">02</span><div><h2 id="front-title">和弦与控制</h2><p>前面操作区</p></div></div><span class="panel-tag">固定键位</span></div>
+      <div class="front-content">
+        <div class="front-left"><div class="subsection-heading"><h3>鼓声试听</h3><span>A—D</span></div><div id="pads"></div><div class="chords-knobs"><div class="chord-column"><div class="subsection-heading"><h3>和弦</h3></div><div id="chords"></div></div><div class="knob-column"><div class="subsection-heading"><h3>参数调节</h3></div><div id="knobs"></div></div></div></div>
+        <div class="front-right"><button id="talk" aria-label="开始对话或打断讲解"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="12" rx="3" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M6 10v2a6 6 0 0 0 12 0v-2M12 18v3m-3 0h6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><small>语音伙伴</small></button><div class="bar-selector"><p>小节选择</p><button id="group-up" aria-label="上翻组">⌃</button><div id="six"></div><button id="group-down" aria-label="下翻组">⌄</button></div><div class="switches"><label><input type="checkbox" id="metronome"><span>节拍器</span></label><label><input type="checkbox" id="narration" checked><span>操作播报</span></label><button data-action="undo" class="small-button">↶ 撤销</button></div><div class="functions"><button data-action="save"><span aria-hidden="true">▣</span><small>保存</small></button><button data-action="export"><span aria-hidden="true">↥</span><small>导出</small></button><button data-action="record" class="record-button"><span aria-hidden="true">●</span><small>录制</small></button><button data-action="pause"><span aria-hidden="true">Ⅱ</span><small>暂停</small></button><button data-action="play"><span aria-hidden="true">▶</span><small>播放</small></button></div></div>
+      </div>
+      <div class="panel-footnote"><span class="footnote-mark" aria-hidden="true">↳</span>先试听，再写入。入门模式可编辑第8自定义和弦。</div>
+    </section>
+  </div>
+  <section class="edit" id="edit-area" aria-labelledby="edit-title">
+    <div class="section-heading"><div><p class="eyebrow">编写与调整</p><h2 id="edit-title">作品编辑</h2></div><span id="coordinate" class="coordinate-badge"></span></div>
+    <div class="editor-toolbar"><div class="track-tabs" role="group" aria-label="编辑音轨"><button data-track="drums">鼓轨</button><button data-track="melody">旋律轨</button><button data-track="chords">和弦轨</button></div><button data-action="select-track" class="quiet-button">六键临时选轨</button><button id="query-matrix" class="quiet-button">查询对齐位置</button></div>
+    <div class="write-controls"><label>写入位置<select id="pos"></select></label><label>持续时长<select id="duration"></select></label><button data-action="write" class="primary">＋ 确认写入</button></div>
+    <p id="write-status">旋律和和弦按键只试听；进入写入时才修改作品。</p><div id="events"></div><div id="pending" hidden><p id="pending-text"></p><div class="row"><button data-action="confirm" class="primary">确认</button><button data-action="take-preview">试听片段</button><button data-action="cancel">取消／丢弃</button></div></div>
+    <div class="editor-footer"><div class="mute-controls"><label><input type="checkbox" id="mute-drums">静音鼓</label><label><input type="checkbox" id="mute-melody">静音旋律</label><label><input type="checkbox" id="mute-chords">静音和弦</label><button data-action="end-solo" class="quiet-button">结束独听</button></div><div class="row"><button id="json-import">导入 JSON</button><input id="file" hidden type="file" accept=".json"><button id="wav">导出 WAV</button></div></div>
+  </section>
+  <details class="settings"><summary><span class="details-icon" aria-hidden="true">⚙</span><span>音乐设置<span class="summary-note">拍号、和弦调性与编辑</span></span></summary><div class="settings-content"><div class="row"><label>分子<input id="numerator" type="number" min="1" max="12" value="4"></label><label>分母<select id="denominator"><option>4</option><option>8</option><option>16</option></select></label><label>细分<select id="sub"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></label><button id="apply-grid">应用网格</button><label>速度<input id="bpm" type="number" min="30" max="200" value="88"></label><span id="bpm-unit" class="fine"></span></div><div class="row"><label>和弦主音<select id="tonic"></select></label><label>和弦音阶<select id="scale"></select></label><button id="apply-scale">选择作品移调范围</button><span class="fine">实体旋律键始终保持固定音高。</span><label class="inline-label"><input id="advanced" type="checkbox">进阶权限</label></div><div class="row"><button data-action="edit-chord">编辑这个和弦</button><button data-action="confirm-chord">保存和弦修改</button><button data-action="cancel-chord">取消修改</button></div><p id="slot-status"></p><div class="row"><button id="reset-project">新建空作品</button><button id="demo-load">载入原创示范</button></div></div></details>
+  <details class="hardware" id="hardware-panel"><summary><span class="details-icon" aria-hidden="true">⌁</span><span>设备连接<span class="summary-note">Arduino Mega / ESP32 · USB 串口</span></span></summary><div class="settings-content"><p class="hardware-intro">USB 连接设备后，刷新并选择对应串口。电脑负责发声，Mega 负责读取按键。</p><div class="hardware-status-row"><button id="ports-refresh">刷新串口</button><p id="hw-status">等待连接</p></div><div id="ports"></div><p class="fine">115200 波特率；先开启声音，并只保留一个工作台连接硬件。Mega 启动校准时保持所有键松开约1秒。</p><details class="hardware-debug"><summary>无硬件事件测试</summary><textarea id="inject-text" rows="2" aria-label="硬件测试事件">{"v":1,"type":"audition","row":3}</textarea><button id="inject">发送测试事件</button></details></div></details>
+  <footer class="workspace-footer"><span><i class="tiny-dot" aria-hidden="true"></i>本地音乐引擎</span><span>鼓点 · 旋律 · 和弦，让想法成为声音</span></footer>
+</section>
+<aside id="teacher-panel" aria-label="教学伙伴">
+  <div class="teacher-head"><div><span class="eyebrow">一起探索音乐</span><h2>教学伙伴</h2></div><span id="model">豆包 Seeduplex</span></div>
+  <section class="voice-panel" aria-label="豆包实时语音"><div class="voice-identity"><div class="voice-avatar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><span class="voice-type"><i class="tiny-dot" aria-hidden="true"></i>实时语音</span></div><h3>音乐的第一步，<br>我们一起。</h3><p class="voice-description">问问按键怎么用，或让它陪你<br class="desktop-break">完成一段自己的音乐。</p><div class="voice-main-actions"><button id="voice-start" class="primary"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3 4 5c-1 1-1 3 0 6s6 8 9 9 5 1 6 0l2-3-5-3-2 2c-2-1-5-4-6-6l2-2z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>开始语音对话</button><button id="voice-stop" disabled>结束</button></div><p id="voice-status" role="status" aria-live="polite">准备好后，开始一段对话。</p><div class="voice-tools"><button id="voice-interrupt">打断讲解</button><button id="voice-mute">暂停麦克风</button><button id="voice-return">返回对话</button></div><details id="voice-settings"><summary>豆包设置<span class="summary-note">密钥与声音</span></summary><label for="voice-api-key">API Key</label><input id="voice-api-key" type="password" autocomplete="off" spellcheck="false" placeholder="粘贴豆包语音 API Key"><p id="voice-key-status" class="fine">密钥仅保存在本机。</p><details><summary>音色与语速</summary><label for="voice-id">全双工音色 ID</label><input id="voice-id" value="zh_female_vv_jupiter_bigtts" spellcheck="false"><label for="voice-speed">语速（-50 到 100）</label><input id="voice-speed" type="number" min="-50" max="100" value="-10"></details><button id="voice-save">保存豆包设置</button></details><p class="voice-privacy">对话时上传声音与操作状态；结束即释放麦克风。音乐播放时暂停收音，可点“返回对话”继续。</p></section>
+  <section class="lesson-card" aria-labelledby="lesson-title"><div class="lesson-card-heading"><h3>今日练习</h3><span class="lesson-icon" aria-hidden="true">↗</span></div><select id="course" aria-label="选择学习任务"></select><p id="progress"></p><h3 id="lesson-title"></h3><p id="lesson-body"></p><div class="task"><span class="task-label">试着做一做</span><p id="task"></p></div><div class="course-actions"><button data-action="demo">▷ 听示范</button><button data-action="check">检查练习</button><button data-action="hint">给点提示</button><button data-action="next" class="primary">下一步 →</button></div><p id="feedback" role="status"></p></section>
+  <section class="chat-card"><h3>对话与操作记录</h3><div id="chat" role="log" aria-live="polite"></div><form id="chat-form"><label for="message">本地文字指令</label><div class="row"><input id="message" placeholder="例如：查询、暂停、选旋律轨"><button id="send" aria-label="发送本地指令">发送</button></div></form><p class="fine">产品讲解使用实时语音；文字框执行本地操作指令。</p></section>
+  <p class="prototype-note">软件仿真工作台 · 实体触觉、麦克风和教学效果需实际验证。</p>
+</aside>
+</main>
+<div id="toast" role="status" aria-live="polite"></div>
+<dialog id="help-dialog"><div class="dialog-heading"><div><p class="eyebrow">随时可以停下来，再试一次</p><h2>点拍使用说明</h2></div><button id="close-help">关闭</button></div><p>先开启声音，选择学习任务并听示范。矩阵时间从上到下；48键中只播放有效排，默认4/4细分2，8格有效。14枚琴键固定为C3到B4的白键，第8键是中央C。</p><p>换小节或矩阵用途后先全复位，再按目标内容对齐。冻结期间只记录实体状态，不写入目标作品。“查询对齐位置”会告诉你具体位置。</p><p>旋钮1调节主音、音阶及和弦属性；旋钮2调节速度、音量、拍号、细分和音色。入门保护前7个和弦槽，第8槽可编辑。</p><p>六键默认选小节，临时选轨时1鼓、2旋律、3和弦，选后再选小节。录制需确认目标、等待预备拍，试听并保留后才替换原内容。</p><p>豆包设置填写密钥后，开始语音对话并授权麦克风。音乐播放时暂停收音；点“返回对话”暂停音乐继续交流。Esc结束对话并停止音乐。本地课程可独立使用。</p><p>Arduino Mega通过USB传输按键事件，声音由电脑生成。连接串口前关闭Arduino串口监视器，校准时保持所有键松开。</p><p class="fine">原创练习《初见四拍》。课程参考 <a href="https://learningmusic.ableton.com/">Ableton Learning Music</a> 与 <a href="https://openmusictheory.github.io/triads.html">Open Music Theory</a>。</p></dialog>
+<script type="module" src="app.mjs"></script>
+</body>
+</html>

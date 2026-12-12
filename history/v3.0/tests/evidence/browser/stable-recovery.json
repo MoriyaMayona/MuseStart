@@ -1,0 +1,720 @@
+{
+  "presets": [
+    {
+      "style": "pop",
+      "index": 0,
+      "running": true,
+      "peak": 0.3411813974380493
+    },
+    {
+      "style": "pop",
+      "index": 1,
+      "running": true,
+      "peak": 0.3012467622756958
+    },
+    {
+      "style": "pop",
+      "index": 2,
+      "running": true,
+      "peak": 0.3377976417541504
+    },
+    {
+      "style": "rock",
+      "index": 0,
+      "running": true,
+      "peak": 0.3040256202220917
+    },
+    {
+      "style": "rock",
+      "index": 1,
+      "running": true,
+      "peak": 0.4054587185382843
+    },
+    {
+      "style": "rock",
+      "index": 2,
+      "running": true,
+      "peak": 0.5204337239265442
+    },
+    {
+      "style": "blues",
+      "index": 0,
+      "running": true,
+      "peak": 0.4544808566570282
+    },
+    {
+      "style": "blues",
+      "index": 1,
+      "running": true,
+      "peak": 0.34777823090553284
+    },
+    {
+      "style": "blues",
+      "index": 2,
+      "running": true,
+      "peak": 0.30593571066856384
+    },
+    {
+      "style": "rnb",
+      "index": 0,
+      "running": true,
+      "peak": 0.3365931510925293
+    },
+    {
+      "style": "rnb",
+      "index": 1,
+      "running": true,
+      "peak": 0.27022525668144226
+    },
+    {
+      "style": "rnb",
+      "index": 2,
+      "running": true,
+      "peak": 0.3365266025066376
+    },
+    {
+      "style": "reggae",
+      "index": 0,
+      "running": true,
+      "peak": 0.2835986614227295
+    },
+    {
+      "style": "reggae",
+      "index": 1,
+      "running": true,
+      "peak": 0.39062681794166565
+    },
+    {
+      "style": "reggae",
+      "index": 2,
+      "running": true,
+      "peak": 0.2426854521036148
+    },
+    {
+      "style": "hiphop",
+      "index": 0,
+      "running": true,
+      "peak": 0.37871599197387695
+    },
+    {
+      "style": "hiphop",
+      "index": 1,
+      "running": true,
+      "peak": 0.2412954717874527
+    },
+    {
+      "style": "hiphop",
+      "index": 2,
+      "running": true,
+      "peak": 0.22820702195167542
+    },
+    {
+      "style": "classical",
+      "index": 0,
+      "running": true,
+      "peak": 0.3003973364830017
+    },
+    {
+      "style": "classical",
+      "index": 1,
+      "running": true,
+      "peak": 0.3248808681964874
+    },
+    {
+      "style": "classical",
+      "index": 2,
+      "running": true,
+      "peak": 0.45969873666763306
+    },
+    {
+      "style": "funk",
+      "index": 0,
+      "running": true,
+      "peak": 0.30397170782089233
+    },
+    {
+      "style": "funk",
+      "index": 1,
+      "running": true,
+      "peak": 0.24302023649215698
+    },
+    {
+      "style": "funk",
+      "index": 2,
+      "running": true,
+      "peak": 0.22704511880874634
+    },
+    {
+      "style": "jazz",
+      "index": 0,
+      "running": true,
+      "peak": 0.7376946210861206
+    },
+    {
+      "style": "jazz",
+      "index": 1,
+      "running": true,
+      "peak": 0.5577520728111267
+    },
+    {
+      "style": "jazz",
+      "index": 2,
+      "running": true,
+      "peak": 0.7791682481765747
+    },
+    {
+      "style": "bossa",
+      "index": 0,
+      "running": true,
+      "peak": 0.24185648560523987
+    },
+    {
+      "style": "bossa",
+      "index": 1,
+      "running": true,
+      "peak": 0.36567702889442444
+    },
+    {
+      "style": "bossa",
+      "index": 2,
+      "running": true,
+      "peak": 0.23528006672859192
+    }
+  ],
+  "chords": [
+    {
+      "style": "pop",
+      "index": 0,
+      "running": true,
+      "peak": 0.08204777538776398
+    },
+    {
+      "style": "pop",
+      "index": 1,
+      "running": true,
+      "peak": 0.09497089684009552
+    },
+    {
+      "style": "pop",
+      "index": 2,
+      "running": true,
+      "peak": 0.10241211205720901
+    },
+    {
+      "style": "pop",
+      "index": 3,
+      "running": true,
+      "peak": 0.09141387045383453
+    },
+    {
+      "style": "pop",
+      "index": 4,
+      "running": true,
+      "peak": 0.08421216160058975
+    },
+    {
+      "style": "pop",
+      "index": 5,
+      "running": true,
+      "peak": 0.08212272077798843
+    },
+    {
+      "style": "pop",
+      "index": 6,
+      "running": true,
+      "peak": 0.08505888283252716
+    },
+    {
+      "style": "pop",
+      "index": 7,
+      "running": true,
+      "peak": 0.08991947025060654
+    },
+    {
+      "style": "rock",
+      "index": 0,
+      "running": true,
+      "peak": 0.07223079353570938
+    },
+    {
+      "style": "rock",
+      "index": 1,
+      "running": true,
+      "peak": 0.09428361803293228
+    },
+    {
+      "style": "rock",
+      "index": 2,
+      "running": true,
+      "peak": 0.09532856941223145
+    },
+    {
+      "style": "rock",
+      "index": 3,
+      "running": true,
+      "peak": 0.08689708262681961
+    },
+    {
+      "style": "rock",
+      "index": 4,
+      "running": true,
+      "peak": 0.07469295710325241
+    },
+    {
+      "style": "rock",
+      "index": 5,
+      "running": true,
+      "peak": 0.0732334777712822
+    },
+    {
+      "style": "rock",
+      "index": 6,
+      "running": true,
+      "peak": 0.07254622876644135
+    },
+    {
+      "style": "rock",
+      "index": 7,
+      "running": true,
+      "peak": 0.07223080098628998
+    },
+    {
+      "style": "blues",
+      "index": 0,
+      "running": true,
+      "peak": 0.113709956407547
+    },
+    {
+      "style": "blues",
+      "index": 1,
+      "running": true,
+      "peak": 0.13418719172477722
+    },
+    {
+      "style": "blues",
+      "index": 2,
+      "running": true,
+      "peak": 0.13463379442691803
+    },
+    {
+      "style": "blues",
+      "index": 3,
+      "running": true,
+      "peak": 0.12098917365074158
+    },
+    {
+      "style": "blues",
+      "index": 4,
+      "running": true,
+      "peak": 0.10518001019954681
+    },
+    {
+      "style": "blues",
+      "index": 5,
+      "running": true,
+      "peak": 0.10317739099264145
+    },
+    {
+      "style": "blues",
+      "index": 6,
+      "running": true,
+      "peak": 0.10144166648387909
+    },
+    {
+      "style": "blues",
+      "index": 7,
+      "running": true,
+      "peak": 0.10688803344964981
+    },
+    {
+      "style": "rnb",
+      "index": 0,
+      "running": true,
+      "peak": 0.08431148529052734
+    },
+    {
+      "style": "rnb",
+      "index": 1,
+      "running": true,
+      "peak": 0.10424378514289856
+    },
+    {
+      "style": "rnb",
+      "index": 2,
+      "running": true,
+      "peak": 0.09463004767894745
+    },
+    {
+      "style": "rnb",
+      "index": 3,
+      "running": true,
+      "peak": 0.09943147003650665
+    },
+    {
+      "style": "rnb",
+      "index": 4,
+      "running": true,
+      "peak": 0.08621430397033691
+    },
+    {
+      "style": "rnb",
+      "index": 5,
+      "running": true,
+      "peak": 0.07934585958719254
+    },
+    {
+      "style": "rnb",
+      "index": 6,
+      "running": true,
+      "peak": 0.06544031202793121
+    },
+    {
+      "style": "rnb",
+      "index": 7,
+      "running": true,
+      "peak": 0.09058791399002075
+    },
+    {
+      "style": "reggae",
+      "index": 0,
+      "running": true,
+      "peak": 0.09149575978517532
+    },
+    {
+      "style": "reggae",
+      "index": 1,
+      "running": true,
+      "peak": 0.12757155299186707
+    },
+    {
+      "style": "reggae",
+      "index": 2,
+      "running": true,
+      "peak": 0.1149158775806427
+    },
+    {
+      "style": "reggae",
+      "index": 3,
+      "running": true,
+      "peak": 0.10699977725744247
+    },
+    {
+      "style": "reggae",
+      "index": 4,
+      "running": true,
+      "peak": 0.09240861237049103
+    },
+    {
+      "style": "reggae",
+      "index": 5,
+      "running": true,
+      "peak": 0.08581861108541489
+    },
+    {
+      "style": "reggae",
+      "index": 6,
+      "running": true,
+      "peak": 0.08428458869457245
+    },
+    {
+      "style": "reggae",
+      "index": 7,
+      "running": true,
+      "peak": 0.0929657369852066
+    },
+    {
+      "style": "hiphop",
+      "index": 0,
+      "running": true,
+      "peak": 0.06908802688121796
+    },
+    {
+      "style": "hiphop",
+      "index": 1,
+      "running": true,
+      "peak": 0.08316098898649216
+    },
+    {
+      "style": "hiphop",
+      "index": 2,
+      "running": true,
+      "peak": 0.058080852031707764
+    },
+    {
+      "style": "hiphop",
+      "index": 3,
+      "running": true,
+      "peak": 0.06229957193136215
+    },
+    {
+      "style": "hiphop",
+      "index": 4,
+      "running": true,
+      "peak": 0.07878079265356064
+    },
+    {
+      "style": "hiphop",
+      "index": 5,
+      "running": true,
+      "peak": 0.05766569823026657
+    },
+    {
+      "style": "hiphop",
+      "index": 6,
+      "running": true,
+      "peak": 0.05730526149272919
+    },
+    {
+      "style": "hiphop",
+      "index": 7,
+      "running": true,
+      "peak": 0.06908802688121796
+    },
+    {
+      "style": "classical",
+      "index": 0,
+      "running": true,
+      "peak": 0.07202288508415222
+    },
+    {
+      "style": "classical",
+      "index": 1,
+      "running": true,
+      "peak": 0.06609174609184265
+    },
+    {
+      "style": "classical",
+      "index": 2,
+      "running": true,
+      "peak": 0.07818908989429474
+    },
+    {
+      "style": "classical",
+      "index": 3,
+      "running": true,
+      "peak": 0.08892636001110077
+    },
+    {
+      "style": "classical",
+      "index": 4,
+      "running": true,
+      "peak": 0.07826179265975952
+    },
+    {
+      "style": "classical",
+      "index": 5,
+      "running": true,
+      "peak": 0.08929456025362015
+    },
+    {
+      "style": "classical",
+      "index": 6,
+      "running": true,
+      "peak": 0.0789288580417633
+    },
+    {
+      "style": "classical",
+      "index": 7,
+      "running": true,
+      "peak": 0.07202288508415222
+    },
+    {
+      "style": "funk",
+      "index": 0,
+      "running": true,
+      "peak": 0.043879978358745575
+    },
+    {
+      "style": "funk",
+      "index": 1,
+      "running": true,
+      "peak": 0.03671176731586456
+    },
+    {
+      "style": "funk",
+      "index": 2,
+      "running": true,
+      "peak": 0.03663662448525429
+    },
+    {
+      "style": "funk",
+      "index": 3,
+      "running": true,
+      "peak": 0.03881409391760826
+    },
+    {
+      "style": "funk",
+      "index": 4,
+      "running": true,
+      "peak": 0.038706861436367035
+    },
+    {
+      "style": "funk",
+      "index": 5,
+      "running": true,
+      "peak": 0.03960290551185608
+    },
+    {
+      "style": "funk",
+      "index": 6,
+      "running": true,
+      "peak": 0.04617790877819061
+    },
+    {
+      "style": "funk",
+      "index": 7,
+      "running": true,
+      "peak": 0.043879978358745575
+    },
+    {
+      "style": "jazz",
+      "index": 0,
+      "running": true,
+      "peak": 0.08287084102630615
+    },
+    {
+      "style": "jazz",
+      "index": 1,
+      "running": true,
+      "peak": 0.10246255993843079
+    },
+    {
+      "style": "jazz",
+      "index": 2,
+      "running": true,
+      "peak": 0.09301309287548065
+    },
+    {
+      "style": "jazz",
+      "index": 3,
+      "running": true,
+      "peak": 0.09773246943950653
+    },
+    {
+      "style": "jazz",
+      "index": 4,
+      "running": true,
+      "peak": 0.08474113047122955
+    },
+    {
+      "style": "jazz",
+      "index": 5,
+      "running": true,
+      "peak": 0.08853457123041153
+    },
+    {
+      "style": "jazz",
+      "index": 6,
+      "running": true,
+      "peak": 0.06637924164533615
+    },
+    {
+      "style": "jazz",
+      "index": 7,
+      "running": true,
+      "peak": 0.08287084102630615
+    },
+    {
+      "style": "bossa",
+      "index": 0,
+      "running": true,
+      "peak": 0.09242118895053864
+    },
+    {
+      "style": "bossa",
+      "index": 1,
+      "running": true,
+      "peak": 0.09563200920820236
+    },
+    {
+      "style": "bossa",
+      "index": 2,
+      "running": true,
+      "peak": 0.11460558325052261
+    },
+    {
+      "style": "bossa",
+      "index": 3,
+      "running": true,
+      "peak": 0.10470480471849442
+    },
+    {
+      "style": "bossa",
+      "index": 4,
+      "running": true,
+      "peak": 0.08953337371349335
+    },
+    {
+      "style": "bossa",
+      "index": 5,
+      "running": true,
+      "peak": 0.08767229318618774
+    },
+    {
+      "style": "bossa",
+      "index": 6,
+      "running": true,
+      "peak": 0.08635114133358002
+    },
+    {
+      "style": "bossa",
+      "index": 7,
+      "running": true,
+      "peak": 0.09098730981349945
+    }
+  ],
+  "tones": [
+    {
+      "id": "acoustic_grand_piano",
+      "peak": 0.11901171505451202
+    },
+    {
+      "id": "electric_piano_1",
+      "peak": 0.1462898850440979
+    },
+    {
+      "id": "string_ensemble_1",
+      "peak": 0.09320061653852463
+    },
+    {
+      "id": "violin",
+      "peak": 0.09636297821998596
+    },
+    {
+      "id": "cello",
+      "peak": 0.03954789787530899
+    },
+    {
+      "id": "flute",
+      "peak": 0.08738027513027191
+    },
+    {
+      "id": "trumpet",
+      "peak": 0.2393656075000763
+    },
+    {
+      "id": "harmonica",
+      "peak": 0.20051315426826477
+    },
+    {
+      "id": "clarinet",
+      "peak": 0.18113940954208374
+    },
+    {
+      "id": "alto_sax",
+      "peak": 0.2133069634437561
+    },
+    {
+      "id": "acoustic_guitar_nylon",
+      "peak": 0.16243918240070343
+    },
+    {
+      "id": "vibraphone",
+      "peak": 0.10660597681999207
+    }
+  ],
+  "keyboard": "all 14 mapped",
+  "errors": [],
+  "manualListening": "pending",
+  "hardware": "not used"
+}

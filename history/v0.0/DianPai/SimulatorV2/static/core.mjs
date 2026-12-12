@@ -1,0 +1,33 @@
+export const scales={major:[0,2,4,5,7,9,11],minor:[0,2,3,5,7,8,10],dorian:[0,2,3,5,7,9,10],phrygian:[0,1,3,5,7,8,10],lydian:[0,2,4,6,7,9,11],mixolydian:[0,2,4,5,7,9,10],locrian:[0,1,3,5,6,8,10],pentMajor:[0,2,4,7,9],pentMinor:[0,3,5,7,10],whole:[0,2,4,6,8,10]};
+export const scaleNames=['大调','自然小调','多利亚','弗里几亚','利底亚','混合利底亚','洛克里亚','大调五声','小调五声','全音六声'];
+export const names=['C','升C','D','降E','E','F','升F','G','降A','A','降B','B'];
+export const qualities={auto:null,major:[0,4,7],minor:[0,3,7],dim:[0,3,6],aug:[0,4,8],maj7:[0,4,7,11],min7:[0,3,7,10],dom7:[0,4,7,10],halfDim:[0,3,6,10],dim7:[0,3,6,9]};
+export const qualityNames=['调内三和弦','大三','小三','减三','增三','大七','小七','属七','半减七','减七'];
+export const patterns=['同时弹','上行分解','下行分解','往返分解','1535','1353','13(35)(35)','低音与上方音组交替'];
+export const clone=x=>structuredClone(x),blank=()=>Array.from({length:4},()=>Array(12).fill(false));
+export function keyPitch(k,tonic=60,scale='major'){const a=scales[scale],j=k-8;return tonic+12*Math.floor(j/a.length)+a[((j%a.length)+a.length)%a.length];}
+export function grid(n,d,s){if(!Number.isInteger(n)||n<1||n>12||![4,8,16].includes(d)||![1,2,3,4].includes(s)||n*s>12)throw Error('网格超过12格或参数无效，旧设置保留。');return n*s;}
+export function timing(p){const compound=p.n>3&&p.n%3===0,unit=compound?3:1;return {cells:grid(p.n,p.d,p.sub),dt:60/p.bpm/(unit*p.sub),beatCells:unit*p.sub,unit:compound?'附点'+({4:'二分',8:'四分',16:'八分'}[p.d])+'音符':({4:'四分',8:'八分',16:'十六分'}[p.d])+'音符'};}
+export function create(){return {version:2,n:4,d:4,sub:2,bpm:88,tonic:60,scale:'major',advanced:false,title:'我的第一段音乐',slots:Array.from({length:8},(_,i)=>({degree:i%7,root:i===7?58:null,quality:i===7?'major':'auto',inversion:0,octave:0,pattern:0})),template:blank(),bars:Array.from({length:6},()=>({drums:blank(),melody:[],chords:[]})),volumes:{drums:.8,melody:.75,chords:.6},sounds:{melody:'拨弦',chords:'电钢琴'}};}
+export function chord(p,slot){let scale=p.scale;if(scale==='whole'&&slot.quality==='auto')throw Error('全音音阶没有默认七级和声，请编辑自定义槽。');if(scale==='pentMajor')scale='major';if(scale==='pentMinor')scale='minor';const a=scales[scale],degree=slot.degree;const at=i=>p.tonic-12+a[i%7]+12*Math.floor(i/7);const root=slot.root??at(degree);let members=slot.quality==='auto'?[at(degree),at(degree+2),at(degree+4)]:qualities[slot.quality].map(i=>root+i);members=members.map(x=>x+12*slot.octave);let notes=[...members];for(let i=0;i<Math.min(slot.inversion,notes.length-1);i++)notes.push(notes.shift()+12);return {members,notes,root};}
+export function patternNotes(c,kind){const ordered=c.members.map(m=>c.notes.find(x=>x%12===m%12)??m),n=ordered.length;let seq=kind===0?[Array.from({length:n},(_,i)=>i)]:kind===1?Array.from({length:n},(_,i)=>[i]):kind===2?Array.from({length:n},(_,i)=>[n-1-i]):kind===3?[...Array.from({length:n},(_,i)=>[i]),...Array.from({length:Math.max(0,n-2)},(_,i)=>[n-2-i])]:kind===4?[[0],[2],[1],[2]]:kind===5?[[0],[1],[2],[1]]:kind===6?[[0],[1],[1,2],[1,2]]:[[0],Array.from({length:n-1},(_,i)=>i+1)];return seq.map(g=>g.map(i=>ordered[i]));}
+export class Engine{
+ constructor(){this.p=create();this.physical=blank();this.bar=0;this.track='drums';this.matrixMode='drums';this.phase='edit';this.selectMode='bar';this.history=[];this.mutes={drums:false,melody:false,chords:false};this.soloBackup=null;this.slot=0;this.draft=null;this.pending=null;this.recordTarget=null;this.playMode='bar';this.lesson=0;this.hint=0;}
+ target(){return this.matrixMode==='drums'?this.p.bars[this.bar].drums:this.p.template;}
+ mismatches(){const a=[];for(let c=0;c<4;c++)for(let r=0;r<12;r++)if(this.physical[c][r]!==this.target()[c][r])a.push({c,r,value:this.target()[c][r]});return a;}
+ saveUndo(){this.history.push(clone(this.p));if(this.history.length>40)this.history.shift();}
+ freeze(){this.phase='reset';this.tryAlign();}
+ tryAlign(){if(this.phase==='reset'&&this.physical.flat().every(x=>!x))this.phase='align';if(this.phase==='align'&&!this.mismatches().length)this.phase='edit';}
+ matrix(c,r,v){if(c<0||c>3||r<0||r>11)throw Error('矩阵坐标无效');if(this.phase==='edit'){if(this.physical[c][r]===v)return;this.saveUndo();this.physical[c][r]=v;this.target()[c][r]=v;}else{this.physical[c][r]=v;this.tryAlign();}}
+ chooseBar(b){if(this.recordTarget)throw Error('录制目标已锁定');if(b<0||b>5)throw Error('小节范围1—6');this.bar=b;this.freeze();}
+ setMode(m){if(this.recordTarget)throw Error('录制中不能切换矩阵');this.matrixMode=m;this.freeze();}
+ meter(n,d,s){grid(n,d,s);if(this.p.bars.some(b=>b.melody.length||b.chords.length)||this.p.bars.some(b=>b.drums.flat().some(Boolean))||this.p.template.flat().some(Boolean))throw Error('已有内容：本版先导出备份，另建空作品再改网格，不静默迁移。');this.saveUndo();Object.assign(this.p,{n,d,sub:s});}
+ undo(){if(this.recordTarget||this.pending)throw Error('先处理录制片段');if(!this.history.length)throw Error('没有可撤销内容');this.p=this.history.pop();this.freeze();}
+ editSlot(){if(!this.p.advanced&&this.slot!==7)throw Error('入门只开放第8自定义槽编辑');this.draft=clone(this.p.slots[this.slot]);}
+ confirmSlot(){if(!this.draft)throw Error('未进入和弦编辑');chord(this.p,this.draft);this.saveUndo();this.p.slots[this.slot]=this.draft;this.draft=null;}
+ write(note,duration,pos=0){if(this.recordTarget)throw Error('录制中不能逐步写入');const max=timing(this.p).cells;if(pos<0||pos>=max||duration<=0)throw Error('位置或时长无效');this.saveUndo();const a=this.p.bars[this.bar][this.track];if(!Array.isArray(a)||this.track==='drums')throw Error('请先选旋律或和弦轨');this.p.bars[this.bar][this.track]=a.filter(e=>e.pos!==pos).concat([{...note,pos,duration:Math.min(duration,max-pos)}]);}
+ solo(t){if(!this.soloBackup)this.soloBackup=clone(this.mutes);for(const k in this.mutes)this.mutes[k]=k!==t;}
+ endSolo(){if(this.soloBackup){this.mutes=this.soloBackup;this.soloBackup=null;}}
+ commitTake(){if(!this.pending)throw Error('没有待确认录制');this.saveUndo();const {bar,track,events,overdub}=this.pending;this.p.bars[bar][track]=overdub?this.p.bars[bar][track].concat(events):events;this.pending=null;}
+}
+export function validate(p){try{if(p.version!==2||!scales[p.scale]||!Number.isInteger(p.tonic)||p.tonic<24||p.tonic>84||p.bpm<30||p.bpm>200||p.bars.length!==6||p.slots.length!==8)return false;grid(p.n,p.d,p.sub);const matrix=m=>Array.isArray(m)&&m.length===4&&m.every(c=>c.length===12&&c.every(x=>typeof x==='boolean'));if(!matrix(p.template))return false;return p.bars.every(b=>matrix(b.drums)&&['melody','chords'].every(t=>Array.isArray(b[t])&&b[t].length<512&&b[t].every(e=>Number.isFinite(e.pos)&&e.pos>=0&&e.pos<12&&Number.isFinite(e.duration)&&e.duration>0&&e.duration<=12&&(t==='melody'?Number.isInteger(e.midi)&&e.midi>=12&&e.midi<128:Array.isArray(e.notes)&&e.notes.every(n=>Number.isInteger(n)&&n>=12&&n<128)))));}catch{return false;}}

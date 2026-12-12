@@ -1,0 +1,11 @@
+{
+  "commandId": "cmd-1",
+  "sessionId": "session-1",
+  "generation": 1,
+  "expectedRevision": null,
+  "origin": "assistant",
+  "projectId": null,
+  "leaseId": null,
+  "name": "status.get",
+  "args": {}
+}

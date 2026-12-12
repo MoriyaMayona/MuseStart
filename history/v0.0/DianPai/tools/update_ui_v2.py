@@ -1,0 +1,4 @@
+from pathlib import Path
+p=Path('DianPai/DianPaiUnity/Assets/DianPai/Scripts/DianPaiHardware.cs');s=p.read_text(encoding='utf-8-sig');s=s.replace('physicalCells=physical.ToString(),status=', 'physicalCells=physical.ToString(),narration=commands!=null&&commands.speech,recording=commands!=null&&commands.recognition.Recording,exporting=commands!=null&&commands.exporter.Busy,status=');p.write_text(s,encoding='utf-8-sig')
+p=Path('DianPai/DianPaiUnity/Assets/DianPai/Resources/DianPai.uss');s=p.read_text(encoding='utf-8-sig').replace('height: 260px','height: 300px').replace('.feedback { color:', '.feedback { white-space: normal; max-height: 48px; overflow: hidden; color:');p.write_text(s,encoding='utf-8-sig')
+p=Path('DianPai/DianPaiUnity/Assets/DianPai/Resources/DianPai.uxml');s=p.read_text(encoding='utf-8-sig').replace('label="文字模拟语音" value="在这个乐段第一、第五、第九、第十三步加入底鼓"','label="识别／文字指令" value="学习摇滚"');p.write_text(s,encoding='utf-8-sig')

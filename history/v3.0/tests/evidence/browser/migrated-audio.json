@@ -1,0 +1,611 @@
+{
+  "presets": [
+    {
+      "style": "pop",
+      "preset": 0,
+      "peak": 0.5730785727500916
+    },
+    {
+      "style": "pop",
+      "preset": 1,
+      "peak": 0.2643505036830902
+    },
+    {
+      "style": "pop",
+      "preset": 2,
+      "peak": 0.338803231716156
+    },
+    {
+      "style": "rock",
+      "preset": 0,
+      "peak": 0.44819796085357666
+    },
+    {
+      "style": "rock",
+      "preset": 1,
+      "peak": 0.5032389760017395
+    },
+    {
+      "style": "rock",
+      "preset": 2,
+      "peak": 0.46642524003982544
+    },
+    {
+      "style": "blues",
+      "preset": 0,
+      "peak": 0.4529283940792084
+    },
+    {
+      "style": "blues",
+      "preset": 1,
+      "peak": 0.3431013226509094
+    },
+    {
+      "style": "blues",
+      "preset": 2,
+      "peak": 0.35424163937568665
+    },
+    {
+      "style": "rnb",
+      "preset": 0,
+      "peak": 0.49303191900253296
+    },
+    {
+      "style": "rnb",
+      "preset": 1,
+      "peak": 0.5029819011688232
+    },
+    {
+      "style": "rnb",
+      "preset": 2,
+      "peak": 0.3361911177635193
+    },
+    {
+      "style": "reggae",
+      "preset": 0,
+      "peak": 0.05337872356176376
+    },
+    {
+      "style": "reggae",
+      "preset": 1,
+      "peak": 0.38961684703826904
+    },
+    {
+      "style": "reggae",
+      "preset": 2,
+      "peak": 0.22313342988491058
+    },
+    {
+      "style": "hiphop",
+      "preset": 0,
+      "peak": 0.28177621960639954
+    },
+    {
+      "style": "hiphop",
+      "preset": 1,
+      "peak": 0.2959766387939453
+    },
+    {
+      "style": "hiphop",
+      "preset": 2,
+      "peak": 0.19652479887008667
+    },
+    {
+      "style": "classical",
+      "preset": 0,
+      "peak": 0.4292146563529968
+    },
+    {
+      "style": "classical",
+      "preset": 1,
+      "peak": 0.47104668617248535
+    },
+    {
+      "style": "classical",
+      "preset": 2,
+      "peak": 0.3725282549858093
+    },
+    {
+      "style": "funk",
+      "preset": 0,
+      "peak": 0.3806920647621155
+    },
+    {
+      "style": "funk",
+      "preset": 1,
+      "peak": 0.4661948084831238
+    },
+    {
+      "style": "funk",
+      "preset": 2,
+      "peak": 0.32897406816482544
+    },
+    {
+      "style": "jazz",
+      "preset": 0,
+      "peak": 0.7976098656654358
+    },
+    {
+      "style": "jazz",
+      "preset": 1,
+      "peak": 0.7132230997085571
+    },
+    {
+      "style": "jazz",
+      "preset": 2,
+      "peak": 0.8630562424659729
+    },
+    {
+      "style": "bossa",
+      "preset": 0,
+      "peak": 0.36035996675491333
+    },
+    {
+      "style": "bossa",
+      "preset": 1,
+      "peak": 0.3857850134372711
+    },
+    {
+      "style": "bossa",
+      "preset": 2,
+      "peak": 0.2648084759712219
+    }
+  ],
+  "chords": [
+    {
+      "style": "pop",
+      "chord": 0,
+      "peak": 0.08991947770118713
+    },
+    {
+      "style": "pop",
+      "chord": 1,
+      "peak": 0.09198272228240967
+    },
+    {
+      "style": "pop",
+      "chord": 2,
+      "peak": 0.10241210460662842
+    },
+    {
+      "style": "pop",
+      "chord": 3,
+      "peak": 0.09907524287700653
+    },
+    {
+      "style": "pop",
+      "chord": 4,
+      "peak": 0.09069611877202988
+    },
+    {
+      "style": "pop",
+      "chord": 5,
+      "peak": 0.08172284066677094
+    },
+    {
+      "style": "pop",
+      "chord": 6,
+      "peak": 0.08505889028310776
+    },
+    {
+      "style": "pop",
+      "chord": 7,
+      "peak": 0.10118939727544785
+    },
+    {
+      "style": "rock",
+      "chord": 0,
+      "peak": 0.0753113180398941
+    },
+    {
+      "style": "rock",
+      "chord": 1,
+      "peak": 0.08014120161533356
+    },
+    {
+      "style": "rock",
+      "chord": 2,
+      "peak": 0.08448897302150726
+    },
+    {
+      "style": "rock",
+      "chord": 3,
+      "peak": 0.08420143276453018
+    },
+    {
+      "style": "rock",
+      "chord": 4,
+      "peak": 0.0730779841542244
+    },
+    {
+      "style": "rock",
+      "chord": 5,
+      "peak": 0.07332578301429749
+    },
+    {
+      "style": "rock",
+      "chord": 6,
+      "peak": 0.07254622876644135
+    },
+    {
+      "style": "rock",
+      "chord": 7,
+      "peak": 0.08551181852817535
+    },
+    {
+      "style": "blues",
+      "chord": 0,
+      "peak": 0.113709956407547
+    },
+    {
+      "style": "blues",
+      "chord": 1,
+      "peak": 0.13418719172477722
+    },
+    {
+      "style": "blues",
+      "chord": 2,
+      "peak": 0.11861801147460938
+    },
+    {
+      "style": "blues",
+      "chord": 3,
+      "peak": 0.1176891103386879
+    },
+    {
+      "style": "blues",
+      "chord": 4,
+      "peak": 0.10518001019954681
+    },
+    {
+      "style": "blues",
+      "chord": 5,
+      "peak": 0.10299369692802429
+    },
+    {
+      "style": "blues",
+      "chord": 6,
+      "peak": 0.10144167393445969
+    },
+    {
+      "style": "blues",
+      "chord": 7,
+      "peak": 0.12070389091968536
+    },
+    {
+      "style": "rnb",
+      "chord": 0,
+      "peak": 0.08431148529052734
+    },
+    {
+      "style": "rnb",
+      "chord": 1,
+      "peak": 0.10424378514289856
+    },
+    {
+      "style": "rnb",
+      "chord": 2,
+      "peak": 0.08763133734464645
+    },
+    {
+      "style": "rnb",
+      "chord": 3,
+      "peak": 0.09943146258592606
+    },
+    {
+      "style": "rnb",
+      "chord": 4,
+      "peak": 0.09623157978057861
+    },
+    {
+      "style": "rnb",
+      "chord": 5,
+      "peak": 0.09007367491722107
+    },
+    {
+      "style": "rnb",
+      "chord": 6,
+      "peak": 0.06544031202793121
+    },
+    {
+      "style": "rnb",
+      "chord": 7,
+      "peak": 0.09517988562583923
+    },
+    {
+      "style": "reggae",
+      "chord": 0,
+      "peak": 0.0929657369852066
+    },
+    {
+      "style": "reggae",
+      "chord": 1,
+      "peak": 0.12757155299186707
+    },
+    {
+      "style": "reggae",
+      "chord": 2,
+      "peak": 0.1149158775806427
+    },
+    {
+      "style": "reggae",
+      "chord": 3,
+      "peak": 0.10699977725744247
+    },
+    {
+      "style": "reggae",
+      "chord": 4,
+      "peak": 0.09555680304765701
+    },
+    {
+      "style": "reggae",
+      "chord": 5,
+      "peak": 0.08581861108541489
+    },
+    {
+      "style": "reggae",
+      "chord": 6,
+      "peak": 0.08428458869457245
+    },
+    {
+      "style": "reggae",
+      "chord": 7,
+      "peak": 0.09555680304765701
+    },
+    {
+      "style": "hiphop",
+      "chord": 0,
+      "peak": 0.06908802688121796
+    },
+    {
+      "style": "hiphop",
+      "chord": 1,
+      "peak": 0.08316098898649216
+    },
+    {
+      "style": "hiphop",
+      "chord": 2,
+      "peak": 0.057686250656843185
+    },
+    {
+      "style": "hiphop",
+      "chord": 3,
+      "peak": 0.06690700352191925
+    },
+    {
+      "style": "hiphop",
+      "chord": 4,
+      "peak": 0.07878079265356064
+    },
+    {
+      "style": "hiphop",
+      "chord": 5,
+      "peak": 0.05766569823026657
+    },
+    {
+      "style": "hiphop",
+      "chord": 6,
+      "peak": 0.05114169418811798
+    },
+    {
+      "style": "hiphop",
+      "chord": 7,
+      "peak": 0.07878079265356064
+    },
+    {
+      "style": "classical",
+      "chord": 0,
+      "peak": 0.07202288508415222
+    },
+    {
+      "style": "classical",
+      "chord": 1,
+      "peak": 0.07554827630519867
+    },
+    {
+      "style": "classical",
+      "chord": 2,
+      "peak": 0.07818908989429474
+    },
+    {
+      "style": "classical",
+      "chord": 3,
+      "peak": 0.08892636001110077
+    },
+    {
+      "style": "classical",
+      "chord": 4,
+      "peak": 0.07826179265975952
+    },
+    {
+      "style": "classical",
+      "chord": 5,
+      "peak": 0.08929456025362015
+    },
+    {
+      "style": "classical",
+      "chord": 6,
+      "peak": 0.0789288580417633
+    },
+    {
+      "style": "classical",
+      "chord": 7,
+      "peak": 0.07159370929002762
+    },
+    {
+      "style": "funk",
+      "chord": 0,
+      "peak": 0.043879978358745575
+    },
+    {
+      "style": "funk",
+      "chord": 1,
+      "peak": 0.036658551543951035
+    },
+    {
+      "style": "funk",
+      "chord": 2,
+      "peak": 0.03663662448525429
+    },
+    {
+      "style": "funk",
+      "chord": 3,
+      "peak": 0.03790873661637306
+    },
+    {
+      "style": "funk",
+      "chord": 4,
+      "peak": 0.038706861436367035
+    },
+    {
+      "style": "funk",
+      "chord": 5,
+      "peak": 0.03930506855249405
+    },
+    {
+      "style": "funk",
+      "chord": 6,
+      "peak": 0.04617790877819061
+    },
+    {
+      "style": "funk",
+      "chord": 7,
+      "peak": 0.03702347353100777
+    },
+    {
+      "style": "jazz",
+      "chord": 0,
+      "peak": 0.08287084102630615
+    },
+    {
+      "style": "jazz",
+      "chord": 1,
+      "peak": 0.10246255993843079
+    },
+    {
+      "style": "jazz",
+      "chord": 2,
+      "peak": 0.08613395690917969
+    },
+    {
+      "style": "jazz",
+      "chord": 3,
+      "peak": 0.09773246943950653
+    },
+    {
+      "style": "jazz",
+      "chord": 4,
+      "peak": 0.09458725899457932
+    },
+    {
+      "style": "jazz",
+      "chord": 5,
+      "peak": 0.07799006253480911
+    },
+    {
+      "style": "jazz",
+      "chord": 6,
+      "peak": 0.06432211399078369
+    },
+    {
+      "style": "jazz",
+      "chord": 7,
+      "peak": 0.09355353564023972
+    },
+    {
+      "style": "bossa",
+      "chord": 0,
+      "peak": 0.09242118895053864
+    },
+    {
+      "style": "bossa",
+      "chord": 1,
+      "peak": 0.09563200920820236
+    },
+    {
+      "style": "bossa",
+      "chord": 2,
+      "peak": 0.11460559070110321
+    },
+    {
+      "style": "bossa",
+      "chord": 3,
+      "peak": 0.10018160194158554
+    },
+    {
+      "style": "bossa",
+      "chord": 4,
+      "peak": 0.08637502789497375
+    },
+    {
+      "style": "bossa",
+      "chord": 5,
+      "peak": 0.08767229318618774
+    },
+    {
+      "style": "bossa",
+      "chord": 6,
+      "peak": 0.08635114133358002
+    },
+    {
+      "style": "bossa",
+      "chord": 7,
+      "peak": 0.10167115181684494
+    }
+  ],
+  "tones": [
+    {
+      "id": "acoustic_grand_piano",
+      "peak": 0.12681013345718384
+    },
+    {
+      "id": "electric_piano_1",
+      "peak": 0.1469552218914032
+    },
+    {
+      "id": "string_ensemble_1",
+      "peak": 0.13895243406295776
+    },
+    {
+      "id": "violin",
+      "peak": 0.18704524636268616
+    },
+    {
+      "id": "cello",
+      "peak": 0.15513280034065247
+    },
+    {
+      "id": "flute",
+      "peak": 0.16758784651756287
+    },
+    {
+      "id": "trumpet",
+      "peak": 0.23584014177322388
+    },
+    {
+      "id": "harmonica",
+      "peak": 0.19444450736045837
+    },
+    {
+      "id": "clarinet",
+      "peak": 0.22403469681739807
+    },
+    {
+      "id": "alto_sax",
+      "peak": 0.21609240770339966
+    },
+    {
+      "id": "acoustic_guitar_nylon",
+      "peak": 0.2291593700647354
+    },
+    {
+      "id": "vibraphone",
+      "peak": 0.10769913345575333
+    }
+  ],
+  "errors": [],
+  "newLayout": true,
+  "stableSourceUnchanged": true,
+  "manualListening": "pending",
+  "hardware": "not used"
+}

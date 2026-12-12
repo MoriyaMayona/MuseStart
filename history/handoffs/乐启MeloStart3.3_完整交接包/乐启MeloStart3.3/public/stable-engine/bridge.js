@@ -1,0 +1,2 @@
+/* Music-only bridge. No legacy lesson, recording, microphone or serial controller. */
+window.ProjectStudio={groove(s){const slots=['hihat_open','hihat_closed','clap','kick'],[n,d]=s.meter.split('/').map(Number),count=Math.min(8,d===8?n:n*2),span=(d===8?n/3:n)*96;return {id:'matrix',bars:1,barTicks:span,beatTicks:96,meter:[n,d],events:[...s.matrixBits].flatMap((v,i)=>v==='1'&&i%8<count?[{tick:(i%8)*span/count,slot:slots[i>>3],velocity:100}]:[])};}};

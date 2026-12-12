@@ -1,0 +1,15 @@
+import assert from 'node:assert/strict';
+import {newProject,demoProject,validateProject,pitch,chordNotes,chordPattern,midiBytes,compareDrums} from '../static/music.mjs';
+import {COURSES,lessonCheck} from '../static/lessons.mjs';
+const p=newProject();assert.equal(validateProject(p),true);assert.equal(validateProject(demoProject()),true);
+assert.equal(pitch(7),72);assert.equal(pitch(6,2,'dorian'),72);
+assert.deepEqual(chordNotes({degree:6,quality:'auto',inversion:0}),[59,62,65]);
+assert.deepEqual(chordNotes({degree:0,quality:'dom7',inversion:1}),[52,55,58,60]);
+const pat=chordPattern({step:16,duration:16,notes:[48,52,55],pattern:'13-35-35'});assert.equal(pat.length,6);assert.deepEqual(pat.filter(e=>e.step===24).map(e=>e.midi),[52,55]);
+const bad=demoProject();bad.melody[0].duration=99;assert.equal(validateProject(bad),false);
+const flags={heard:true,previews:new Set([0,1,2,3]),edits:1,saved:true};
+assert.equal(lessonCheck('drums',p,flags).ok,false);p.drums[3][0]=p.drums[3][8]=p.drums[2][4]=p.drums[2][12]=true;assert.equal(lessonCheck('drums',p,flags).ok,true);p.drums[0][1]=true;assert.equal(lessonCheck('drums',p,flags).ok,false);
+assert.equal(compareDrums(p.drums,newProject().drums).extra.length,5);
+const midi=midiBytes(demoProject());assert.equal(String.fromCharCode(...midi.slice(0,4)),'MThd');assert.equal(midi[11],4);
+for(const course of COURSES)for(const lesson of course.steps)assert.equal(typeof lessonCheck(lesson.check,newProject(),flags).ok,'boolean');
+console.log('PASS: scales, diatonic/dominant/inverted chords, accompaniment, import validation, exact drum checks, curriculum checks, MIDI header');

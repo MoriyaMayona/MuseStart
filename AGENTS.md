@@ -1,0 +1,3 @@
+# MuseStart repository
+
+Current stable application is apps/melostart (3.8). Historical snapshots under history are archival and should not be silently modified as new development. Follow user instructions for any later4.0 application and preserve3.8. Product interactions must remain accessible through existing hardware and speech. Never commit runtime, .local, API keys, personal works or microphone recordings. Keep public archive metadata separate from private local migration/move records. Original third-party notices remain in each snapshot. Do not fabricate old Git dates or unimplemented version snapshots.

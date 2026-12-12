@@ -1,0 +1,10 @@
+{
+  "checks": [],
+  "errors": [],
+  "limitations": [
+    "豆包与方舟上游为本机协议模拟，不代表真实账号或真人ASR验证。",
+    "录音来自Chrome测试音频设备，仅显式点击开始对话后采集，不保存录音。"
+  ],
+  "passed": false,
+  "failure": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n8 !== 3\n\n    at D:\\大三上\\交互技术\\仿真演示\\handoff-calibration-review\\鼓点与和弦\\tests\\doubao-browser.cjs:10:269"
+}

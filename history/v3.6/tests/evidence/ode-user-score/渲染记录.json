@@ -1,0 +1,12 @@
+{
+  "seconds": 40.4,
+  "bpm": 100,
+  "sampleRate": 44100,
+  "channels": 2,
+  "notes": 63,
+  "chords": 24,
+  "normalizedPeak": 0.85,
+  "programChanged": false,
+  "repeat": "仅演奏一遍，省略开头等待与谱面反复",
+  "humanListening": "pending"
+}

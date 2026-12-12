@@ -1,0 +1,20 @@
+{
+  "source": "D:\\学习资料\\大二上\\交互设计\\和弦工作台_交接包_2026-11-23\\网页\\index.html",
+  "sha256": "111fa88031b62d72b17815eaa5ddb9a1c75110165c903d05b21d8215747d7ae5",
+  "lessons": [
+    {
+      "title": "小星星_经典和弦版",
+      "bars": 12,
+      "bpm": 100,
+      "melodyNotes": 42,
+      "chordNotes": 76
+    },
+    {
+      "title": "欢乐颂_经典和弦版",
+      "bars": 16,
+      "bpm": 108,
+      "melodyNotes": 62,
+      "chordNotes": 73
+    }
+  ]
+}

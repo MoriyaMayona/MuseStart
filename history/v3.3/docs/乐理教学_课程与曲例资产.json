@@ -1,0 +1,5041 @@
+{
+  "version": "theory-lab-1",
+  "chapters": {
+    "T01": [
+      {
+        "title": "拍与速度：时间的脚步",
+        "goal": "分清音符个数和拍的速度",
+        "lines": [
+          "拍是稳定的时间参照；速度说明一分钟有多少拍。一个拍中可以有一个或多个音，音变多不一定更快。"
+        ],
+        "focus": "先用手轻点稳定脚步，再听音符。",
+        "question": "哪一种的拍走得更快？",
+        "answer": "b",
+        "why": "乙只提高了每分钟拍数；音高和音序没有变。",
+        "handsOn": "可试前面板速度旋钮，停下后听最终数值；不要求按固定节拍敲键。",
+        "apply": "给玛丽选择舒缓或较快的速度。",
+        "a": {
+          "title": "玛丽，90拍每分钟",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 1,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 2,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 3,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 4,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 5,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 6,
+              "duration": 1.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            }
+          ],
+          "beats": 8,
+          "meter": "4/4",
+          "bpm": 90
+        },
+        "b": {
+          "title": "玛丽，120拍每分钟",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 1,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 2,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 3,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 4,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 5,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 6,
+              "duration": 1.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            }
+          ],
+          "beats": 8,
+          "meter": "4/4",
+          "bpm": 120
+        }
+      },
+      {
+        "title": "三四拍与四四拍：重音的分组",
+        "goal": "听出三拍与四拍一组",
+        "lines": [
+          "三四拍每小节三拍，四四拍每小节四拍。本例用同样12个音、同样速度，只改变重音分组。不要只靠片段总时长猜答案。"
+        ],
+        "focus": "注意较响的音隔几拍回来。",
+        "question": "哪一种是三拍一组？",
+        "answer": "a",
+        "why": "甲每三个拍出现一次较强音，乙每四拍出现一次。",
+        "handsOn": "试前面板拍号旋钮选三四或四四，再听助手报值。",
+        "apply": "选择三拍分组或四拍分组作为本次节奏草图。",
+        "a": {
+          "title": "每三拍一个重音",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.8,
+              "track": "melody"
+            },
+            {
+              "beat": 1,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.35,
+              "track": "melody"
+            },
+            {
+              "beat": 2,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.35,
+              "track": "melody"
+            },
+            {
+              "beat": 3,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.8,
+              "track": "melody"
+            },
+            {
+              "beat": 4,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.35,
+              "track": "melody"
+            },
+            {
+              "beat": 5,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.35,
+              "track": "melody"
+            },
+            {
+              "beat": 6,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.8,
+              "track": "melody"
+            },
+            {
+              "beat": 7,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.35,
+              "track": "melody"
+            },
+            {
+              "beat": 8,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.35,
+              "track": "melody"
+            },
+            {
+              "beat": 9,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.8,
+              "track": "melody"
+            },
+            {
+              "beat": 10,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.35,
+              "track": "melody"
+            },
+            {
+              "beat": 11,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.35,
+              "track": "melody"
+            }
+          ],
+          "beats": 12,
+          "meter": "3/4",
+          "bpm": 90
+        },
+        "b": {
+          "title": "每四拍一个重音",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.8,
+              "track": "melody"
+            },
+            {
+              "beat": 1,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.35,
+              "track": "melody"
+            },
+            {
+              "beat": 2,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.35,
+              "track": "melody"
+            },
+            {
+              "beat": 3,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.35,
+              "track": "melody"
+            },
+            {
+              "beat": 4,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.8,
+              "track": "melody"
+            },
+            {
+              "beat": 5,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.35,
+              "track": "melody"
+            },
+            {
+              "beat": 6,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.35,
+              "track": "melody"
+            },
+            {
+              "beat": 7,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.35,
+              "track": "melody"
+            },
+            {
+              "beat": 8,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.8,
+              "track": "melody"
+            },
+            {
+              "beat": 9,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.35,
+              "track": "melody"
+            },
+            {
+              "beat": 10,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.35,
+              "track": "melody"
+            },
+            {
+              "beat": 11,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.35,
+              "track": "melody"
+            }
+          ],
+          "beats": 12,
+          "meter": "4/4",
+          "bpm": 90
+        }
+      },
+      {
+        "title": "细分与休止：拍还在走",
+        "goal": "区分半拍细分与不发声",
+        "lines": [
+          "两个半拍合成一拍；休止时拍仍向前走。比较只听同一个哆，乙在第二拍不发声。"
+        ],
+        "focus": "在静音处继续轻点拍。",
+        "question": "哪一种第二拍留空？",
+        "answer": "b",
+        "why": "乙在第一拍后空出一拍，再从第三拍发声；没有把后面的音提前。",
+        "handsOn": "用第8键哆试一拍、停一拍、再两拍；R不负责本节听辨。",
+        "apply": "选择连续音或留出呼吸的版本。",
+        "a": {
+          "title": "连续四拍",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 1,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 2,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 3,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            }
+          ],
+          "beats": 4,
+          "meter": "4/4",
+          "bpm": 90
+        },
+        "b": {
+          "title": "第二拍休止",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 2,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 3,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            }
+          ],
+          "beats": 4,
+          "meter": "4/4",
+          "bpm": 90
+        }
+      },
+      {
+        "title": "附点：增加原时值的一半",
+        "goal": "用附点改变音的起点，保持小节总拍数",
+        "lines": [
+          "一拍音加附点是一拍半，后接半拍仍合计两拍。两拍音加附点是三拍；三拍的听感不等于能仅凭声音识别谱面有没有附点。"
+        ],
+        "focus": "两版都四拍，只比较第二个音何时进入。",
+        "question": "哪一种第二个音晚半拍进入？",
+        "answer": "b",
+        "why": "甲是一拍、一拍、两拍；乙是一拍半、半拍、两拍，总共都四拍。",
+        "handsOn": "用第8键试一拍半、半拍、两拍。先听清长短，不必同时说话。",
+        "apply": "选择均匀或附点节奏草图。",
+        "a": {
+          "title": "一、一、二",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 1,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 2,
+              "duration": 1.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            }
+          ],
+          "beats": 4,
+          "meter": "4/4",
+          "bpm": 90
+        },
+        "b": {
+          "title": "一拍半、半拍、二",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 1.38,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 1.5,
+              "duration": 0.38,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 2,
+              "duration": 1.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            }
+          ],
+          "beats": 4,
+          "meter": "4/4",
+          "bpm": 90
+        }
+      }
+    ],
+    "T02": [
+      {
+        "title": "主音：音乐的落点",
+        "goal": "在短句中听到继续与回家",
+        "lines": [
+          "主音是调性的中心，C大调的主音是哆。落点需要上下文，不是任何低音或长音都是主音。"
+        ],
+        "focus": "比较相同句头、不同句尾。",
+        "question": "哪一种最后落在哆？",
+        "answer": "a",
+        "why": "甲的句尾回到哆，乙停在来；这里只比较这两个明确写好的结束音。",
+        "handsOn": "先按第8键哆，再按第9键来，听两者在句尾的不同感觉。",
+        "apply": "为原创问答句选结束音。",
+        "a": {
+          "title": "回到哆",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 1,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 2,
+              "duration": 0.88,
+              "midi": 67,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 3,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 4,
+              "duration": 3.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            }
+          ],
+          "beats": 8,
+          "meter": "4/4",
+          "bpm": 90
+        },
+        "b": {
+          "title": "停在来",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 1,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 2,
+              "duration": 0.88,
+              "midi": 67,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 3,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 4,
+              "duration": 3.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            }
+          ],
+          "beats": 8,
+          "meter": "4/4",
+          "bpm": 90
+        }
+      },
+      {
+        "title": "音阶与音程：相邻和跳进",
+        "goal": "听出级进与跳进",
+        "lines": [
+          "音阶按一定音程排列。C大调中咪到发、西到高哆是半音，其他相邻音是全音。十四键按当前调式排列，不是每个相邻键都隔同样半音数。"
+        ],
+        "focus": "听音高是否一步一步，还是跳过中间音。",
+        "question": "哪一种是哆、咪、嗦的跳进？",
+        "answer": "b",
+        "why": "甲哆来咪发是相邻级进，乙跳过来和发。",
+        "handsOn": "顶面右组第8、9、10、11键试级进；第8、10、12键试跳进。",
+        "apply": "选较平稳或跳跃的原创动机。",
+        "a": {
+          "title": "级进",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 1,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 2,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 3,
+              "duration": 0.88,
+              "midi": 65,
+              "velocity": 0.65,
+              "track": "melody"
+            }
+          ],
+          "beats": 4,
+          "meter": "4/4",
+          "bpm": 90
+        },
+        "b": {
+          "title": "跳进",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 1,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 2,
+              "duration": 0.88,
+              "midi": 67,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 3,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            }
+          ],
+          "beats": 4,
+          "meter": "4/4",
+          "bpm": 90
+        }
+      },
+      {
+        "title": "同主音大调与自然小调",
+        "goal": "听到音程变化而非只用情绪标签",
+        "lines": [
+          "同主音比较保持哆不变，把大调的咪拉西降低半音得到自然小调。本例只是同一旋律的调式练习变体，不宣称原曲本来如此。"
+        ],
+        "focus": "速度、音色不变，听玛丽的第三个音级如何变化。",
+        "question": "哪一种使用自然小调的降咪？",
+        "answer": "b",
+        "why": "乙把大调咪降半音，主音仍是哆。不能把大调等同快乐、小调等同悲伤。",
+        "handsOn": "左侧调式旋钮可选大调或自然小调；同一个第10键会随调式改变音高。",
+        "apply": "选择玛丽大调或小调练习变体。",
+        "a": {
+          "title": "玛丽三音短句",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 1,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 2,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 3,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 4,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 5,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 6,
+              "duration": 1.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            }
+          ],
+          "beats": 8,
+          "meter": "4/4",
+          "bpm": 90
+        },
+        "b": {
+          "title": "玛丽同主音小调变体",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.88,
+              "midi": 63,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 1,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 2,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 3,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 4,
+              "duration": 0.88,
+              "midi": 63,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 5,
+              "duration": 0.88,
+              "midi": 63,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 6,
+              "duration": 1.88,
+              "midi": 63,
+              "velocity": 0.65,
+              "track": "melody"
+            }
+          ],
+          "beats": 8,
+          "meter": "4/4",
+          "bpm": 90
+        }
+      },
+      {
+        "title": "移调：关系保持，整体移动",
+        "goal": "分清移调与换调式",
+        "lines": [
+          "移调把每个音整体移动相同距离，音与音的关系保留。把C大调提高两个半音到D大调，不能只改一个音。"
+        ],
+        "focus": "听整个短句是否整体变高。",
+        "question": "哪一种整体提高一个全音？",
+        "answer": "b",
+        "why": "乙所有音都提高两个半音，仍保持相同音程与节奏。",
+        "handsOn": "试左侧主音旋钮，从C到D；保持调式不变。",
+        "apply": "为小星星选较低或较高的音区。",
+        "a": {
+          "title": "小星星开头",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 1,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 2,
+              "duration": 0.88,
+              "midi": 67,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 3,
+              "duration": 0.88,
+              "midi": 67,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 4,
+              "duration": 0.88,
+              "midi": 69,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 5,
+              "duration": 0.88,
+              "midi": 69,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 6,
+              "duration": 1.88,
+              "midi": 67,
+              "velocity": 0.65,
+              "track": "melody"
+            }
+          ],
+          "beats": 8,
+          "meter": "4/4",
+          "bpm": 90
+        },
+        "b": {
+          "title": "小星星整体提高全音",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 1,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 2,
+              "duration": 0.88,
+              "midi": 69,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 3,
+              "duration": 0.88,
+              "midi": 69,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 4,
+              "duration": 0.88,
+              "midi": 71,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 5,
+              "duration": 0.88,
+              "midi": 71,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 6,
+              "duration": 1.88,
+              "midi": 69,
+              "velocity": 0.65,
+              "track": "melody"
+            }
+          ],
+          "beats": 8,
+          "meter": "4/4",
+          "bpm": 90
+        }
+      }
+    ],
+    "T03": [
+      {
+        "title": "三和弦：根音、三音、五音",
+        "goal": "分别听构成音，再听合奏",
+        "lines": [
+          "以C大三和弦为例，根音哆、三音咪、五音嗦。名称是构成关系；根音不一定等于转位时的最低音。"
+        ],
+        "focus": "注意声音是依次进入还是一起发声。",
+        "question": "哪一种三个构成音同时发声？",
+        "answer": "b",
+        "why": "甲依次弹哆咪嗦，乙同时奏三个音，构成音相同。",
+        "handsOn": "左侧和弦1可听哆咪嗦，顶面第8、10、12键可分别试听。",
+        "apply": "选分解或同时奏的三和弦。",
+        "a": {
+          "title": "依次听构成音",
+          "beats": 4,
+          "bpm": 90,
+          "meter": "4/4",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.8,
+              "midi": 48,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 0.5,
+              "duration": 0.8,
+              "midi": 52,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 1,
+              "duration": 0.8,
+              "midi": 55,
+              "velocity": 0.45,
+              "track": "chords"
+            }
+          ]
+        },
+        "b": {
+          "title": "三个构成音同时奏",
+          "beats": 4,
+          "bpm": 90,
+          "meter": "4/4",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 48,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 52,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 55,
+              "velocity": 0.45,
+              "track": "chords"
+            }
+          ]
+        }
+      },
+      {
+        "title": "大三与小三：只改变三音",
+        "goal": "听出同根音的大三与小三和弦",
+        "lines": [
+          "保持根音哆和五音嗦不变，咪降半音就从C大三和弦变成C小三和弦。只比较一个变化。"
+        ],
+        "focus": "听中间的音。",
+        "question": "哪一种三音降低半音？",
+        "answer": "b",
+        "why": "乙为哆、降咪、嗦；甲为哆、咪、嗦。",
+        "handsOn": "C大调的和弦2是来发拉，不是C小三；同根音小三请用本课甲乙试听。",
+        "apply": "选择大三或小三和弦草图。",
+        "a": {
+          "title": "C大三和弦",
+          "beats": 4,
+          "bpm": 90,
+          "meter": "4/4",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 48,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 52,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 55,
+              "velocity": 0.45,
+              "track": "chords"
+            }
+          ]
+        },
+        "b": {
+          "title": "C小三和弦",
+          "beats": 4,
+          "bpm": 90,
+          "meter": "4/4",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 48,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 51,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 55,
+              "velocity": 0.45,
+              "track": "chords"
+            }
+          ]
+        }
+      },
+      {
+        "title": "七和弦：多出的第七音",
+        "goal": "听出三和弦与属七和弦的区别",
+        "lines": [
+          "在嗦西来三和弦上加发形成G属七。不是所有四音和弦都叫属七，名称需要具体音程。"
+        ],
+        "focus": "两版根音相同，听是否增加一个音。",
+        "question": "哪一种加入了发？",
+        "answer": "b",
+        "why": "乙是嗦西来发；甲只有嗦西来。",
+        "handsOn": "左侧和弦5听G，和弦8听G7；两次分开按，听声音叠合。",
+        "apply": "选择G或G7的结束前和弦。",
+        "a": {
+          "title": "G三和弦",
+          "beats": 4,
+          "bpm": 90,
+          "meter": "4/4",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 43,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 47,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 50,
+              "velocity": 0.45,
+              "track": "chords"
+            }
+          ]
+        },
+        "b": {
+          "title": "G属七",
+          "beats": 4,
+          "bpm": 90,
+          "meter": "4/4",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 43,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 47,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 50,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 53,
+              "velocity": 0.45,
+              "track": "chords"
+            }
+          ]
+        }
+      },
+      {
+        "title": "和弦与音色：关系和质感",
+        "goal": "区分换构成音与换演奏方式",
+        "lines": [
+          "本节先固定乐器音色，只比较同时奏和分解奏，构成音始终相同。之后可转音色旋钮：换音色不等于换和弦名称。"
+        ],
+        "focus": "听三个音的进入顺序。",
+        "question": "哪一种把同一和弦分解演奏？",
+        "answer": "a",
+        "why": "甲各音先后进入，乙一起进入；都由相同的哆咪嗦构成。",
+        "handsOn": "试顶面音色旋钮，再按和弦1；和弦仍由当前调性决定。",
+        "apply": "保留构成音，选分解或柱式伴奏。",
+        "a": {
+          "title": "分解C",
+          "beats": 4,
+          "bpm": 90,
+          "meter": "4/4",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.8,
+              "midi": 48,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 0.5,
+              "duration": 0.8,
+              "midi": 52,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 1,
+              "duration": 0.8,
+              "midi": 55,
+              "velocity": 0.45,
+              "track": "chords"
+            }
+          ]
+        },
+        "b": {
+          "title": "柱式C",
+          "beats": 4,
+          "bpm": 90,
+          "meter": "4/4",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 48,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 52,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 55,
+              "velocity": 0.45,
+              "track": "chords"
+            }
+          ]
+        }
+      }
+    ],
+    "T04": [
+      {
+        "title": "根位与第一转位",
+        "goal": "听最低音从根音变成三音",
+        "lines": [
+          "哆咪嗦与咪嗦哆属于同一个C大三和弦。最低音为根音叫根位，最低音为三音叫第一转位。"
+        ],
+        "focus": "先注意最低的音。",
+        "question": "哪一种以咪作最低音？",
+        "answer": "b",
+        "why": "乙最低音咪，构成音的类别仍为哆咪嗦。",
+        "handsOn": "先用左组第1键哆、第3键咪听低音。八枚和弦键不新增转位按键，由助手选择本课版本。",
+        "apply": "选择根位或第一转位。",
+        "a": {
+          "title": "根位",
+          "beats": 4,
+          "bpm": 90,
+          "meter": "4/4",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 48,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 52,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 55,
+              "velocity": 0.45,
+              "track": "chords"
+            }
+          ]
+        },
+        "b": {
+          "title": "第一转位",
+          "beats": 4,
+          "bpm": 90,
+          "meter": "4/4",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 52,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 55,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 60,
+              "velocity": 0.45,
+              "track": "chords"
+            }
+          ]
+        }
+      },
+      {
+        "title": "第二转位与最低音",
+        "goal": "分清第一转位与第二转位",
+        "lines": [
+          "最低音为五音嗦时是第二转位。这里保持最高音哆相同，帮助您不要只凭最高音判断。"
+        ],
+        "focus": "两版最高音一样，比较最低音。",
+        "question": "哪一种以嗦作最低音？",
+        "answer": "b",
+        "why": "甲最低音咪，乙最低音嗦；不能只听最高的哆。",
+        "handsOn": "左组第3键咪与第5键嗦可先分开听。",
+        "apply": "选择第一或第二转位。",
+        "a": {
+          "title": "咪在最低",
+          "beats": 4,
+          "bpm": 90,
+          "meter": "4/4",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 52,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 55,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 60,
+              "velocity": 0.45,
+              "track": "chords"
+            }
+          ]
+        },
+        "b": {
+          "title": "嗦在最低",
+          "beats": 4,
+          "bpm": 90,
+          "meter": "4/4",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 43,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 52,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 60,
+              "velocity": 0.45,
+              "track": "chords"
+            }
+          ]
+        }
+      },
+      {
+        "title": "共同音与平稳连接",
+        "goal": "保持和弦功能，减少声部大跳",
+        "lines": [
+          "同样的C、F、G、C进行，可以让构成音保留共同音、其余小幅移动。转位不保证任何情境都更好，只是一种连接工具。"
+        ],
+        "focus": "听上方声部是否突然跃高。",
+        "question": "哪一种连接的音区跳动较小？",
+        "answer": "b",
+        "why": "乙让相邻和弦留在接近音区；甲刻意在八度间跳动。",
+        "handsOn": "先分开按和弦1、4、5、1；本课由甲乙控制具体配音。",
+        "apply": "选择较跳跃或较平稳的配音。",
+        "a": {
+          "title": "大幅音区跳动",
+          "beats": 16,
+          "bpm": 90,
+          "meter": "4/4",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 48,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 52,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 55,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 4,
+              "duration": 3.6,
+              "midi": 65,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 4,
+              "duration": 3.6,
+              "midi": 69,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 4,
+              "duration": 3.6,
+              "midi": 72,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 8,
+              "duration": 3.6,
+              "midi": 43,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 8,
+              "duration": 3.6,
+              "midi": 47,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 8,
+              "duration": 3.6,
+              "midi": 50,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 12,
+              "duration": 3.6,
+              "midi": 60,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 12,
+              "duration": 3.6,
+              "midi": 64,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 12,
+              "duration": 3.6,
+              "midi": 67,
+              "velocity": 0.45,
+              "track": "chords"
+            }
+          ]
+        },
+        "b": {
+          "title": "平稳配音",
+          "beats": 16,
+          "bpm": 90,
+          "meter": "4/4",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 48,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 52,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 55,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 4,
+              "duration": 3.6,
+              "midi": 48,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 4,
+              "duration": 3.6,
+              "midi": 53,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 4,
+              "duration": 3.6,
+              "midi": 57,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 8,
+              "duration": 3.6,
+              "midi": 47,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 8,
+              "duration": 3.6,
+              "midi": 50,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 8,
+              "duration": 3.6,
+              "midi": 55,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 12,
+              "duration": 3.6,
+              "midi": 48,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 12,
+              "duration": 3.6,
+              "midi": 52,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 12,
+              "duration": 3.6,
+              "midi": 55,
+              "velocity": 0.45,
+              "track": "chords"
+            }
+          ]
+        }
+      },
+      {
+        "title": "转位应用：同旋律换低音",
+        "goal": "听配音怎样影响伴奏",
+        "lines": [
+          "两版旋律、速度相同，只改变伴奏的最低音与排列。听者偏好没有唯一答案；先能听出变了什么，再说明自己的选择。"
+        ],
+        "focus": "只关注低音线。",
+        "question": "哪一种第一和弦以咪作低音？",
+        "answer": "b",
+        "why": "乙第一和弦用了第一转位；旋律没有移调。",
+        "handsOn": "试按左组第1和第3键对照低音；不要同时覆盖个人作品。",
+        "apply": "为欢乐颂选根位或转位伴奏。",
+        "a": {
+          "title": "根位伴奏",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 1,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 2,
+              "duration": 0.88,
+              "midi": 65,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 3,
+              "duration": 0.88,
+              "midi": 67,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 4,
+              "duration": 0.88,
+              "midi": 67,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 5,
+              "duration": 0.88,
+              "midi": 65,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 6,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 7,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 48,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 52,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 55,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 4,
+              "duration": 3.6,
+              "midi": 47,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 4,
+              "duration": 3.6,
+              "midi": 50,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 4,
+              "duration": 3.6,
+              "midi": 55,
+              "velocity": 0.45,
+              "track": "chords"
+            }
+          ],
+          "beats": 8,
+          "meter": "4/4",
+          "bpm": 90
+        },
+        "b": {
+          "title": "第一转位起步",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 1,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 2,
+              "duration": 0.88,
+              "midi": 65,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 3,
+              "duration": 0.88,
+              "midi": 67,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 4,
+              "duration": 0.88,
+              "midi": 67,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 5,
+              "duration": 0.88,
+              "midi": 65,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 6,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 7,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 40,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 48,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 55,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 4,
+              "duration": 3.6,
+              "midi": 43,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 4,
+              "duration": 3.6,
+              "midi": 50,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 4,
+              "duration": 3.6,
+              "midi": 59,
+              "velocity": 0.45,
+              "track": "chords"
+            }
+          ],
+          "beats": 8,
+          "meter": "4/4",
+          "bpm": 90
+        }
+      }
+    ],
+    "T05": [
+      {
+        "title": "主功能：稳定的中心",
+        "goal": "听出调性中回归主和弦的结束",
+        "lines": [
+          "在本课C大调背景中，C和弦承担主功能。单独一个和弦的音色不能证明功能，要听前后关系。"
+        ],
+        "focus": "听结束是不是回到中心。",
+        "question": "哪一种最后回到C主和弦？",
+        "answer": "a",
+        "why": "甲最后为C，乙停在G；两版前面相同。",
+        "handsOn": "按和弦1、4、5、1，与1、4、5、5分开比较。",
+        "apply": "为原创进行选稳定或开放结尾。",
+        "a": {
+          "title": "C F G C",
+          "beats": 16,
+          "bpm": 90,
+          "meter": "4/4",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 48,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 52,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 55,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 4,
+              "duration": 3.6,
+              "midi": 48,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 4,
+              "duration": 3.6,
+              "midi": 53,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 4,
+              "duration": 3.6,
+              "midi": 57,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 8,
+              "duration": 3.6,
+              "midi": 47,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 8,
+              "duration": 3.6,
+              "midi": 50,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 8,
+              "duration": 3.6,
+              "midi": 55,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 12,
+              "duration": 3.6,
+              "midi": 48,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 12,
+              "duration": 3.6,
+              "midi": 52,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 12,
+              "duration": 3.6,
+              "midi": 55,
+              "velocity": 0.45,
+              "track": "chords"
+            }
+          ]
+        },
+        "b": {
+          "title": "C F G G",
+          "beats": 16,
+          "bpm": 90,
+          "meter": "4/4",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 48,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 52,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 55,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 4,
+              "duration": 3.6,
+              "midi": 48,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 4,
+              "duration": 3.6,
+              "midi": 53,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 4,
+              "duration": 3.6,
+              "midi": 57,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 8,
+              "duration": 3.6,
+              "midi": 47,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 8,
+              "duration": 3.6,
+              "midi": 50,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 8,
+              "duration": 3.6,
+              "midi": 55,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 12,
+              "duration": 3.6,
+              "midi": 47,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 12,
+              "duration": 3.6,
+              "midi": 50,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 12,
+              "duration": 3.6,
+              "midi": 55,
+              "velocity": 0.45,
+              "track": "chords"
+            }
+          ]
+        }
+      },
+      {
+        "title": "属功能：期待与解决",
+        "goal": "比较停在属和弦和回到主和弦",
+        "lines": [
+          "属功能常建立回归主功能的期待。这里先明确C调，再对照停在G或回C的结尾，不把紧张简单当成音量大。"
+        ],
+        "focus": "两版前六拍相同，听最后两拍。",
+        "question": "哪一种最后回到主和弦？",
+        "answer": "b",
+        "why": "乙从G走到C；甲停在G，没有同样的回归。",
+        "handsOn": "和弦5后按和弦1，听回归；本课试听不要求同步精确操作。",
+        "apply": "选择开放或解决的结尾。",
+        "a": {
+          "title": "停在G",
+          "beats": 8,
+          "bpm": 90,
+          "meter": "4/4",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 48,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 52,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 55,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 4,
+              "duration": 3.6,
+              "midi": 47,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 4,
+              "duration": 3.6,
+              "midi": 50,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 4,
+              "duration": 3.6,
+              "midi": 55,
+              "velocity": 0.45,
+              "track": "chords"
+            }
+          ]
+        },
+        "b": {
+          "title": "从G回C",
+          "beats": 8,
+          "bpm": 90,
+          "meter": "4/4",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 48,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 52,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 55,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 4,
+              "duration": 1.8,
+              "midi": 47,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 4,
+              "duration": 1.8,
+              "midi": 50,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 4,
+              "duration": 1.8,
+              "midi": 55,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 6,
+              "duration": 1.8,
+              "midi": 48,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 6,
+              "duration": 1.8,
+              "midi": 52,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 6,
+              "duration": 1.8,
+              "midi": 55,
+              "velocity": 0.45,
+              "track": "chords"
+            }
+          ]
+        }
+      },
+      {
+        "title": "下属功能与展开",
+        "goal": "认识主、下属、属的基本关系",
+        "lines": [
+          "C调中F和弦常用于展开、过渡。本例对照C到G，以及C经F再到G；不把这条进行当成所有歌曲的唯一配法。"
+        ],
+        "focus": "听中间是否出现F和弦。",
+        "question": "哪一种经过下属和弦F？",
+        "answer": "b",
+        "why": "乙第二个和弦为F，之后再走G；甲在相同位置仍为C。",
+        "handsOn": "依次按和弦1、4、5，记住这是一种具体例子。",
+        "apply": "为小星星选直接或经过F的伴奏。",
+        "a": {
+          "title": "C C G C",
+          "beats": 16,
+          "bpm": 90,
+          "meter": "4/4",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 48,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 52,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 55,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 4,
+              "duration": 3.6,
+              "midi": 48,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 4,
+              "duration": 3.6,
+              "midi": 52,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 4,
+              "duration": 3.6,
+              "midi": 55,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 8,
+              "duration": 3.6,
+              "midi": 47,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 8,
+              "duration": 3.6,
+              "midi": 50,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 8,
+              "duration": 3.6,
+              "midi": 55,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 12,
+              "duration": 3.6,
+              "midi": 48,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 12,
+              "duration": 3.6,
+              "midi": 52,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 12,
+              "duration": 3.6,
+              "midi": 55,
+              "velocity": 0.45,
+              "track": "chords"
+            }
+          ]
+        },
+        "b": {
+          "title": "C F G C",
+          "beats": 16,
+          "bpm": 90,
+          "meter": "4/4",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 48,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 52,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 55,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 4,
+              "duration": 3.6,
+              "midi": 48,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 4,
+              "duration": 3.6,
+              "midi": 53,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 4,
+              "duration": 3.6,
+              "midi": 57,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 8,
+              "duration": 3.6,
+              "midi": 47,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 8,
+              "duration": 3.6,
+              "midi": 50,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 8,
+              "duration": 3.6,
+              "midi": 55,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 12,
+              "duration": 3.6,
+              "midi": 48,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 12,
+              "duration": 3.6,
+              "midi": 52,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 12,
+              "duration": 3.6,
+              "midi": 55,
+              "velocity": 0.45,
+              "track": "chords"
+            }
+          ]
+        }
+      },
+      {
+        "title": "终止：开放与收束",
+        "goal": "将和弦功能用于短句结尾",
+        "lines": [
+          "旋律与和声共同影响句尾。两版旋律保持不变，只让最后伴奏停属或回主。这里不要求记住全部终止名称。"
+        ],
+        "focus": "听最后和弦，不只听旋律。",
+        "question": "哪一种伴奏最后落在主和弦？",
+        "answer": "b",
+        "why": "乙以C结束，甲以G结束；这只是同一句的两种入门配法。",
+        "handsOn": "可用和弦5、1试听，不必新增按键或自动改变原作。",
+        "apply": "为玛丽短句选择结尾和声。",
+        "a": {
+          "title": "属和弦结尾",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 1,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 2,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 3,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 4,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 5,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 6,
+              "duration": 1.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 48,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 52,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 55,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 4,
+              "duration": 3.6,
+              "midi": 47,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 4,
+              "duration": 3.6,
+              "midi": 50,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 4,
+              "duration": 3.6,
+              "midi": 55,
+              "velocity": 0.45,
+              "track": "chords"
+            }
+          ],
+          "beats": 8,
+          "meter": "4/4",
+          "bpm": 90
+        },
+        "b": {
+          "title": "主和弦结尾",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 1,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 2,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 3,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 4,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 5,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 6,
+              "duration": 1.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 48,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 52,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 55,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 4,
+              "duration": 3.6,
+              "midi": 48,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 4,
+              "duration": 3.6,
+              "midi": 52,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 4,
+              "duration": 3.6,
+              "midi": 55,
+              "velocity": 0.45,
+              "track": "chords"
+            }
+          ],
+          "beats": 8,
+          "meter": "4/4",
+          "bpm": 90
+        }
+      }
+    ],
+    "T06": [
+      {
+        "title": "动机：可辨认的小材料",
+        "goal": "辨认重复与变化",
+        "lines": [
+          "动机是一小段可辨认的音型或节奏，不必等于完整乐句。这里比较同一动机重复与第二次改变音高走向。"
+        ],
+        "focus": "注意第二次句头是否相同。",
+        "question": "哪一种第二次完全重复？",
+        "answer": "a",
+        "why": "甲两次都是哆来咪哆，乙第二次改为咪发嗦咪。",
+        "handsOn": "顶面第8、9、10、8键试两只老虎的一个动机。",
+        "apply": "选择原样重复或变化重复。",
+        "a": {
+          "title": "两只老虎开头",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 1,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 2,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 3,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 4,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 5,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 6,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 7,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            }
+          ],
+          "beats": 8,
+          "meter": "4/4",
+          "bpm": 90
+        },
+        "b": {
+          "title": "动机发生变化",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 1,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 2,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 3,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 4,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 5,
+              "duration": 0.88,
+              "midi": 65,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 6,
+              "duration": 0.88,
+              "midi": 67,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 7,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            }
+          ],
+          "beats": 8,
+          "meter": "4/4",
+          "bpm": 90
+        }
+      },
+      {
+        "title": "乐句：保持与呼吸",
+        "goal": "听句尾如何形成边界",
+        "lines": [
+          "乐句边界可以来自持续音、和声收束或休止，不必人为插入整小节空白。这里比较同样八拍中句尾的保持时间。"
+        ],
+        "focus": "听前四拍的第四个音是否延长。",
+        "question": "哪一种在句尾保持两拍？",
+        "answer": "b",
+        "why": "乙第四个音保持两拍；总时长相同，前面的音变短为半拍。",
+        "handsOn": "用第8键试一拍与两拍，保持时不要松开。",
+        "apply": "为原创短句选均匀或带句尾保持。",
+        "a": {
+          "title": "均匀短句",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 1,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 2,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 3,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 4,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 5,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 6,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 7,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            }
+          ],
+          "beats": 8,
+          "meter": "4/4",
+          "bpm": 90
+        },
+        "b": {
+          "title": "句尾保持",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.38,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 0.5,
+              "duration": 0.38,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 1,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 2,
+              "duration": 1.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 4,
+              "duration": 0.38,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 4.5,
+              "duration": 0.38,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 5,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 6,
+              "duration": 1.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            }
+          ],
+          "beats": 8,
+          "meter": "4/4",
+          "bpm": 90
+        }
+      },
+      {
+        "title": "问句与回应：结尾关系",
+        "goal": "听相同句头的开放或收束",
+        "lines": [
+          "问答感来自多种因素。本例固定句头，只比较来结尾与哆结尾，不规定问句一定上行、答句一定下行。"
+        ],
+        "focus": "听最后一个音。",
+        "question": "哪一种回答回到哆？",
+        "answer": "b",
+        "why": "乙最后回哆，甲停来；这是教学用短句。",
+        "handsOn": "第8、9、10键先试咪来哆与咪来来。",
+        "apply": "给原创问句写一个选择后的回答。",
+        "a": {
+          "title": "开放句",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 1,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 2,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 3,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            }
+          ],
+          "beats": 4,
+          "meter": "4/4",
+          "bpm": 90
+        },
+        "b": {
+          "title": "收束句",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 1,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 2,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 3,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            }
+          ],
+          "beats": 4,
+          "meter": "4/4",
+          "bpm": 90
+        }
+      },
+      {
+        "title": "变奏：保留身份再改变",
+        "goal": "只改变节奏，听旋律是否仍可辨认",
+        "lines": [
+          "改编先明确保留什么。这里音高顺序不变，只把相邻两个一拍音变为一拍半、半拍，玛丽仍能被辨认。"
+        ],
+        "focus": "辨别节奏而非音高。",
+        "question": "哪一种出现长短附点？",
+        "answer": "b",
+        "why": "乙开头是一拍半、半拍；其余音序仍为咪来哆来咪咪咪。",
+        "handsOn": "第10与第9键慢试长短组合，再完整听甲乙。",
+        "apply": "保留玛丽音序，选择均匀或附点变体。",
+        "a": {
+          "title": "玛丽三音短句",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 1,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 2,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 3,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 4,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 5,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 6,
+              "duration": 1.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            }
+          ],
+          "beats": 8,
+          "meter": "4/4",
+          "bpm": 90
+        },
+        "b": {
+          "title": "玛丽节奏变体",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 1.38,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 1.5,
+              "duration": 0.38,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 2,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 3,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 4,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 5,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 6,
+              "duration": 1.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            }
+          ],
+          "beats": 8,
+          "meter": "4/4",
+          "bpm": 90
+        }
+      }
+    ],
+    "T07": [
+      {
+        "title": "重复与对比：A和B",
+        "goal": "区分相同材料与不同材料",
+        "lines": [
+          "A、B是帮助描述材料关系的标签，不代表某种情绪或音色。本课用两只老虎与小星星开头作为清楚的对比。"
+        ],
+        "focus": "听后半段有没有换旋律。",
+        "question": "哪一种后半段换成不同材料？",
+        "answer": "b",
+        "why": "甲是两次相同A，乙从A换成B。",
+        "handsOn": "先试两首句头：第8、9、10、8键与第8、8、12、12键。",
+        "apply": "选择AA或AB两段组织。",
+        "a": {
+          "title": "AA重复",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 1,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 2,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 3,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 4,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 5,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 6,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 7,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 8,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 9,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 10,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 11,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 12,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 13,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 14,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 15,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            }
+          ],
+          "beats": 16,
+          "meter": "4/4",
+          "bpm": 90
+        },
+        "b": {
+          "title": "AB对比",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 1,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 2,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 3,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 4,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 5,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 6,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 7,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 8,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 9,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 10,
+              "duration": 0.88,
+              "midi": 67,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 11,
+              "duration": 0.88,
+              "midi": 67,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 12,
+              "duration": 0.88,
+              "midi": 69,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 13,
+              "duration": 0.88,
+              "midi": 69,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 14,
+              "duration": 1.88,
+              "midi": 67,
+              "velocity": 0.65,
+              "track": "melody"
+            }
+          ],
+          "beats": 16,
+          "meter": "4/4",
+          "bpm": 90
+        }
+      },
+      {
+        "title": "二段与三段：AB和ABA",
+        "goal": "听出原材料的回归",
+        "lines": [
+          "AB先陈述再对比；ABA在对比后让原材料回来。本例每个段落都八拍，整体时长不同，这是结构本身的差别。"
+        ],
+        "focus": "记住开头，在最后辨认它是否回来。",
+        "question": "哪一种结尾回到开头材料？",
+        "answer": "b",
+        "why": "乙为A B A；甲只有A B。段落不是只靠音色或文件标题判断。",
+        "handsOn": "用手指轻点记A、B、A，或口头描述顺序；不要求看字母。",
+        "apply": "选择二段或带回归的三段草图。",
+        "a": {
+          "title": "AB",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 1,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 2,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 3,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 4,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 5,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 6,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 7,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 8,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 9,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 10,
+              "duration": 0.88,
+              "midi": 67,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 11,
+              "duration": 0.88,
+              "midi": 67,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 12,
+              "duration": 0.88,
+              "midi": 69,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 13,
+              "duration": 0.88,
+              "midi": 69,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 14,
+              "duration": 1.88,
+              "midi": 67,
+              "velocity": 0.65,
+              "track": "melody"
+            }
+          ],
+          "beats": 16,
+          "meter": "4/4",
+          "bpm": 90
+        },
+        "b": {
+          "title": "ABA",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 1,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 2,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 3,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 4,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 5,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 6,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 7,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 8,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 9,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 10,
+              "duration": 0.88,
+              "midi": 67,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 11,
+              "duration": 0.88,
+              "midi": 67,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 12,
+              "duration": 0.88,
+              "midi": 69,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 13,
+              "duration": 0.88,
+              "midi": 69,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 14,
+              "duration": 1.88,
+              "midi": 67,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 16,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 17,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 18,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 19,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 20,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 21,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 22,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 23,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            }
+          ],
+          "beats": 24,
+          "meter": "4/4",
+          "bpm": 90
+        }
+      },
+      {
+        "title": "再现与变化重复",
+        "goal": "分清原样回来与变化回来",
+        "lines": [
+          "再现可以原样，也可以有变化。两版都回到A，只把乙最后A的音区整体提高八度。"
+        ],
+        "focus": "比较最后A与最初A的音区。",
+        "question": "哪一种回归时升高八度？",
+        "answer": "b",
+        "why": "乙最后A升高八度，节奏和音程关系保留。",
+        "handsOn": "左右两个七音组可以比较相隔八度的同名音。",
+        "apply": "选择原样或高八度再现。",
+        "a": {
+          "title": "原样回归",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 1,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 2,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 3,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 4,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 5,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 6,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 7,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 8,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 9,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 10,
+              "duration": 0.88,
+              "midi": 67,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 11,
+              "duration": 0.88,
+              "midi": 67,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 12,
+              "duration": 0.88,
+              "midi": 69,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 13,
+              "duration": 0.88,
+              "midi": 69,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 14,
+              "duration": 1.88,
+              "midi": 67,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 16,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 17,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 18,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 19,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 20,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 21,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 22,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 23,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            }
+          ],
+          "beats": 24,
+          "meter": "4/4",
+          "bpm": 90
+        },
+        "b": {
+          "title": "变化回归",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 1,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 2,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 3,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 4,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 5,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 6,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 7,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 8,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 9,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 10,
+              "duration": 0.88,
+              "midi": 67,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 11,
+              "duration": 0.88,
+              "midi": 67,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 12,
+              "duration": 0.88,
+              "midi": 69,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 13,
+              "duration": 0.88,
+              "midi": 69,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 14,
+              "duration": 1.88,
+              "midi": 67,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 16,
+              "duration": 0.88,
+              "midi": 72,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 17,
+              "duration": 0.88,
+              "midi": 74,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 18,
+              "duration": 0.88,
+              "midi": 76,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 19,
+              "duration": 0.88,
+              "midi": 72,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 20,
+              "duration": 0.88,
+              "midi": 72,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 21,
+              "duration": 0.88,
+              "midi": 74,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 22,
+              "duration": 0.88,
+              "midi": 76,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 23,
+              "duration": 0.88,
+              "midi": 72,
+              "velocity": 0.65,
+              "track": "melody"
+            }
+          ],
+          "beats": 24,
+          "meter": "4/4",
+          "bpm": 90
+        }
+      },
+      {
+        "title": "曲式与工程：音乐不是文件名",
+        "goal": "比较段落次序对整体的影响",
+        "lines": [
+          "录制段落是编辑单位，曲式是材料关系。把相同A、B、A重新排列为A、A、B，内容都在但结构改变。"
+        ],
+        "focus": "听最后一段是A还是B。",
+        "question": "哪一种结尾为B？",
+        "answer": "b",
+        "why": "甲A B A，乙A A B；软件里的段名可以任意命名，不能代替听觉判断。",
+        "handsOn": "用助手选择方案即可生成完整排列后的独立草图。",
+        "apply": "选择ABA或AAB的旋律草图。",
+        "a": {
+          "title": "ABA",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 1,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 2,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 3,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 4,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 5,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 6,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 7,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 8,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 9,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 10,
+              "duration": 0.88,
+              "midi": 67,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 11,
+              "duration": 0.88,
+              "midi": 67,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 12,
+              "duration": 0.88,
+              "midi": 69,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 13,
+              "duration": 0.88,
+              "midi": 69,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 14,
+              "duration": 1.88,
+              "midi": 67,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 16,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 17,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 18,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 19,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 20,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 21,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 22,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 23,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            }
+          ],
+          "beats": 24,
+          "meter": "4/4",
+          "bpm": 90
+        },
+        "b": {
+          "title": "AAB",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 1,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 2,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 3,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 4,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 5,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 6,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 7,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 8,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 9,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 10,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 11,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 12,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 13,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 14,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 15,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 16,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 17,
+              "duration": 0.88,
+              "midi": 60,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 18,
+              "duration": 0.88,
+              "midi": 67,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 19,
+              "duration": 0.88,
+              "midi": 67,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 20,
+              "duration": 0.88,
+              "midi": 69,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 21,
+              "duration": 0.88,
+              "midi": 69,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 22,
+              "duration": 1.88,
+              "midi": 67,
+              "velocity": 0.65,
+              "track": "melody"
+            }
+          ],
+          "beats": 24,
+          "meter": "4/4",
+          "bpm": 90
+        }
+      }
+    ],
+    "T08": [
+      {
+        "title": "声部职责：谁唱旋律",
+        "goal": "区分单旋律与旋律加和声",
+        "lines": [
+          "旋律承担可跟唱的音序；和弦提供和声背景，鼓点提供节奏参照。声部多不必然更好，先听旋律是否清晰。"
+        ],
+        "focus": "辨认背景是否多了一层持续和弦。",
+        "question": "哪一种加入和弦声部？",
+        "answer": "b",
+        "why": "乙保留同一旋律，加入较低的和弦，甲只有单旋律。",
+        "handsOn": "可先弹欢乐颂第10、10、11、12键，再分开听和弦1。",
+        "apply": "选择独奏或加和弦的欢乐颂。",
+        "a": {
+          "title": "欢乐颂开头",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 1,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 2,
+              "duration": 0.88,
+              "midi": 65,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 3,
+              "duration": 0.88,
+              "midi": 67,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 4,
+              "duration": 0.88,
+              "midi": 67,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 5,
+              "duration": 0.88,
+              "midi": 65,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 6,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 7,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            }
+          ],
+          "beats": 8,
+          "meter": "4/4",
+          "bpm": 90
+        },
+        "b": {
+          "title": "欢乐颂加和弦",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 1,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 2,
+              "duration": 0.88,
+              "midi": 65,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 3,
+              "duration": 0.88,
+              "midi": 67,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 4,
+              "duration": 0.88,
+              "midi": 67,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 5,
+              "duration": 0.88,
+              "midi": 65,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 6,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 7,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 48,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 52,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 55,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 4,
+              "duration": 3.6,
+              "midi": 47,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 4,
+              "duration": 3.6,
+              "midi": 50,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 4,
+              "duration": 3.6,
+              "midi": 55,
+              "velocity": 0.45,
+              "track": "chords"
+            }
+          ],
+          "beats": 8,
+          "meter": "4/4",
+          "bpm": 90
+        }
+      },
+      {
+        "title": "密度：鼓点留白",
+        "goal": "在保持旋律的同时改变节奏密度",
+        "lines": [
+          "密度是单位时间内声音事件的多少。本例固定旋律和速度，只比较稀疏与较密的手动鼓点教学图案，不改已有预设编曲。"
+        ],
+        "focus": "听闭镲和底鼓出现的次数。",
+        "question": "哪一种鼓点更密？",
+        "answer": "b",
+        "why": "乙增加闭镲与底鼓位置，旋律和速度保持不变。更密不等于更好。",
+        "handsOn": "顶面手动矩阵可尝试闭镲一排开少量或更多格；先听格位播报。",
+        "apply": "为欢乐颂选择稀疏或密集节奏。",
+        "a": {
+          "title": "稀疏鼓点",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 1,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 2,
+              "duration": 0.88,
+              "midi": 65,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 3,
+              "duration": 0.88,
+              "midi": 67,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 4,
+              "duration": 0.88,
+              "midi": 67,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 5,
+              "duration": 0.88,
+              "midi": 65,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 6,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 7,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            }
+          ],
+          "beats": 8,
+          "meter": "4/4",
+          "bpm": 90,
+          "drums": "00000000000000000010001010001000"
+        },
+        "b": {
+          "title": "较密鼓点",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 1,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 2,
+              "duration": 0.88,
+              "midi": 65,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 3,
+              "duration": 0.88,
+              "midi": 67,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 4,
+              "duration": 0.88,
+              "midi": 67,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 5,
+              "duration": 0.88,
+              "midi": 65,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 6,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 7,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            }
+          ],
+          "beats": 8,
+          "meter": "4/4",
+          "bpm": 90,
+          "drums": "00000000111111110010001010101010"
+        }
+      },
+      {
+        "title": "伴奏型：同时奏与分解",
+        "goal": "听同样和弦的进入方式",
+        "lines": [
+          "柱式和弦同时奏，分解和弦依次奏。保持旋律、和弦顺序、速度不变，比较伴奏怎样衬托旋律。"
+        ],
+        "focus": "注意每个和弦起点是否同时出现三个音。",
+        "question": "哪一种是分解伴奏？",
+        "answer": "b",
+        "why": "乙依次发出构成音；甲同时发声。两者的和弦构成关系相同。",
+        "handsOn": "和弦键沿用原功能，具体伴奏对比由本课曲例实现。",
+        "apply": "为欢乐颂选择柱式或分解伴奏。",
+        "a": {
+          "title": "柱式伴奏",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 1,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 2,
+              "duration": 0.88,
+              "midi": 65,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 3,
+              "duration": 0.88,
+              "midi": 67,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 4,
+              "duration": 0.88,
+              "midi": 67,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 5,
+              "duration": 0.88,
+              "midi": 65,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 6,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 7,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 48,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 52,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 55,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 4,
+              "duration": 3.6,
+              "midi": 47,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 4,
+              "duration": 3.6,
+              "midi": 50,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 4,
+              "duration": 3.6,
+              "midi": 55,
+              "velocity": 0.45,
+              "track": "chords"
+            }
+          ],
+          "beats": 8,
+          "meter": "4/4",
+          "bpm": 90
+        },
+        "b": {
+          "title": "分解伴奏",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 1,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 2,
+              "duration": 0.88,
+              "midi": 65,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 3,
+              "duration": 0.88,
+              "midi": 67,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 4,
+              "duration": 0.88,
+              "midi": 67,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 5,
+              "duration": 0.88,
+              "midi": 65,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 6,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 7,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 0,
+              "duration": 0.8,
+              "midi": 48,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 0.5,
+              "duration": 0.8,
+              "midi": 52,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 1,
+              "duration": 0.8,
+              "midi": 55,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 4,
+              "duration": 0.8,
+              "midi": 47,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 4.5,
+              "duration": 0.8,
+              "midi": 50,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 5,
+              "duration": 0.8,
+              "midi": 55,
+              "velocity": 0.45,
+              "track": "chords"
+            }
+          ],
+          "beats": 8,
+          "meter": "4/4",
+          "bpm": 90
+        }
+      },
+      {
+        "title": "改编交付：听选择的结果",
+        "goal": "带着理由保存独立改编草图",
+        "lines": [
+          "最后比较同一旋律的两种编配：甲较疏，乙较密。选喜欢的版本没有标准答案，但要说明自己保留和改变了什么。选择后双击播放键生成独立工程，原作品保留。"
+        ],
+        "focus": "听旋律、和弦、鼓点三者的层次。",
+        "question": "先做听辨：哪一种鼓点更密？",
+        "answer": "b",
+        "why": "乙鼓点较密；之后选择甲或乙是审美决定，不判优劣。",
+        "handsOn": "可试听各键，但不要为了结束本课而随意录制。",
+        "apply": "选择最终草图，生成后可继续分轨编辑并导出工程和WAV。",
+        "a": {
+          "title": "稀疏合奏",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 1,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 2,
+              "duration": 0.88,
+              "midi": 65,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 3,
+              "duration": 0.88,
+              "midi": 67,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 4,
+              "duration": 0.88,
+              "midi": 67,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 5,
+              "duration": 0.88,
+              "midi": 65,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 6,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 7,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 48,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 52,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 0,
+              "duration": 3.6,
+              "midi": 55,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 4,
+              "duration": 3.6,
+              "midi": 47,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 4,
+              "duration": 3.6,
+              "midi": 50,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 4,
+              "duration": 3.6,
+              "midi": 55,
+              "velocity": 0.45,
+              "track": "chords"
+            }
+          ],
+          "beats": 8,
+          "meter": "4/4",
+          "bpm": 90,
+          "drums": "00000000000000000010001010001000"
+        },
+        "b": {
+          "title": "密集合奏",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 1,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 2,
+              "duration": 0.88,
+              "midi": 65,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 3,
+              "duration": 0.88,
+              "midi": 67,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 4,
+              "duration": 0.88,
+              "midi": 67,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 5,
+              "duration": 0.88,
+              "midi": 65,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 6,
+              "duration": 0.88,
+              "midi": 64,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 7,
+              "duration": 0.88,
+              "midi": 62,
+              "velocity": 0.65,
+              "track": "melody"
+            },
+            {
+              "beat": 0,
+              "duration": 0.8,
+              "midi": 48,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 0.5,
+              "duration": 0.8,
+              "midi": 52,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 1,
+              "duration": 0.8,
+              "midi": 55,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 4,
+              "duration": 0.8,
+              "midi": 47,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 4.5,
+              "duration": 0.8,
+              "midi": 50,
+              "velocity": 0.45,
+              "track": "chords"
+            },
+            {
+              "beat": 5,
+              "duration": 0.8,
+              "midi": 55,
+              "velocity": 0.45,
+              "track": "chords"
+            }
+          ],
+          "beats": 8,
+          "meter": "4/4",
+          "bpm": 90,
+          "drums": "00000000111111110010001010101010"
+        }
+      }
+    ]
+  }
+}

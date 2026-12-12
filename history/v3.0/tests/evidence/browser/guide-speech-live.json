@@ -1,0 +1,14 @@
+{
+  "realWindowsVoice": true,
+  "realBrowserAudioPlaying": true,
+  "introductionWave": {
+    "peak": 0.7554804086685181,
+    "duration": 9.121541666666667,
+    "currentTime": 0.195618
+  },
+  "parameterSummaryAudioPlaying": true,
+  "confirmationStopsSpeechBeforeCountIn": true,
+  "microphoneCalls": 0,
+  "errors": [],
+  "humanListening": "pending"
+}

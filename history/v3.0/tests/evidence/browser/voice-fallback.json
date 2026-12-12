@@ -1,0 +1,7 @@
+{
+  "onlineProtocolFailurePreservesReason": true,
+  "localFailureNotBlamedOnSpeech": true,
+  "oneFallbackOnly": true,
+  "errors": [],
+  "cloudAndASR": "mocked error presentation regression"
+}

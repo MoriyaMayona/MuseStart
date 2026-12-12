@@ -1,0 +1,20 @@
+﻿#screen { position: absolute; left: 0; right: 0; top: 0; bottom: 0; color: rgb(228,233,235); font-size: 16px; }
+#top { position: absolute; left: 0; right: 0; top: 0; height: 132px; background-color: rgb(18,26,35); padding-left: 32px; padding-top: 16px; }
+.eyebrow { color: rgb(64,204,206); font-size: 15px; margin-bottom: 10px; }
+.readout { font-size: 25px; margin-bottom: 9px; }
+#bottom { position: absolute; left: 0; right: 0; bottom: 0; height: 460px; background-color: rgb(18,26,35); padding-left: 24px; padding-right: 24px; padding-top: 9px; }
+.row { flex-direction: row; align-items: center; margin-top: 6px; }
+Button { color: rgb(236,239,241); background-color: rgb(45,61,75); border-width: 1px; border-color: rgb(76,99,115); border-radius: 6px; padding-left: 12px; padding-right: 12px; height: 29px; margin-right: 6px; }
+Button:hover { background-color: rgb(62,87,102); }
+Button:focus { border-color: rgb(64,204,206); border-width: 2px; }
+#command { flex-grow: 1; margin-right: 12px; min-height: 32px; }
+#command .unity-text-field__input { background-color: rgb(37,49,62); color: rgb(242,244,245); padding-left: 7px; padding-top: 4px; padding-bottom: 4px; min-height: 28px; font-size: 16px; }
+.length { width: 160px; color: rgb(235,239,241); margin-right: 12px; }
+.length .unity-base-field__label { min-width: 75px; }
+.length .unity-base-field__input { min-height: 26px; padding-top: 3px; padding-bottom: 3px; background-color: rgb(37,49,62); color: rgb(242,244,245); }
+.feedback { white-space: normal; max-height: 48px; overflow: hidden; color: rgb(255,163,115); margin-top: 7px; font-size: 17px; }
+.minor { color: rgb(161,183,197); font-size: 12px; margin-top: 5px; white-space: normal; }
+
+.course-progress { color: rgb(64,204,206); margin-top: 7px; white-space: normal; font-size: 14px; }
+#dialogue { height: 83px; min-height: 83px; margin-top: 7px; background-color: rgb(12,19,27); padding: 5px; }
+.dialogue-line { white-space: normal; font-size: 14px; margin-bottom: 5px; flex-shrink: 0; }

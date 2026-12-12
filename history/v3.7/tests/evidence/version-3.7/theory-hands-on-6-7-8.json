@@ -1,0 +1,126 @@
+{
+  "passed": true,
+  "grades": [
+    {
+      "chapter": "T06",
+      "unit": 1,
+      "trial": 1,
+      "score": 100,
+      "peak": 0.2790459394454956,
+      "ticks": 12,
+      "inputs": 8
+    },
+    {
+      "chapter": "T06",
+      "unit": 2,
+      "trial": 1,
+      "score": 100,
+      "peak": 0.2790459394454956,
+      "ticks": 8,
+      "inputs": 3
+    },
+    {
+      "chapter": "T06",
+      "unit": 3,
+      "trial": 1,
+      "score": 100,
+      "peak": 0.2790459394454956,
+      "ticks": 8,
+      "inputs": 4
+    },
+    {
+      "chapter": "T06",
+      "unit": 4,
+      "trial": 1,
+      "score": 100,
+      "peak": 0.2790459394454956,
+      "ticks": 8,
+      "inputs": 4
+    },
+    {
+      "chapter": "T07",
+      "unit": 1,
+      "trial": 1,
+      "score": 100,
+      "peak": 0.2790459394454956,
+      "ticks": 9,
+      "inputs": 4
+    },
+    {
+      "chapter": "T07",
+      "unit": 2,
+      "trial": 1,
+      "score": 100,
+      "peak": 0.2790459394454956,
+      "ticks": 9,
+      "inputs": 4
+    },
+    {
+      "chapter": "T07",
+      "unit": 3,
+      "trial": 1,
+      "score": 100,
+      "peak": 0.2790459394454956,
+      "ticks": 12,
+      "inputs": 6
+    },
+    {
+      "chapter": "T07",
+      "unit": 4,
+      "trial": 1,
+      "score": 100,
+      "peak": 0.2790459394454956,
+      "ticks": 12,
+      "inputs": 6
+    },
+    {
+      "chapter": "T08",
+      "unit": 1,
+      "trial": 1,
+      "score": 100,
+      "peak": 0.27930396795272827,
+      "ticks": 12,
+      "inputs": 2
+    },
+    {
+      "chapter": "T08",
+      "unit": 2,
+      "trial": 1,
+      "score": 100,
+      "peak": 0.7839032411575317,
+      "ticks": 12,
+      "inputs": 0
+    },
+    {
+      "chapter": "T08",
+      "unit": 3,
+      "trial": 1,
+      "score": 100,
+      "peak": 0.27906832098960876,
+      "ticks": 8,
+      "inputs": 6
+    },
+    {
+      "chapter": "T08",
+      "unit": 4,
+      "trial": 1,
+      "score": 100,
+      "peak": 0.877588152885437,
+      "ticks": 12,
+      "inputs": 2
+    }
+  ],
+  "cases": [
+    "AB once per chapter",
+    "every practical trial",
+    "hardware piano chord encoder matrix protocol",
+    "real count-in and metronome",
+    "real audio amplitude",
+    "specific graded inputs",
+    "own replay each unit",
+    "physical double next unit and chapter",
+    "original project untouched"
+  ],
+  "hardware": "protocol simulation; physical board pending",
+  "voice": "mock speech transport; actual ASR and human listening pending"
+}

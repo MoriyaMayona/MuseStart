@@ -1,0 +1,20 @@
+{
+  "kind": "design-consistency-only-not-functional-test",
+  "counts": {
+    "journeyRows": 80,
+    "userSteps": 29,
+    "workflowInstructions": 7,
+    "physicalActions": 28,
+    "spokenRequests": 1,
+    "pianoEdges": 16,
+    "chordPresses": 4,
+    "systemSentences": 17,
+    "countInClicks": 12,
+    "parallelRecordingClicks": 48
+  },
+  "exceptionBranches": 20,
+  "numberedStepsContinuous": true,
+  "optionalWavExcludedFromNormalPath": true,
+  "all48ParallelRecordingBeatsEnumerated": true,
+  "implementationStatus": "proposed design; full workflow not implemented"
+}

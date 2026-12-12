@@ -1,0 +1,14 @@
+# Unity generated files
+[Dd]ianPaiUnity/[Ll]ibrary/
+[Dd]ianPaiUnity/[Tt]emp/
+[Dd]ianPaiUnity/[Oo]bj/
+[Dd]ianPaiUnity/[Ll]ogs/
+[Dd]ianPaiUnity/[Uu]serSettings/
+tools/video_deps/
+*.blend1
+exports/*.log
+exports/*.pid
+DianPaiUnity/dianpai-build.request
+
+# Local credentials; never package or commit
+.local/

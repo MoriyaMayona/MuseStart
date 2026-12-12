@@ -1,0 +1,15 @@
+Commands: npm run build; npm run test:unit; node tests/chord-relaxed-and-demo.mjs
+Unit 119/119 PASS; browser PASS. Actual speech audio and hardware pending.
+{
+  hint: '按键播报已开启，是否保留？可以按住助手说关闭按键播报，或在作品与设置中关闭。现在进入和弦教学。您可以随时按住助手打断、换课程、选练习或退出。欢迎来到和弦教学。本课目标是按给定键号和小节线换和弦，不考和声选择。可以随时按住助手提问、换课或退出。',
+  index: { index: 1, total: 8, title: '四小节主和弦定位与保持' },
+  prompt: '演奏教学 · A段 · 和弦 · 准备'
+}
+{
+  hint: '本次和弦练习已保存，不必与示范完全一致。单击播放键回听，按录制键可以重练；也可直接双击播放键进入下一组，或按住助手说继续。',
+  takes: [
+    '7bbfcbfd-4b52-4127-9536-1312b15475ef',
+    'f38cdc5e-3ae2-49e4-b1f7-2f7773699486'
+  ]
+}
+PASS incorrect chord take can continue without score gate; demonstration ending speaks all key/beat positions; P16 approved bridge/demo/D-major preview and recording persistence; P17 restores Dm.

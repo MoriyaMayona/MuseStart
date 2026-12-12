@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "validated": 64,
+  "cases": [
+    "failed audio not heard",
+    "answer guard",
+    "actual answer and practical stage",
+    "no clip adoption",
+    "wrong tonic prevents recording",
+    "matrix preparation prevents recording",
+    "64 clips schema-valid",
+    "personal project unchanged"
+  ],
+  "realASR": "pending",
+  "hardware": "pending",
+  "humanListening": "pending"
+}

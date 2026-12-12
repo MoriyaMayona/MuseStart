@@ -1,0 +1,22 @@
+{
+  "name": "accompaniment-studio",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "python launch.py --open",
+    "test": "python -B -m unittest discover -s tests -p test_doubao.py -v && node --test tests/doubao-controls.test.mjs && node tests/doubao-browser.cjs && node tests/doubao-startup.cjs",
+    "test:protocol": "python -B -m unittest discover -s tests -p test_doubao.py -v",
+    "test:controls": "node --test tests/doubao-controls.test.mjs",
+    "test:browser": "node tests/doubao-browser.cjs",
+    "test:startup": "node tests/doubao-startup.cjs",
+    "test:chords": "node tests/chord-model.cjs && node tests/chord-browser.cjs && node tests/chord-edge.cjs",
+    "test:hardware": "node tests/hardware-integration.cjs",
+    "test:calibration": "node tests/calibration-apply.cjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "playwright-core": "1.58.2"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "task": "I84",
+  "date": "2026-12-13",
+  "scope": "T01 four groups only",
+  "version": "3.7.0",
+  "build": "passed",
+  "unitTests": 130,
+  "unitFailed": 0,
+  "gradedTasks": 6,
+  "rhythmJourney": "passed",
+  "savedAttemptReloadReplay": "passed",
+  "olderTheoryRegression": "passed on T02/T08; chapter navigation all32 passed",
+  "releaseRegression": "passed",
+  "server": {
+    "passed": 21,
+    "skipped": 1
+  },
+  "liveUI": "refreshed; T01 group1 speed; local storage connected",
+  "sourceVersion": "theory-rhythm-1",
+  "personalProjectIntegrity": "unchanged in isolated browser test",
+  "physicalBoard": "pending, decoder protocol exercised",
+  "realASR": "pending",
+  "humanListening": "blocked here: computer audio tool reports model does not support audio input; no audio recording started",
+  "docs": "updated 00,04,06,08 and technical12; links checked"
+}

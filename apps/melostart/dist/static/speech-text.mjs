@@ -1,0 +1,5 @@
+export function spokenMeter(text){const number={1:'一',2:'二',3:'三',4:'四',5:'五',6:'六',7:'七',8:'八',9:'九',10:'十',11:'十一',12:'十二',16:'十六',32:'三十二'};return text.replace(/\b(\d{1,2})\/(\d{1,2})\b(?:拍)?(?!个|条|项|次|组|音)/g,(whole,top,bottom)=>number[top]&&number[bottom]?number[top]+number[bottom]+'拍':whole);}
+
+export function spokenMusic(text){return spokenMeter(text).replaceAll('开镲','开嚓').replaceAll('闭镲','闭嚓').replaceAll('音乐','音悦').replaceAll('乐启','悦启').replaceAll('乐理','悦理').replaceAll('乐句','悦句').replaceAll('重录','重新录制').replaceAll('重听','再听一遍').replaceAll('长音','持续音').replaceAll('弹奏','演奏');}
+
+export function splitSpeech(text,maxBytes=480){const encoder=new TextEncoder(),chunks=[];let current='';for(const sentence of text.match(/[^。！？；]+[。！？；]?|[。！？；]/g)??[text]){if(encoder.encode(current+sentence).length<=maxBytes){current+=sentence;continue;}if(current){chunks.push(current);current='';}for(const char of sentence){if(encoder.encode(current+char).length>maxBytes){chunks.push(current);current='';}current+=char;}}if(current)chunks.push(current);return chunks;}

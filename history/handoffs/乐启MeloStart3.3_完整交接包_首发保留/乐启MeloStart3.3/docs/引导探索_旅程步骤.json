@@ -1,0 +1,1401 @@
+{
+  "version": "design-refinement-1",
+  "status": "target-design-not-implementation",
+  "perspective": "performer-facing",
+  "groups": [
+    {
+      "id": "ENTRY",
+      "title": "入口与第一次找键",
+      "steps": [
+        {
+          "id": "ENTRY-01",
+          "actor": "系统播报",
+          "text": "欢迎使用乐启。",
+          "expectedEvent": "startupPrompt.part1"
+        },
+        {
+          "id": "ENTRY-02",
+          "actor": "系统播报",
+          "text": "先让顶面的一排长琴键靠近自己。",
+          "expectedEvent": "startupPrompt.part2"
+        },
+        {
+          "id": "ENTRY-03",
+          "actor": "系统播报",
+          "text": "朝向身体的竖直面是前面板。",
+          "expectedEvent": "orientationCue"
+        },
+        {
+          "id": "ENTRY-04",
+          "actor": "系统播报",
+          "text": "沿前面板找到三个旋钮，它们右边的第一个按键是助手键。",
+          "expectedEvent": "assistantLocator"
+        },
+        {
+          "id": "ENTRY-05",
+          "actor": "系统播报",
+          "text": "需要帮助时按住助手键说话，松开后听回答。",
+          "expectedEvent": "pttInstruction"
+        },
+        {
+          "id": "ENTRY-06",
+          "actor": "用户按下",
+          "text": "按住助手键。",
+          "expectedEvent": "assistantDown"
+        },
+        {
+          "id": "ENTRY-07",
+          "actor": "系统反馈",
+          "text": "短提示音，表示可以开始说话；若麦克风未就绪则明确提示。",
+          "expectedEvent": "microphoneReady"
+        },
+        {
+          "id": "ENTRY-08",
+          "actor": "用户说话",
+          "text": "带我认识设备。",
+          "expectedEvent": "userUtterance"
+        },
+        {
+          "id": "ENTRY-09",
+          "actor": "用户松开",
+          "text": "松开助手键。",
+          "expectedEvent": "assistantUp; microphoneClosed"
+        },
+        {
+          "id": "ENTRY-10",
+          "actor": "助手回答",
+          "text": "可以，先认识助手和设备方向。",
+          "expectedEvent": "modeRecommendation"
+        },
+        {
+          "id": "ENTRY-11",
+          "actor": "助手回答",
+          "text": "前面板最右边的按键是播放暂停键，请短按它进入引导。",
+          "expectedEvent": "chapterPending:G01"
+        },
+        {
+          "id": "ENTRY-12",
+          "actor": "用户按键",
+          "text": "短按前面板最右边的播放暂停键。",
+          "expectedEvent": "playConfirmed"
+        },
+        {
+          "id": "ENTRY-13",
+          "actor": "系统校验",
+          "text": "确认是原播放键，进入G01；不因等待或口头提及自动跳转。",
+          "expectedEvent": "chapterEntered:G01"
+        }
+      ]
+    },
+    {
+      "id": "G01",
+      "title": "认识助手、位置与收音边界",
+      "steps": [
+        {
+          "id": "G01-01",
+          "actor": "系统播报",
+          "text": "现在是引导第一章，认识助手。",
+          "expectedEvent": "chapterIntro"
+        },
+        {
+          "id": "G01-02",
+          "actor": "系统播报",
+          "text": "助手键在前面板，速度旋钮右边、录制键左边。",
+          "expectedEvent": "assistantLocator"
+        },
+        {
+          "id": "G01-03",
+          "actor": "系统播报",
+          "text": "现在按住助手键，说“我现在在哪里”。",
+          "expectedEvent": "locationTask"
+        },
+        {
+          "id": "G01-04",
+          "actor": "用户按下",
+          "text": "按住助手键。",
+          "expectedEvent": "assistantDown"
+        },
+        {
+          "id": "G01-05",
+          "actor": "系统反馈",
+          "text": "播放一次短提示音；麦克风就绪后才提示可以说话。",
+          "expectedEvent": "microphoneReady"
+        },
+        {
+          "id": "G01-06",
+          "actor": "用户说话",
+          "text": "我现在在哪里？",
+          "expectedEvent": "locationQuestion"
+        },
+        {
+          "id": "G01-07",
+          "actor": "用户松开",
+          "text": "松开助手键。",
+          "expectedEvent": "assistantUp; microphoneClosed"
+        },
+        {
+          "id": "G01-08",
+          "actor": "系统校验",
+          "text": "先关闭实际麦克风，再提交这一段语音；不能把只有文本的完成当成真实麦克风验收。",
+          "expectedEvent": "captureClosed"
+        },
+        {
+          "id": "G01-09",
+          "actor": "助手回答",
+          "text": "你在引导第一章，正在认识助手键。",
+          "expectedEvent": "locationAnswer"
+        },
+        {
+          "id": "G01-10",
+          "actor": "助手回答",
+          "text": "刚才松开后已经停止收音，需要说话时再按住助手键。",
+          "expectedEvent": "microphoneStateFeedback"
+        },
+        {
+          "id": "G01-11",
+          "actor": "系统记录",
+          "text": "记录位置问答完成；语音操作验证与文字替代分开标记。",
+          "expectedEvent": "locationTaskSaved"
+        },
+        {
+          "id": "G01-12",
+          "actor": "系统播报",
+          "text": "这一章先到这里，接下来可以认识琴键。",
+          "expectedEvent": "chapterSummary"
+        },
+        {
+          "id": "G01-13",
+          "actor": "系统播报",
+          "text": "想继续请按住助手说“继续”，也可以说重听或退出。",
+          "expectedEvent": "navigationChoice"
+        },
+        {
+          "id": "G01-14",
+          "actor": "用户按下",
+          "text": "按住助手键。",
+          "expectedEvent": "assistantDown"
+        },
+        {
+          "id": "G01-15",
+          "actor": "用户说话",
+          "text": "继续。",
+          "expectedEvent": "continueRequest"
+        },
+        {
+          "id": "G01-16",
+          "actor": "用户松开",
+          "text": "松开助手键。",
+          "expectedEvent": "assistantUp"
+        },
+        {
+          "id": "G01-17",
+          "actor": "助手回答",
+          "text": "下一章认识顶面的琴键，请按播放键进入。",
+          "expectedEvent": "chapterPending:G02"
+        },
+        {
+          "id": "G01-18",
+          "actor": "用户按键",
+          "text": "短按播放暂停键。",
+          "expectedEvent": "playConfirmed"
+        },
+        {
+          "id": "G01-19",
+          "actor": "系统校验",
+          "text": "进入G02；此前已存在的音乐回听不因课程完成而被自动接管。",
+          "expectedEvent": "chapterEntered:G02"
+        }
+      ]
+    },
+    {
+      "id": "G02",
+      "title": "探索顶面长琴键",
+      "steps": [
+        {
+          "id": "G02-01",
+          "actor": "系统播报",
+          "text": "现在认识琴键，把手放到顶面靠近身体的一排长键。",
+          "expectedEvent": "pianoLocator"
+        },
+        {
+          "id": "G02-02",
+          "actor": "系统播报",
+          "text": "从最左边起，第1至7枚是左组，第8至14枚是右组。",
+          "expectedEvent": "pianoNumbering"
+        },
+        {
+          "id": "G02-03",
+          "actor": "系统播报",
+          "text": "先在左组任意按住一枚键。",
+          "expectedEvent": "leftDownTask"
+        },
+        {
+          "id": "G02-04",
+          "actor": "用户按下",
+          "text": "按住左组第1枚琴键。",
+          "expectedEvent": "pianoDown:index0"
+        },
+        {
+          "id": "G02-05",
+          "actor": "按键播报",
+          "text": "1，do。",
+          "expectedEvent": "monitorLabel"
+        },
+        {
+          "id": "G02-06",
+          "actor": "音乐反馈",
+          "text": "在实际按住期间发出该键当前音高；不拿语音代替琴声。",
+          "expectedEvent": "noteSounding"
+        },
+        {
+          "id": "G02-07",
+          "actor": "系统播报",
+          "text": "现在松开这枚琴键。",
+          "expectedEvent": "leftUpTask"
+        },
+        {
+          "id": "G02-08",
+          "actor": "用户松开",
+          "text": "松开刚才的第1枚琴键。",
+          "expectedEvent": "pianoUp:index0"
+        },
+        {
+          "id": "G02-09",
+          "actor": "音乐反馈",
+          "text": "结束这个音符的持续发声，允许音色正常释放尾音。",
+          "expectedEvent": "noteReleased"
+        },
+        {
+          "id": "G02-10",
+          "actor": "系统校验",
+          "text": "同一键的真实按下与松开配对成立，保存左组操作。",
+          "expectedEvent": "leftKeySaved"
+        },
+        {
+          "id": "G02-11",
+          "actor": "系统播报",
+          "text": "左组已经试过，现在沿同一排向右，试第8至14枚中的一枚。",
+          "expectedEvent": "rightGroupTask"
+        },
+        {
+          "id": "G02-12",
+          "actor": "用户按下",
+          "text": "按住第8枚琴键。",
+          "expectedEvent": "pianoDown:index7"
+        },
+        {
+          "id": "G02-13",
+          "actor": "按键播报",
+          "text": "8，do。",
+          "expectedEvent": "monitorLabel"
+        },
+        {
+          "id": "G02-14",
+          "actor": "音乐反馈",
+          "text": "发出该键当前音高。",
+          "expectedEvent": "noteSounding"
+        },
+        {
+          "id": "G02-15",
+          "actor": "用户松开",
+          "text": "松开第8枚琴键。",
+          "expectedEvent": "pianoUp:index7"
+        },
+        {
+          "id": "G02-16",
+          "actor": "音乐反馈",
+          "text": "该音符结束持续发声。",
+          "expectedEvent": "noteReleased"
+        },
+        {
+          "id": "G02-17",
+          "actor": "系统校验",
+          "text": "保存右组按下松开；只有按下、单独松开或断线合成释放均不能冒充完整操作。",
+          "expectedEvent": "rightKeySaved"
+        },
+        {
+          "id": "G02-18",
+          "actor": "系统播报",
+          "text": "你已经试过左右两组，接下来可以认识录制和播放。",
+          "expectedEvent": "chapterSummary"
+        },
+        {
+          "id": "G02-19",
+          "actor": "系统播报",
+          "text": "想继续请按住助手说“继续”。",
+          "expectedEvent": "navigationChoice"
+        },
+        {
+          "id": "G02-20",
+          "actor": "用户按下",
+          "text": "按住助手键。",
+          "expectedEvent": "assistantDown"
+        },
+        {
+          "id": "G02-21",
+          "actor": "用户说话",
+          "text": "继续。",
+          "expectedEvent": "continueRequest"
+        },
+        {
+          "id": "G02-22",
+          "actor": "用户松开",
+          "text": "松开助手键。",
+          "expectedEvent": "assistantUp"
+        },
+        {
+          "id": "G02-23",
+          "actor": "助手回答",
+          "text": "接下来录一小段，再回听，请按播放键进入。",
+          "expectedEvent": "chapterPending:G03"
+        },
+        {
+          "id": "G02-24",
+          "actor": "用户按键",
+          "text": "短按播放暂停键。",
+          "expectedEvent": "playConfirmed"
+        },
+        {
+          "id": "G02-25",
+          "actor": "系统校验",
+          "text": "进入G03。",
+          "expectedEvent": "chapterEntered:G03"
+        }
+      ]
+    },
+    {
+      "id": "G03",
+      "title": "第一次录制并回听（已确认改为4小节）",
+      "steps": [
+        {
+          "id": "G03-01",
+          "actor": "系统播报",
+          "text": "这一章只练录下声音和回听，不考旋律是否正确。",
+          "expectedEvent": "recordingGoal"
+        },
+        {
+          "id": "G03-02",
+          "actor": "系统播报",
+          "text": "本次建议用四四拍，每分钟90拍，录4小节。",
+          "expectedEvent": "targetPlanSummary"
+        },
+        {
+          "id": "G03-03",
+          "actor": "系统播报",
+          "text": "助手键右边的一枚是录制键，录制键右边是播放暂停键。",
+          "expectedEvent": "recordPlayLocator"
+        },
+        {
+          "id": "G03-04",
+          "actor": "系统播报",
+          "text": "按录制键后先听4下预备拍，再弹几枚琴键。",
+          "expectedEvent": "countInInstruction"
+        },
+        {
+          "id": "G03-05",
+          "actor": "系统播报",
+          "text": "录满会自动结束，想提前结束就再按录制键。",
+          "expectedEvent": "stopInstruction"
+        },
+        {
+          "id": "G03-06",
+          "actor": "用户按键",
+          "text": "短按录制键。",
+          "expectedEvent": "recordConfirmed"
+        },
+        {
+          "id": "G03-07",
+          "actor": "系统校验",
+          "text": "准备音源、录制缓冲和独立节拍器；失败时不继续倒数。",
+          "expectedEvent": "captureReady"
+        },
+        {
+          "id": "G03-08",
+          "actor": "系统节拍",
+          "text": "预备拍1，重拍。",
+          "expectedEvent": "countIn1"
+        },
+        {
+          "id": "G03-09",
+          "actor": "系统节拍",
+          "text": "预备拍2。",
+          "expectedEvent": "countIn2"
+        },
+        {
+          "id": "G03-10",
+          "actor": "系统节拍",
+          "text": "预备拍3。",
+          "expectedEvent": "countIn3"
+        },
+        {
+          "id": "G03-11",
+          "actor": "系统节拍",
+          "text": "预备拍4。",
+          "expectedEvent": "countIn4"
+        },
+        {
+          "id": "G03-12",
+          "actor": "系统反馈",
+          "text": "在音乐边界进入正式录制，不另插一段盖住首音的长语音。",
+          "expectedEvent": "recordingStarted"
+        },
+        {
+          "id": "G03-13",
+          "actor": "用户按下",
+          "text": "按住一枚琴键。",
+          "expectedEvent": "pianoDown:first"
+        },
+        {
+          "id": "G03-14",
+          "actor": "按键播报",
+          "text": "读实际键号与唱名，低音量，仅监听。",
+          "expectedEvent": "monitorLabel"
+        },
+        {
+          "id": "G03-15",
+          "actor": "用户松开",
+          "text": "松开该琴键。",
+          "expectedEvent": "pianoUp:first"
+        },
+        {
+          "id": "G03-16",
+          "actor": "用户按下",
+          "text": "再按住另一枚琴键。",
+          "expectedEvent": "pianoDown:second"
+        },
+        {
+          "id": "G03-17",
+          "actor": "按键播报",
+          "text": "读这次实际键号与唱名。",
+          "expectedEvent": "monitorLabel"
+        },
+        {
+          "id": "G03-18",
+          "actor": "用户松开",
+          "text": "松开该琴键。",
+          "expectedEvent": "pianoUp:second"
+        },
+        {
+          "id": "G03-19",
+          "actor": "系统校验",
+          "text": "到范围末尾自动结束正式录制；90BPM、4/4、4小节为10.667秒，不含2.667秒预备拍。",
+          "expectedEvent": "naturalEnd"
+        },
+        {
+          "id": "G03-20",
+          "actor": "系统校验",
+          "text": "封存原始输入和节奏校正版，保存成功后才能宣布成功。",
+          "expectedEvent": "takeCommitted"
+        },
+        {
+          "id": "G03-21",
+          "actor": "系统播报",
+          "text": "这一段已经保存，原始演奏也保留了。",
+          "expectedEvent": "saveReceipt"
+        },
+        {
+          "id": "G03-22",
+          "actor": "系统播报",
+          "text": "现在按录制键右边的播放暂停键，听刚才的一段。",
+          "expectedEvent": "reviewInstruction"
+        },
+        {
+          "id": "G03-23",
+          "actor": "用户按键",
+          "text": "短按播放暂停键。",
+          "expectedEvent": "reviewPlay"
+        },
+        {
+          "id": "G03-24",
+          "actor": "音乐反馈",
+          "text": "播放本次已保存的练习，默认校正版；没有本次录音就不替换成预设或旧录音。",
+          "expectedEvent": "matchingTakePlaying"
+        },
+        {
+          "id": "G03-25",
+          "actor": "系统校验",
+          "text": "只有这份已保存练习的回听自然结束才记录回听；暂停和预备取消不算。",
+          "expectedEvent": "matchingReviewEnded"
+        },
+        {
+          "id": "G03-26",
+          "actor": "系统播报",
+          "text": "回听结束，基础引导先到这里。",
+          "expectedEvent": "basicGuideDone"
+        },
+        {
+          "id": "G03-27",
+          "actor": "系统播报",
+          "text": "你可以去自由演奏，也可以按需要探索旋钮、和弦或鼓点。",
+          "expectedEvent": "modeChoice"
+        },
+        {
+          "id": "G03-28",
+          "actor": "系统播报",
+          "text": "需要选择时按住助手说话，不会自动切换。",
+          "expectedEvent": "pttInstruction"
+        }
+      ]
+    },
+    {
+      "id": "G04",
+      "title": "前面板旋钮：定位、读值、前后对比",
+      "steps": [
+        {
+          "id": "G04-01",
+          "actor": "系统播报",
+          "text": "这一章探索前面板的三个旋钮，先找到左起第二个音量旋钮。",
+          "expectedEvent": "volumeLocator"
+        },
+        {
+          "id": "G04-02",
+          "actor": "系统播报",
+          "text": "先听一枚参考音，再转动一格，比较音量。",
+          "expectedEvent": "comparisonInstruction"
+        },
+        {
+          "id": "G04-03",
+          "actor": "音乐示范",
+          "text": "按当前音乐音量播放一枚短参考音，不写入工程。",
+          "expectedEvent": "referenceBefore"
+        },
+        {
+          "id": "G04-04",
+          "actor": "用户旋转",
+          "text": "音量旋钮转动一格。",
+          "expectedEvent": "volumeChanged"
+        },
+        {
+          "id": "G04-05",
+          "actor": "系统播报",
+          "text": "这是音量旋钮，音乐音量现在是{实际值}。",
+          "expectedEvent": "actualValueReadback"
+        },
+        {
+          "id": "G04-06",
+          "actor": "音乐示范",
+          "text": "用相同音色和音高再播放同一枚短音。",
+          "expectedEvent": "referenceAfter"
+        },
+        {
+          "id": "G04-07",
+          "actor": "系统记录",
+          "text": "分别记录找对旋钮、参数变化和试听已播放，不推断用户已经听懂。",
+          "expectedEvent": "volumeEvidenceSaved"
+        },
+        {
+          "id": "G04-08",
+          "actor": "系统播报",
+          "text": "音量右边的旋钮是速度，当前每分钟{实际值}拍。",
+          "expectedEvent": "tempoLocator"
+        },
+        {
+          "id": "G04-09",
+          "actor": "音乐示范",
+          "text": "播放当前速度的4个参考节拍。",
+          "expectedEvent": "tempoBefore"
+        },
+        {
+          "id": "G04-10",
+          "actor": "用户旋转",
+          "text": "速度旋钮转动一格。",
+          "expectedEvent": "tempoChanged"
+        },
+        {
+          "id": "G04-11",
+          "actor": "系统播报",
+          "text": "速度现在是每分钟{实际值}拍。",
+          "expectedEvent": "actualValueReadback"
+        },
+        {
+          "id": "G04-12",
+          "actor": "音乐示范",
+          "text": "播放新速度的4个参考节拍，保持拍号不变。",
+          "expectedEvent": "tempoAfter"
+        },
+        {
+          "id": "G04-13",
+          "actor": "系统播报",
+          "text": "前面板最左边是拍号旋钮，当前是{实际拍号名称}。",
+          "expectedEvent": "meterLocator"
+        },
+        {
+          "id": "G04-14",
+          "actor": "音乐示范",
+          "text": "播放当前拍号的一个完整小节，突出第一拍。",
+          "expectedEvent": "meterBefore"
+        },
+        {
+          "id": "G04-15",
+          "actor": "用户旋转",
+          "text": "拍号旋钮转动一格。",
+          "expectedEvent": "meterChanged"
+        },
+        {
+          "id": "G04-16",
+          "actor": "系统播报",
+          "text": "现在是{实际拍号名称}，一小节的分组改变了。",
+          "expectedEvent": "actualValueReadback"
+        },
+        {
+          "id": "G04-17",
+          "actor": "音乐示范",
+          "text": "播放新拍号一个完整小节，不伪造已发生的用户跟拍。",
+          "expectedEvent": "meterAfter"
+        },
+        {
+          "id": "G04-18",
+          "actor": "系统播报",
+          "text": "三个旋钮都试过了，想继续探索左侧和弦区，可以按住助手说继续。",
+          "expectedEvent": "chapterChoice"
+        }
+      ]
+    },
+    {
+      "id": "G05",
+      "title": "机身左侧：和弦、主音与调式",
+      "steps": [
+        {
+          "id": "G05-01",
+          "actor": "系统播报",
+          "text": "把手移到机身左侧，这里有一列8个和弦键。",
+          "expectedEvent": "chordLocator"
+        },
+        {
+          "id": "G05-02",
+          "actor": "系统播报",
+          "text": "从远离身体到靠近身体，依次是1到8，先短按最远的一枚。",
+          "expectedEvent": "chordOneTask"
+        },
+        {
+          "id": "G05-03",
+          "actor": "用户按键",
+          "text": "短按左侧最远端的和弦键。",
+          "expectedEvent": "chordTriggered:1"
+        },
+        {
+          "id": "G05-04",
+          "actor": "按键播报",
+          "text": "和弦1。",
+          "expectedEvent": "monitorLabel"
+        },
+        {
+          "id": "G05-05",
+          "actor": "音乐反馈",
+          "text": "以当前调性、音色和伴奏型发声，不改原有和弦算法。",
+          "expectedEvent": "chordSounding"
+        },
+        {
+          "id": "G05-06",
+          "actor": "系统播报",
+          "text": "和弦会持续伴奏，按前面板最右边的播放暂停键可以暂停。",
+          "expectedEvent": "pauseInstruction"
+        },
+        {
+          "id": "G05-07",
+          "actor": "用户按键",
+          "text": "短按播放暂停键。",
+          "expectedEvent": "pauseMusic"
+        },
+        {
+          "id": "G05-08",
+          "actor": "音乐反馈",
+          "text": "和弦伴奏暂停。",
+          "expectedEvent": "musicPaused"
+        },
+        {
+          "id": "G05-09",
+          "actor": "系统播报",
+          "text": "左侧两个旋钮中，远离身体的是主音，当前主音是{实际名称}。",
+          "expectedEvent": "tonicLocator"
+        },
+        {
+          "id": "G05-10",
+          "actor": "用户旋转",
+          "text": "主音旋钮转动一格。",
+          "expectedEvent": "tonicChanged"
+        },
+        {
+          "id": "G05-11",
+          "actor": "系统播报",
+          "text": "主音现在是{实际名称}。",
+          "expectedEvent": "actualValueReadback"
+        },
+        {
+          "id": "G05-12",
+          "actor": "系统播报",
+          "text": "再按刚才同一枚和弦键，听主音改变后的声音。",
+          "expectedEvent": "tonicComparisonInstruction"
+        },
+        {
+          "id": "G05-13",
+          "actor": "用户按键",
+          "text": "短按和弦1。",
+          "expectedEvent": "chordTriggered:1"
+        },
+        {
+          "id": "G05-14",
+          "actor": "音乐反馈",
+          "text": "使用新主音播放同一和弦槽位。",
+          "expectedEvent": "tonicComparison"
+        },
+        {
+          "id": "G05-15",
+          "actor": "用户按键",
+          "text": "短按播放暂停键。",
+          "expectedEvent": "pauseMusic"
+        },
+        {
+          "id": "G05-16",
+          "actor": "系统播报",
+          "text": "两个旋钮中靠近身体的是调式，当前是{实际调式名称}。",
+          "expectedEvent": "scaleLocator"
+        },
+        {
+          "id": "G05-17",
+          "actor": "用户旋转",
+          "text": "调式旋钮转动一格。",
+          "expectedEvent": "scaleChanged"
+        },
+        {
+          "id": "G05-18",
+          "actor": "系统播报",
+          "text": "现在是{实际调式名称}。",
+          "expectedEvent": "actualValueReadback"
+        },
+        {
+          "id": "G05-19",
+          "actor": "用户按键",
+          "text": "按同一枚和弦键试听。",
+          "expectedEvent": "chordTriggered:1"
+        },
+        {
+          "id": "G05-20",
+          "actor": "音乐反馈",
+          "text": "使用新调式播放，保留主音、节奏等条件。",
+          "expectedEvent": "scaleComparison"
+        },
+        {
+          "id": "G05-21",
+          "actor": "用户按键",
+          "text": "短按播放暂停键。",
+          "expectedEvent": "pauseMusic"
+        },
+        {
+          "id": "G05-22",
+          "actor": "系统播报",
+          "text": "左侧探索完成，想继续认识顶面风格和音色，可以按住助手说继续。",
+          "expectedEvent": "chapterChoice"
+        }
+      ]
+    },
+    {
+      "id": "G06",
+      "title": "顶面：风格、音色和四种鼓声",
+      "steps": [
+        {
+          "id": "G06-01",
+          "actor": "系统播报",
+          "text": "回到顶面，在长琴键远离身体的一侧找到鼓点矩阵。",
+          "expectedEvent": "matrixLocator"
+        },
+        {
+          "id": "G06-02",
+          "actor": "系统播报",
+          "text": "矩阵左侧两个旋钮，较远的是风格，较近的是音色。",
+          "expectedEvent": "topKnobLocator"
+        },
+        {
+          "id": "G06-03",
+          "actor": "音乐示范",
+          "text": "用当前风格播放一个短鼓点片段，说明当前风格名称。",
+          "expectedEvent": "styleBefore"
+        },
+        {
+          "id": "G06-04",
+          "actor": "用户旋转",
+          "text": "较远的风格旋钮转一格。",
+          "expectedEvent": "styleChanged"
+        },
+        {
+          "id": "G06-05",
+          "actor": "系统播报",
+          "text": "现在的风格是{实际名称}。",
+          "expectedEvent": "actualValueReadback"
+        },
+        {
+          "id": "G06-06",
+          "actor": "音乐示范",
+          "text": "保持速度、拍号和鼓组不变，播放新风格的原版片段。",
+          "expectedEvent": "styleAfter"
+        },
+        {
+          "id": "G06-07",
+          "actor": "系统播报",
+          "text": "现在试较近的音色旋钮，当前调整的是{旋律与和弦/鼓组}音色。",
+          "expectedEvent": "toneTargetReadback"
+        },
+        {
+          "id": "G06-08",
+          "actor": "音乐示范",
+          "text": "按当前音色目标，播放一个短琴音或鼓声。",
+          "expectedEvent": "toneBefore"
+        },
+        {
+          "id": "G06-09",
+          "actor": "用户旋转",
+          "text": "音色旋钮转一格。",
+          "expectedEvent": "toneChanged"
+        },
+        {
+          "id": "G06-10",
+          "actor": "系统播报",
+          "text": "{实际目标}音色现在是{实际名称}。",
+          "expectedEvent": "actualValueReadback"
+        },
+        {
+          "id": "G06-11",
+          "actor": "音乐示范",
+          "text": "用相同目标和音符或鼓声，再试听一次。",
+          "expectedEvent": "toneAfter"
+        },
+        {
+          "id": "G06-12",
+          "actor": "系统播报",
+          "text": "两个旋钮与矩阵之间，有一列四个鼓点试听键。",
+          "expectedEvent": "auditionLocator"
+        },
+        {
+          "id": "G06-13",
+          "actor": "系统播报",
+          "text": "从远到近为开镲、闭镲、拍手、底鼓，先按最远的一枚。",
+          "expectedEvent": "openHatTask"
+        },
+        {
+          "id": "G06-14",
+          "actor": "用户按键",
+          "text": "短按最远端试听键。",
+          "expectedEvent": "audition:openHat"
+        },
+        {
+          "id": "G06-15",
+          "actor": "按键播报",
+          "text": "开镲。",
+          "expectedEvent": "monitorLabel"
+        },
+        {
+          "id": "G06-16",
+          "actor": "音乐反馈",
+          "text": "试听实际开镲声，不进入录制。",
+          "expectedEvent": "auditionSound"
+        },
+        {
+          "id": "G06-17",
+          "actor": "系统播报",
+          "text": "向身体方向移动一枚，试闭镲。",
+          "expectedEvent": "closedHatTask"
+        },
+        {
+          "id": "G06-18",
+          "actor": "用户按键",
+          "text": "短按第二枚试听键。",
+          "expectedEvent": "audition:closedHat"
+        },
+        {
+          "id": "G06-19",
+          "actor": "按键播报",
+          "text": "闭镲。",
+          "expectedEvent": "monitorLabel"
+        },
+        {
+          "id": "G06-20",
+          "actor": "音乐反馈",
+          "text": "试听实际闭镲声。",
+          "expectedEvent": "auditionSound"
+        },
+        {
+          "id": "G06-21",
+          "actor": "系统播报",
+          "text": "再向身体方向移动一枚，试拍手。",
+          "expectedEvent": "clapTask"
+        },
+        {
+          "id": "G06-22",
+          "actor": "用户按键",
+          "text": "短按第三枚试听键。",
+          "expectedEvent": "audition:clap"
+        },
+        {
+          "id": "G06-23",
+          "actor": "按键播报",
+          "text": "拍手。",
+          "expectedEvent": "monitorLabel"
+        },
+        {
+          "id": "G06-24",
+          "actor": "音乐反馈",
+          "text": "试听实际拍手声。",
+          "expectedEvent": "auditionSound"
+        },
+        {
+          "id": "G06-25",
+          "actor": "系统播报",
+          "text": "最靠近身体的一枚是底鼓，请试一下。",
+          "expectedEvent": "kickTask"
+        },
+        {
+          "id": "G06-26",
+          "actor": "用户按键",
+          "text": "短按最近端试听键。",
+          "expectedEvent": "audition:kick"
+        },
+        {
+          "id": "G06-27",
+          "actor": "按键播报",
+          "text": "底鼓。",
+          "expectedEvent": "monitorLabel"
+        },
+        {
+          "id": "G06-28",
+          "actor": "音乐反馈",
+          "text": "试听实际底鼓声。",
+          "expectedEvent": "auditionSound"
+        },
+        {
+          "id": "G06-29",
+          "actor": "系统播报",
+          "text": "顶面旋钮和四种鼓声都试过了，可以继续探索预设和手动矩阵。",
+          "expectedEvent": "chapterChoice"
+        }
+      ]
+    },
+    {
+      "id": "G07",
+      "title": "预设和手动矩阵：试听、明确编辑、开启与关闭",
+      "steps": [
+        {
+          "id": "G07-01",
+          "actor": "系统播报",
+          "text": "矩阵右侧有一列四键，最远离身体的是手动编辑。",
+          "expectedEvent": "manualLocator"
+        },
+        {
+          "id": "G07-02",
+          "actor": "系统播报",
+          "text": "从手动键朝身体方向，三枚键依次是预设1、2、3。",
+          "expectedEvent": "presetLocator"
+        },
+        {
+          "id": "G07-03",
+          "actor": "系统播报",
+          "text": "先按手动键朝身体方向的第一枚，听预设1。",
+          "expectedEvent": "preset1Task"
+        },
+        {
+          "id": "G07-04",
+          "actor": "用户按键",
+          "text": "短按预设1。",
+          "expectedEvent": "presetSelected:1"
+        },
+        {
+          "id": "G07-05",
+          "actor": "按键播报",
+          "text": "预设鼓组1。",
+          "expectedEvent": "monitorLabel"
+        },
+        {
+          "id": "G07-06",
+          "actor": "音乐反馈",
+          "text": "循环播放当前风格下的原版预设1。",
+          "expectedEvent": "presetSounding"
+        },
+        {
+          "id": "G07-07",
+          "actor": "系统播报",
+          "text": "再往身体方向移一枚，按预设2比较。",
+          "expectedEvent": "preset2Task"
+        },
+        {
+          "id": "G07-08",
+          "actor": "用户按键",
+          "text": "短按预设2。",
+          "expectedEvent": "presetSelected:2"
+        },
+        {
+          "id": "G07-09",
+          "actor": "按键播报",
+          "text": "预设鼓组2。",
+          "expectedEvent": "monitorLabel"
+        },
+        {
+          "id": "G07-10",
+          "actor": "音乐反馈",
+          "text": "播放预设2，保持速度和拍号不变。",
+          "expectedEvent": "presetComparison"
+        },
+        {
+          "id": "G07-11",
+          "actor": "系统播报",
+          "text": "第三枚是预设3，需要时也可以试听；现在按最远端手动键。",
+          "expectedEvent": "manualTask"
+        },
+        {
+          "id": "G07-12",
+          "actor": "用户按键",
+          "text": "短按最远端手动编辑键。",
+          "expectedEvent": "manualSelected"
+        },
+        {
+          "id": "G07-13",
+          "actor": "按键播报",
+          "text": "手动矩阵。",
+          "expectedEvent": "monitorLabel"
+        },
+        {
+          "id": "G07-14",
+          "actor": "系统播报",
+          "text": "现在可以编辑本章的练习图案，预设不会被改写。",
+          "expectedEvent": "editScopeConfirmed"
+        },
+        {
+          "id": "G07-15",
+          "actor": "系统校验",
+          "text": "保留原手动图案，在独立练习图案中继续；若准备空白示例，必须先说明，不清除个人作品。",
+          "expectedEvent": "practicePatternReady"
+        },
+        {
+          "id": "G07-16",
+          "actor": "系统播报",
+          "text": "矩阵最靠近身体的一排是底鼓，向远处数第二排是拍手。",
+          "expectedEvent": "clapRowLocator"
+        },
+        {
+          "id": "G07-17",
+          "actor": "系统播报",
+          "text": "拍手这一排最左边是时间位置1，请按一下。",
+          "expectedEvent": "clap1Task"
+        },
+        {
+          "id": "G07-18",
+          "actor": "用户按键",
+          "text": "切换拍手第1格。",
+          "expectedEvent": "matrixCellChanged:clap1"
+        },
+        {
+          "id": "G07-19",
+          "actor": "按键播报",
+          "text": "拍手1，{开启/关闭，来自实际状态}。",
+          "expectedEvent": "actualCellReadback"
+        },
+        {
+          "id": "G07-20",
+          "actor": "音乐反馈",
+          "text": "后续循环在对应位置加入或移除拍手，不重启整段时钟。",
+          "expectedEvent": "patternUpdated"
+        },
+        {
+          "id": "G07-21",
+          "actor": "系统播报",
+          "text": "再按同一格一次，试试相反状态。",
+          "expectedEvent": "toggleBackTask"
+        },
+        {
+          "id": "G07-22",
+          "actor": "用户按键",
+          "text": "再次切换拍手第1格。",
+          "expectedEvent": "matrixCellChanged:clap1"
+        },
+        {
+          "id": "G07-23",
+          "actor": "按键播报",
+          "text": "拍手1，{当前实际状态}。",
+          "expectedEvent": "actualCellReadback"
+        },
+        {
+          "id": "G07-24",
+          "actor": "音乐反馈",
+          "text": "后续循环采用实际新状态。",
+          "expectedEvent": "patternUpdated"
+        },
+        {
+          "id": "G07-25",
+          "actor": "系统播报",
+          "text": "这一格的开启和关闭都试过了，现在按播放暂停键停下。",
+          "expectedEvent": "pauseInstruction"
+        },
+        {
+          "id": "G07-26",
+          "actor": "用户按键",
+          "text": "短按播放暂停键。",
+          "expectedEvent": "pauseMusic"
+        },
+        {
+          "id": "G07-27",
+          "actor": "音乐反馈",
+          "text": "停止当前循环。",
+          "expectedEvent": "musicPaused"
+        },
+        {
+          "id": "G07-28",
+          "actor": "系统播报",
+          "text": "基础控件探索先到这里，你可以选择自由演奏、演奏教学或其他章节。",
+          "expectedEvent": "explorationDone"
+        },
+        {
+          "id": "G07-29",
+          "actor": "系统播报",
+          "text": "需要选择时请按住助手说话，旧作品和练习分别保留。",
+          "expectedEvent": "modeChoice"
+        }
+      ]
+    }
+  ],
+  "decisions": {
+    "initialRecordingBars": {
+      "approved": 4,
+      "status": "confirmed_by_user",
+      "bpm": 90,
+      "meter": "4/4",
+      "recordingSeconds": 10.666666666666666,
+      "countInSeconds": 2.6666666666666665
+    },
+    "offlineKeywordRecognition": {
+      "approved": true,
+      "status": "confirmed_by_user",
+      "microphonePolicy": "hold-only",
+      "newButtons": false,
+      "engine": "Windows zh-CN local finite grammar"
+    }
+  },
+  "exceptions": [
+    {
+      "id": "E01",
+      "condition": "启动没有播报",
+      "trigger": "音频初始化或自动播放未成功",
+      "recovery": "不能宣布已开始引导，也不能只显示一条视觉报错。启动器/运行容器需完成可听启动链；这项失败阻塞无屏首次使用验收。",
+      "returnTo": "启动诊断/ENTRY-01",
+      "currentCoverage": "待补；目前不是无屏冷启动闭环"
+    },
+    {
+      "id": "E02",
+      "condition": "找不到助手键",
+      "trigger": "用户没有输入，或明确说找不到",
+      "recovery": "先只说“找到朝向身体的竖直面板”；再说“沿面板找到三个旋钮”；最后说“它们右边第一枚按键是助手”。不能声称检测到手指摸到了哪里。",
+      "returnTo": "ENTRY-04或G01-03",
+      "currentCoverage": "已有一次位置说明；分层重复/等待提醒待补"
+    },
+    {
+      "id": "E03",
+      "condition": "找键时误按录制或播放",
+      "trigger": "收到确实存在的R/P操作，但不是当前练习目标",
+      "recovery": "读回实际状态，不凭教程目标吞键：若是预备，提示“已经开始预备，想取消请再按录制键”；若真的录制，则按原R规则结束并保存。找键任务不因此完成。",
+      "returnTo": "保留当前G步骤；音乐状态另行处理",
+      "currentCoverage": "音乐按键规则已有；错控件后的统一播报待补"
+    },
+    {
+      "id": "E04",
+      "condition": "找错琴键组或按到和弦区",
+      "trigger": "键号/控件类型不符合当前目标",
+      "recovery": "“刚才是{实际区域和键号}，现在请找顶面靠近身体的长琴键{目标组}。”不清空已完成步骤，也不以错区域操作替代目标。",
+      "returnTo": "G02-03或G02-11",
+      "currentCoverage": "左右组纠错已有；跨区域纠错及语音排队待补"
+    },
+    {
+      "id": "E05",
+      "condition": "只有按下、没有松开",
+      "trigger": "键保持按住；尚未收到对应释放",
+      "recovery": "保持真实持续发声，不把长按当作两次操作。超过6秒只提醒一次“可以松开这枚键了”；释放后才配对完成。",
+      "returnTo": "G02-08或G02-15",
+      "currentCoverage": "按下松开配对已有；长按提醒待补"
+    },
+    {
+      "id": "E06",
+      "condition": "失焦、断线或重复扫描",
+      "trigger": "窗口失焦、连接异常、心跳或重复事件",
+      "recovery": "释放可能持续的声音；安全合成释放不算用户完成练习。重连先建立状态快照，不把已经压住的键当新按下。",
+      "returnTo": "当前未完成的琴键动作",
+      "currentCoverage": "已具备部分去重/释放；实板与跨来源证据仍待校准"
+    },
+    {
+      "id": "E07",
+      "condition": "麦克风未授权或尚未就绪",
+      "trigger": "按住助手后权限申请未完成或被拒",
+      "recovery": "“麦克风还没开启，这次没有收音。”首次授权由启动准备处理；不能让视障用户只能靠看弹窗完成。松开后迟来的授权也必须立即关轨道。",
+      "returnTo": "G01-04；不完成位置问答",
+      "currentCoverage": "浏览器权限/快速松开保护已有；无屏授权路径待人工验证"
+    },
+    {
+      "id": "E08",
+      "condition": "说话太短或未识别",
+      "trigger": "收音不足或ASR失败",
+      "recovery": "“这次没听清。需要说话时按住助手，说完再松开。”保留当前任务。没有ASR内容或回答时，不算问答完成。",
+      "returnTo": "G01-03或当前助手提问前",
+      "currentCoverage": "已有基本错误提示；精确回到当前提示待统一"
+    },
+    {
+      "id": "E09",
+      "condition": "AI等待、超时或网络不可用",
+      "trigger": "请求未完成、超时或失败",
+      "recovery": "等待5秒可播一次“已经停止收音，正在处理”；失败后说明“进度保留”。取消旧请求的执行资格，迟到工具不能改变当前任务。已确认本地有限关键词导航，识别不到则请用户说明确短指令，不用文字输入冒充无屏兜底。",
+      "returnTo": "原G步骤；不自动跳章",
+      "currentCoverage": "有限离线导航已接入；云端执行过工具后不自动重做。等待状态播报仍待补。"
+    },
+    {
+      "id": "E10",
+      "condition": "语音生成或播放失败",
+      "trigger": "本机WAV、浏览器降级均未成功",
+      "recovery": "区分“有文字提示”和“用户听到提示”。先本机音频降级与重试；完全无声时保留进度并标记听觉通道故障，不能将该轮声音任务验收为通过。",
+      "returnTo": "重播当前句；不推进声音相关步骤",
+      "currentCoverage": "有降级机制；统一可听故障兜底待补"
+    },
+    {
+      "id": "E11",
+      "condition": "提问时打断教程",
+      "trigger": "用户按住助手询问别的问题",
+      "recovery": "停止教程讲解再收音，回答完提示“刚才练到{当前步骤}，要继续请按住助手说继续讲解”。保留本句和任务游标，不自动往下讲。",
+      "returnTo": "被打断的当前句/当前动作",
+      "currentCoverage": "独立讲解/助手已有；精确返回句和结束提示待补"
+    },
+    {
+      "id": "E12",
+      "condition": "预备拍误按R取消",
+      "trigger": "countIn中再次按R",
+      "recovery": "“预备已取消，没有生成录音；再次按录制键可以重新开始。”不算录制或保存完成。",
+      "returnTo": "G03-05",
+      "currentCoverage": "已有，需在新脚本回归"
+    },
+    {
+      "id": "E13",
+      "condition": "正式录制时按播放",
+      "trigger": "recording或countIn时收到P",
+      "recovery": "不结束录音，也不切换课程；简短说明“正在录制，想结束请按录制键”。仍按原录制范围自动结束。",
+      "returnTo": "当前录制阶段",
+      "currentCoverage": "已有核心规则"
+    },
+    {
+      "id": "E14",
+      "condition": "录制时需要问助手",
+      "trigger": "recording中按住助手",
+      "recovery": "先立即结束当前段并封存为未采用草稿，再启动麦克风；说“刚才的录制已保留为草稿，尚未替换正式版”。回答后明确重录或处理草稿，不假称练习已保存通过。",
+      "returnTo": "G03录制准备或显式草稿处理",
+      "currentCoverage": "草稿打断已有；完整草稿恢复入口与引导分支待补"
+    },
+    {
+      "id": "E15",
+      "condition": "没有录到琴键",
+      "trigger": "范围内无有效音乐事件",
+      "recovery": "“这次没录到琴声，旧录音没变。先找到一枚长琴键，再按录制键重试。”不播放旧录音来冒充本次成功。",
+      "returnTo": "G03-05",
+      "currentCoverage": "空录保护已有；本次录音绑定待加强"
+    },
+    {
+      "id": "E16",
+      "condition": "录制提前结束",
+      "trigger": "正式录制时用户再按R",
+      "recovery": "立即保存并采用已录部分，剩余留空；旧版可撤销。“已保存刚才这一段，按播放键回听。”不强迫重录完整4小节。",
+      "returnTo": "G03-22",
+      "currentCoverage": "已有；必须仍以保存回执判定"
+    },
+    {
+      "id": "E17",
+      "condition": "保存失败或只读",
+      "trigger": "提交失败、租约冲突、磁盘/服务异常",
+      "recovery": "不能说“已保存”。说明草稿所在及原作品未覆盖；成功重试前不推进到已保存节点。只读时明确停止覆盖，允许返回或另行确认独立练习。",
+      "returnTo": "G03保存前；保留原录制证据",
+      "currentCoverage": "已有草稿/只读保护；无屏恢复与重试入口待补"
+    },
+    {
+      "id": "E18",
+      "condition": "回听中暂停或问助手",
+      "trigger": "P暂停，或按住助手中断回听",
+      "recovery": "暂停不算听完；保留播放位置，回答后提示“按播放键继续回听”。仅该练习当前有效take的自然结束才完成任务。",
+      "returnTo": "G03-23，使用暂停位置",
+      "currentCoverage": "暂停续播已有；绑定当前attempt/take的完成校验待补"
+    },
+    {
+      "id": "E19",
+      "condition": "撤销、删除或另选旧版本",
+      "trigger": "录制完成后当前采用版本变化",
+      "recovery": "重新检查本次练习证据。若对应录音失效，撤回依赖它的回听完成标记，但保留历史；说明“刚才的录音已被撤销，需要重新录一段”。不能继续用旧成功提示。",
+      "returnTo": "G03-05或当前有效录音的回听",
+      "currentCoverage": "现阶段没有完整依赖回退，待补"
+    },
+    {
+      "id": "E20",
+      "condition": "旋钮转到边界或转错旋钮",
+      "trigger": "参数未变，或收到另一控件事件",
+      "recovery": "“这是{实际旋钮}，当前{值}。”边界说“已到最小/最大值”；不要求继续朝边界转。找对控件和发生参数变化分开记录，不误推进当前目标。",
+      "returnTo": "当前G04/G05/G06动作",
+      "currentCoverage": "已有参数变化检测；统一读值、边界和错控件反馈待补"
+    },
+    {
+      "id": "E21",
+      "condition": "调音色时目标不同",
+      "trigger": "音色旋钮当前控制鼓组而非旋律/和弦，或反之",
+      "recovery": "先读“当前调整的是{实际目标}音色”，再用该目标试听。不能声称琴音改变而实际只换了鼓组；不偷偷切换旋钮目标。",
+      "returnTo": "G06-07",
+      "currentCoverage": "现有目标切换与状态已提供；完整试听读回待补"
+    },
+    {
+      "id": "E22",
+      "condition": "手动模式空白或关闭了最后一个点",
+      "trigger": "手动图案当前没有有效发声格",
+      "recovery": "“现在手动图案是空白，所以暂时没有鼓点；可以按{目标格}加入。”空白不自动归为音源损坏，也不替用户填预设。",
+      "returnTo": "G07-16",
+      "currentCoverage": "已有空白说明；即时状态诊断待补"
+    },
+    {
+      "id": "E23",
+      "condition": "矩阵按错行、列或状态相反",
+      "trigger": "当前任务目标拍手1，实际改了其他格或该格原为开启",
+      "recovery": "读实际格与开关状态，不算目标完成。询问保留该更改还是恢复；实体键需用户复位并核对实际状态，不能只改软件假装面板已复位。",
+      "returnTo": "G07-17或G07-21",
+      "currentCoverage": "现行任意格即可完成，精确目标与恢复待补"
+    },
+    {
+      "id": "E24",
+      "condition": "面板矩阵与软件不同",
+      "trigger": "收到物理矩阵差异",
+      "recovery": "先问是否采用面板进入编辑；不自动覆盖已有图案。明确同意后整体采用，拒绝时提示按原状态复位；录制时只允许在既有编辑规则内处理。",
+      "returnTo": "矩阵确认节点；之后回G07当前目标",
+      "currentCoverage": "已有确认采用与保留；拒绝复位的无屏逐格提示待补"
+    },
+    {
+      "id": "E25",
+      "condition": "实体映射与说明不一致",
+      "trigger": "用户报告按到最远手动键却识别为预设，或维护校验失败",
+      "recovery": "“实体映射尚未对齐，需要校准。”停止采用该连接的错误新输入，保留作品和网页操作；不得不断让用户换手位置试错，也不能根据渲染图猜GPIO。",
+      "returnTo": "硬件校准/维护；不标引导通过",
+      "currentCoverage": "已知旧固件有问题；当前未连接/烧录，待实板校准"
+    },
+    {
+      "id": "E26",
+      "condition": "刷新、重进、退出或请求再练",
+      "trigger": "页面恢复、用户退出或明确再练一次",
+      "recovery": "恢复已确认步骤，读回“你在{章}，下一步是{动作}”；不自动开麦、录制或播放。再练只重置当前章目标，保留旧记录/作品；退出读回返回模式并恢复原音乐工程。",
+      "returnTo": "当前未完成节点；再练回本章首动作",
+      "currentCoverage": "基础恢复/再练/退出已有；完整游标与音乐设置快照待补"
+    }
+  ],
+  "lifecycleRevision": {
+    "date": "2026-12-09",
+    "priority": "supersedes conflicting earlier review steps",
+    "keySpeech": "default-on-without-disable-question",
+    "first": "full guidance",
+    "unfinishedReturn": "resume current attempt",
+    "completedReturn": "ask review, physical play confirms new attempt and full guidance",
+    "explicitReview": "same confirmation required even in current chapter",
+    "completion": "one short chapter-specific notice per attempt",
+    "cancel": "preserve attempt and recordings",
+    "saveFailure": "restore previous attempt and project",
+    "verification": "tests/evidence/browser/onboarding-review.json"
+  },
+  "locationRecoveryRevision": {
+    "date": "2026-12-09",
+    "G01Answer": "recommend G02, physical play confirms; no automatic entry",
+    "G02Status": "answer then current action",
+    "earlyRecord": "explain and restore current instruction; never capture outside G03",
+    "completedEarlyRecord": "recommend next basic chapter with play confirmation",
+    "verification": "tests/evidence/browser/onboarding-location.json"
+  }
+}

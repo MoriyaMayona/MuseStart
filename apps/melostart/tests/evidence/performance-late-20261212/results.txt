@@ -1,0 +1,3 @@
+PASS semantic middle request maps to P13 group5; expanded P15 group15 transitions to P16; relative and part navigation preserved
+
+Build + 107 unit tests passed; old 8/105 group count assertions updated after failed run. Cloud/hardware pending.

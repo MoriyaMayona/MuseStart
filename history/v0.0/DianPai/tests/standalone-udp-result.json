@@ -1,0 +1,34 @@
+{
+  "result": "PASS",
+  "checks": [
+    "UDP handshake",
+    "absolute step state",
+    "duplicate suppression",
+    "invalid step rejection",
+    "segment restored"
+  ],
+  "initial": {
+    "v": 1,
+    "ack": 1,
+    "selected": 0,
+    "group": 0,
+    "numerator": 4,
+    "denominator": 4,
+    "activeSteps": 16,
+    "songLength": 2,
+    "playingPattern": -1,
+    "playStep": -1,
+    "revision": 0,
+    "bpm": 98.0,
+    "volume": 0.6499999761581421,
+    "chain": false,
+    "metronome": false,
+    "meterDown": false,
+    "levelDown": false,
+    "playing": false,
+    "type": "state",
+    "cells": "0000000100000000010101010101010100100010001000101000100010001000",
+    "status": "ok",
+    "error": ""
+  }
+}

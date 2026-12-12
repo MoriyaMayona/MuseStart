@@ -1,0 +1,16 @@
+{
+  "renameKeepsSameProject": true,
+  "bothFilesDownloaded": true,
+  "wavIgnoresTemporarySolo": true,
+  "archiveIncludesAllSixTakes": true,
+  "wavDecodedSeconds": 3.3333333333333335,
+  "copyPreservesOriginal": true,
+  "reopenFromLibraryPlaysThreeTracks": true,
+  "importCreatesIndependentProject": true,
+  "importedProjectCanBeReRecorded": true,
+  "otherTracksUnchangedByEdit": true,
+  "invalidImportDoesNotReplaceProject": true,
+  "wavFailureReportedSeparately": true,
+  "errors": [],
+  "humanListening": "pending"
+}

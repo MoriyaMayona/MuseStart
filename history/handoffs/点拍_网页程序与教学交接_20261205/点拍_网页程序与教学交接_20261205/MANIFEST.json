@@ -1,0 +1,762 @@
+[
+  {
+    "path": "先读我.md",
+    "bytes": 696,
+    "sha256": "08cdae3626278be11226e402860045b5b6c08bf26bca8f4182c4f4cf9f938abe"
+  },
+  {
+    "path": "教学与体验交互流程说明.md",
+    "bytes": 11062,
+    "sha256": "a6030fd7313992ae039d234bbf6b445bbe4eb7f1d482b17d49c2a44531cc4405"
+  },
+  {
+    "path": "程序/ark_chat.py",
+    "bytes": 6765,
+    "sha256": "8750cb67937a14c61ad29fbdd3b8f61af8eeec842b5f802666bad20f5fb1432c"
+  },
+  {
+    "path": "程序/doubao.py",
+    "bytes": 11498,
+    "sha256": "eb58c0c60765d330a37c14aab3c2f23318714605b148ecdac8339552e1419f28"
+  },
+  {
+    "path": "程序/index.html",
+    "bytes": 15253,
+    "sha256": "07d34f57927df7cc28171991ca60e1e0f5cbf33a71ae811fbf8e4af05906b270"
+  },
+  {
+    "path": "程序/launch.py",
+    "bytes": 1083,
+    "sha256": "f7fc701f44e312ada0bf3c259e86255e105847e25c967535426f0fa924a49329"
+  },
+  {
+    "path": "程序/requirements.txt",
+    "bytes": 18,
+    "sha256": "787277474ff6967484dc95e414e00169a367391f87abf9d6de7fd13e5c19df5a"
+  },
+  {
+    "path": "程序/server.py",
+    "bytes": 9383,
+    "sha256": "29615a57af7cd18221d33eb7bdb1695987f60ff1bd693c8c79b8d8df1e807e68"
+  },
+  {
+    "path": "程序/studio_config.py",
+    "bytes": 7123,
+    "sha256": "d761a2e505a9e8c98708d899dcc0e3711819c4e78696f4c4abd1c43a51a5165d"
+  },
+  {
+    "path": "程序/studio_tools.py",
+    "bytes": 4307,
+    "sha256": "7f5033716d13dabbcf46b07339b59918804b7e40c2b92a4579f95b9e69aa3d60"
+  },
+  {
+    "path": "程序/单ESP全部MCP说明.md",
+    "bytes": 1048,
+    "sha256": "9ae38c65c0175943cd3bc585d707a8ef267944d42ff386a6ae3727f3f4e93938"
+  },
+  {
+    "path": "程序/启动工作台.bat",
+    "bytes": 417,
+    "sha256": "91ab5b7648bad7c630aa6d2862456cea699bf8139b2da05e7c7c65466924cc69"
+  },
+  {
+    "path": "程序/最新接线依据_20261203.md",
+    "bytes": 7304,
+    "sha256": "4854e234ecd2773d1901c2b409aff07cdc5a231ea103f1c5892f003b93e386e4"
+  },
+  {
+    "path": "验证脚本/test-chord-placeholder.cjs",
+    "bytes": 1819,
+    "sha256": "cd03cdd8bede1ab6cf061e3fb8fd0b83b98e202dde9e5eca7b72971b071b0d1a"
+  },
+  {
+    "path": "验证脚本/test-course-flow-v5.cjs",
+    "bytes": 1967,
+    "sha256": "f6bcf52ce09f14b75f972e3d4218ef9de1af62d1291991c550c6bf5d13490339"
+  },
+  {
+    "path": "验证脚本/test-drum-tracks-v2.cjs",
+    "bytes": 8010,
+    "sha256": "50d91194267c33963f84138517de9683f53f4d968ecde52e315ae773cae6b0f1"
+  },
+  {
+    "path": "验证脚本/test-library-history.cjs",
+    "bytes": 3013,
+    "sha256": "d6deae05182da4fbe6946a1d720b83b0a1988f397b441b5ed38131f4b7cb3720"
+  },
+  {
+    "path": "验证脚本/test-melody-feedback.cjs",
+    "bytes": 3945,
+    "sha256": "df32b15387ce043a4e1916b39c98e5e4b76b05ba1cce4c914f2dbf8e5e739377"
+  },
+  {
+    "path": "验证脚本/test_voice_context.py",
+    "bytes": 771,
+    "sha256": "825b3d845a574df115986ddff033ec89ab13739e362ace2a7c02b36efd8a8138"
+  },
+  {
+    "path": "程序/css/app.css",
+    "bytes": 6095,
+    "sha256": "576663d23bcdf2b5685322958b009476c9daeeae1b110c36b98253bc1ecdbf35"
+  },
+  {
+    "path": "程序/css/console.css",
+    "bytes": 11860,
+    "sha256": "d3556bf4643800ed8c7303b25d93f5a184e3f0996794ab1968371ddd34ffca4d"
+  },
+  {
+    "path": "程序/docs/入门乐理与三轨改编后续实施计划_20261205.md",
+    "bytes": 4907,
+    "sha256": "fe8366c375efdee35c90e0f45c335241f8b23b3db39b7701965ced09a019078b"
+  },
+  {
+    "path": "程序/docs/曲库与历史作品使用说明_20261205.md",
+    "bytes": 2099,
+    "sha256": "dcf2aeeef0bded8fd4089b88137f542850dbd4291a0fd069ff81121722752665"
+  },
+  {
+    "path": "程序/docs/豆包产品知识.md",
+    "bytes": 17145,
+    "sha256": "55e24681090008b9fa2bcfb21637521ec1772ce22f29994fc75fb4112f29ec3e"
+  },
+  {
+    "path": "程序/docs/鼓点独立音轨与三四拍教学_20261205.md",
+    "bytes": 5253,
+    "sha256": "7507d0fac8dfc0bfe12d94055e9ecf9ee94f3c345cdadcd9db8a51d32d85f61a"
+  },
+  {
+    "path": "程序/js/all-mcp-ui.js",
+    "bytes": 189,
+    "sha256": "868288bdd184ea87ef63e196b87e5da8ae0fb0c2beba6af054f903a266ab7b94"
+  },
+  {
+    "path": "程序/js/app.js",
+    "bytes": 33502,
+    "sha256": "1935d83cf0c45c85a7cda1fd4cd9c3d2ca7ff41f0d0787ba814265993ef5a17b"
+  },
+  {
+    "path": "程序/js/assistant.js",
+    "bytes": 17490,
+    "sha256": "b3a256345e92e211690baade6770f9822bbc80c6d0683b51184877bfb207fd39"
+  },
+  {
+    "path": "程序/js/balance.js",
+    "bytes": 9064,
+    "sha256": "3698bac051e3135f30627dcc4f0a44518161d3968dc7e7585c1ae3cd8f751c63"
+  },
+  {
+    "path": "程序/js/beginner-theory.js",
+    "bytes": 3417,
+    "sha256": "ad4ec41b8d79134bf8d3d6d8f9ceda874c6c93149e85a380b084db1a4240a0ff"
+  },
+  {
+    "path": "程序/js/chord-data.js",
+    "bytes": 8269,
+    "sha256": "15575c6a6a17ae66e10ac1434e868aef4976276c007150b62dc30595a06ed09a"
+  },
+  {
+    "path": "程序/js/chord-rules.js",
+    "bytes": 7413,
+    "sha256": "cc45f57f77c4276de6d0e9282873f4d981243846a130fec54076ac30bda83ec2"
+  },
+  {
+    "path": "程序/js/chord-ui.js",
+    "bytes": 8894,
+    "sha256": "f28356f19ee2a46d1484125be45381ef1e32bd99073d121e3d28c374146af8f1"
+  },
+  {
+    "path": "程序/js/console.js",
+    "bytes": 25451,
+    "sha256": "44148e4ec57fa441f661b430ff3499fdb461a672ac3b35186db276cba119787b"
+  },
+  {
+    "path": "程序/js/course-rounds.js",
+    "bytes": 1344,
+    "sha256": "a21aa4fa6c5470c7a55a7e3ea8e47750133675eeea59332677e06a93b1be4368"
+  },
+  {
+    "path": "程序/js/course-speech.js",
+    "bytes": 3749,
+    "sha256": "16bd8df5d9dd8cf3e05ea27802bb3a16a80c99788e79a07abeb7dc1f9a686718"
+  },
+  {
+    "path": "程序/js/course-tutor.js",
+    "bytes": 1396,
+    "sha256": "63d34cd65065e698fa8ccf98e01cb3bba03b109c12291a3df7f284fcdeabdbf3"
+  },
+  {
+    "path": "程序/js/demo-loops.js",
+    "bytes": 128074,
+    "sha256": "6fa70b73205f23ee3e7a233c82c2274e8e99f69751f238c9ba3dae27d3db37d4"
+  },
+  {
+    "path": "程序/js/doubao-bootstrap.js",
+    "bytes": 1192,
+    "sha256": "3c7f2d9a96f34c0f990dfec3747cd5b75403b9133aa0c15a671441b322434b56"
+  },
+  {
+    "path": "程序/js/drum-course.js",
+    "bytes": 6906,
+    "sha256": "8689787cd4532e4ea94604f9c6365ba70fe20afb908894eb646b4bd0f96d4de3"
+  },
+  {
+    "path": "程序/js/dual-mcp-controls.js",
+    "bytes": 2844,
+    "sha256": "f4993d23171ccd3bda186584c98c092fee9fa45c7e6e101be7ba593d4bad9142"
+  },
+  {
+    "path": "程序/js/encoder-debug.js",
+    "bytes": 3672,
+    "sha256": "7f295388a8e7d55da3999807e9fcbe62949465e48a449992144c92cb66d411a2"
+  },
+  {
+    "path": "程序/js/full-hardware-input.js",
+    "bytes": 951,
+    "sha256": "39fa15417c4047b9161cf18bf9989a44ee35ba7f414fcde3de70ab01cfe1c554"
+  },
+  {
+    "path": "程序/js/hardware-diagnostics.js",
+    "bytes": 6512,
+    "sha256": "dbf8566a3fdbd5211e25992ff26020d44a88fbff9716cc2f6c9d12b207391220"
+  },
+  {
+    "path": "程序/js/hardware.js",
+    "bytes": 23656,
+    "sha256": "013269e4488de96e14b933ee6fdd8efe65d670a122a3502774710c8a466ee65b"
+  },
+  {
+    "path": "程序/js/kits.js",
+    "bytes": 11612,
+    "sha256": "c6d24968e495bf39d616e6c1f8845dd1767629b0b8333590730830eebe6875b1"
+  },
+  {
+    "path": "程序/js/legacy-patterns.js",
+    "bytes": 1333,
+    "sha256": "f75e45dab3bf8e1ef5ad01438ca925e75ab9914395d164a42235596c7d683695"
+  },
+  {
+    "path": "程序/js/lesson-feedback.js",
+    "bytes": 3932,
+    "sha256": "80c448f28735007c746f81a1095fc2dc5e8f84aadc32662b0b5cef9191903375"
+  },
+  {
+    "path": "程序/js/lesson-support.js",
+    "bytes": 4792,
+    "sha256": "5230d30fa8f4fc72c1fc5b222cd076dd54fbc62ad115cf8f3c6d034ca4f9df43"
+  },
+  {
+    "path": "程序/js/matrix-serial.js",
+    "bytes": 1747,
+    "sha256": "290b9b5aa8d9a9da51e17622aa0c1bc8bd8e74c3307bed0a38276cbbdcdbf920"
+  },
+  {
+    "path": "程序/js/matrix-test-input.js",
+    "bytes": 380,
+    "sha256": "edb4ec29d54ef3fdf413ecb66ab53db2490fd4f58f299be6e56b5e86b2b3dad3"
+  },
+  {
+    "path": "程序/js/meter-groove.js",
+    "bytes": 590,
+    "sha256": "dc9711d21a9805506e514535ec3eefdb83a91909283577e5f4cc05bf7e4a7fc2"
+  },
+  {
+    "path": "程序/js/music-library.js",
+    "bytes": 7225,
+    "sha256": "4cc938ea06f47fdb39cdb6fe248cad20b52a1e2f79149afd9dee712ae1762f40"
+  },
+  {
+    "path": "程序/js/project-serial.js",
+    "bytes": 1709,
+    "sha256": "47570c627711a7e2a8755ddf2c1ba78427edab77f122147aeda70d37373ea527"
+  },
+  {
+    "path": "程序/js/project-studio.js",
+    "bytes": 25502,
+    "sha256": "4801c3b779d52cdfa2a912279bb54422e23d2f7fd3509fd4d74e8814959eb96d"
+  },
+  {
+    "path": "程序/js/sample-bank.js",
+    "bytes": 2275,
+    "sha256": "a7e8821af1003f4c99f10c712e95bdb060678c86acda41c8f4376dcbecc87945"
+  },
+  {
+    "path": "程序/js/song-course.js",
+    "bytes": 76799,
+    "sha256": "980ab2b6f571db06407fa07fb39f88eecd1e6688df8d0cc364fdef18d7915a38"
+  },
+  {
+    "path": "程序/js/song-lesson.js",
+    "bytes": 25837,
+    "sha256": "23f1b59f4c149756df5f0adfe86412d5a4fec534f7a329988996ad17a22c96a4"
+  },
+  {
+    "path": "程序/js/synth-engine.js",
+    "bytes": 14384,
+    "sha256": "945fa30dfb32bd795ae7b6a8677df1b7f35fbdbae25f0f186d28a2bed1b00807"
+  },
+  {
+    "path": "程序/js/utils.js",
+    "bytes": 3242,
+    "sha256": "2016e7543cef2ad8f961585f7fd217579b352e6ae0a49581f1d517486621a664"
+  },
+  {
+    "path": "程序/js/voice-service.js",
+    "bytes": 3993,
+    "sha256": "09eefdac7edf42e7e4571f14b769de6bed5339ebc2330db431f8544239a2dcc6"
+  },
+  {
+    "path": "程序/static/dialogue-memory.mjs",
+    "bytes": 1425,
+    "sha256": "98515b97ac72cb078181c73ba8780837f9149675232353c94a7a345e7dcbaded"
+  },
+  {
+    "path": "程序/static/doubao.mjs",
+    "bytes": 19409,
+    "sha256": "53b15bdb8ee769e5a08320067e51d56f0bb650239c665d181df83d7f9ab361c9"
+  },
+  {
+    "path": "程序/static/exploration-library.json",
+    "bytes": 7304,
+    "sha256": "95e6670c1830c96d78b7db7f08eda10e9280a81bc9d2d39d7d15dbabe5518b5d"
+  },
+  {
+    "path": "程序/static/key-guide.mjs",
+    "bytes": 9457,
+    "sha256": "5531354a69dffee7ffa9f43af2e20b8d4f339de74f663c8acbaf16036944830d"
+  },
+  {
+    "path": "程序/static/lesson-content.json",
+    "bytes": 34105,
+    "sha256": "891f425e4761a012d984ba47c0ebba60a32dec27195a903afe84100576e635a3"
+  },
+  {
+    "path": "程序/static/microphone-resource.mjs",
+    "bytes": 1437,
+    "sha256": "a54f4a8b2eeddcae94fc38251a9bd3e7a6c9830d89a4f4e833bc2a0a2a470c13"
+  },
+  {
+    "path": "程序/static/sample-acoustic_grand_piano.json",
+    "bytes": 648139,
+    "sha256": "72ccd735d9cbb81b82becf0f2b61aeb6683d2fd5ba2f78288eddb688aabe866c"
+  },
+  {
+    "path": "程序/static/sample-acoustic_guitar_nylon.json",
+    "bytes": 448723,
+    "sha256": "8d98a2d8bd940de8a814bb974e2dfb341b9cd663e73da79a0237d3c476969f73"
+  },
+  {
+    "path": "程序/static/sample-alto_sax.json",
+    "bytes": 649947,
+    "sha256": "89879bbd2375e8c4c66ea0632570edb11a137b67f8d317e699841d109393e7dd"
+  },
+  {
+    "path": "程序/static/sample-catalog.json",
+    "bytes": 342,
+    "sha256": "073fef168b1c4b09ba37627d6c700a36b79819005aac864025153caf18743785"
+  },
+  {
+    "path": "程序/static/sample-cello.json",
+    "bytes": 717067,
+    "sha256": "5185919efa315e07b7d082f5e34fba6a953317fb182a71dce1b7c82224ff275e"
+  },
+  {
+    "path": "程序/static/sample-clarinet.json",
+    "bytes": 716995,
+    "sha256": "989ca8ae6989a3cca50277795f70a741f7fec34969f30635f411be3f1c7cdca8"
+  },
+  {
+    "path": "程序/static/sample-electric_piano_1.json",
+    "bytes": 540583,
+    "sha256": "f16e42e368f22032950af3dd3fb30f70de9937de98adae832f0c2f6495adcecf"
+  },
+  {
+    "path": "程序/static/sample-flute.json",
+    "bytes": 716859,
+    "sha256": "dc3789513938afd085a67e18c79556620aea955af5f848aef22435a95f490cc5"
+  },
+  {
+    "path": "程序/static/sample-harmonica.json",
+    "bytes": 700827,
+    "sha256": "cf6ad3576759d9e77c996389201cff82cb116df5f78d47eb6d01d7154a9b9b18"
+  },
+  {
+    "path": "程序/static/sample-string_ensemble_1.json",
+    "bytes": 717067,
+    "sha256": "46483059cbe20e88a64c2de3104f3ec51783e200422a8ccc05168cb7d7b68baa"
+  },
+  {
+    "path": "程序/static/sample-trumpet.json",
+    "bytes": 712555,
+    "sha256": "f9a6278f4ff3e57f6ca20b548be6f2cf79a523ec2ee7b5ddcd5dd57e2edffcef"
+  },
+  {
+    "path": "程序/static/sample-vibraphone.json",
+    "bytes": 505055,
+    "sha256": "32520b33acd93aa56897e58b7b9d46c2285b2906e08e1700a7e811f5db6103d9"
+  },
+  {
+    "path": "程序/static/sample-violin.json",
+    "bytes": 717067,
+    "sha256": "2eeb9539b2ffbc36dcbcd65b96163d138aef129d1b1f296f0f12c556513aff50"
+  },
+  {
+    "path": "程序/static/tools.json",
+    "bytes": 8240,
+    "sha256": "7897ba07adc9e0a5c9e363d05f44365716bb77cd002ad7e86b1833d24f0d44e1"
+  },
+  {
+    "path": "程序/static/voice-codec.mjs",
+    "bytes": 2183,
+    "sha256": "ff6fc06ab3183b75544528a8ca028cfeacd37865e9d1785ea3835fe754706374"
+  },
+  {
+    "path": "程序/static/voice-controls.mjs",
+    "bytes": 17175,
+    "sha256": "4f0f15d1b422dde8032fb07d682d188cb9dc57ac79a08dbf646bc5bc709609ef"
+  },
+  {
+    "path": "程序/static/voice-state.mjs",
+    "bytes": 249,
+    "sha256": "95a61552db206cdcd7bde170f44d075c06a998fb9e319b8ba69a71e609b05d3b"
+  },
+  {
+    "path": "程序/static/voice-worklet.mjs",
+    "bytes": 565,
+    "sha256": "9dcc1b894930a8a23af045fdafb9f1dc4a3ca97bc1ab28e87eb89c7e4331c277"
+  },
+  {
+    "path": "程序/static/workstation-assistant.mjs",
+    "bytes": 18728,
+    "sha256": "7537890ef1fb9cf5d00f2e33ddc4984202a55b40e576e9e1da80efef29c1713e"
+  },
+  {
+    "path": "程序/firmware/AllMCP_Controller/AllMCP_Controller.ino",
+    "bytes": 6500,
+    "sha256": "367982cf691e975c063a881c3eb72ed43cb4aa436685e295d325ffa1153ad4de"
+  },
+  {
+    "path": "程序/firmware/AllMCP_Controller/BranchI2C.h",
+    "bytes": 1801,
+    "sha256": "1c10d214bbd52a6323a1525f752857e43f661e4234741140be6a0b9143a7c7bf"
+  },
+  {
+    "path": "程序/firmware/AllMCP_Controller/ExtraMcp.h",
+    "bytes": 2093,
+    "sha256": "f617e9543398cdf409c6b4cefe8d75543128bc02c8964dd11035bde236275d43"
+  },
+  {
+    "path": "程序/firmware/Drum32_GPIO8_11/Drum32_GPIO8_11.ino",
+    "bytes": 3217,
+    "sha256": "c4206737990e1d9c0ceb998c192be9cca4ee18457b6f10d5bed07f4623091d7a"
+  },
+  {
+    "path": "程序/firmware/DualMCP_Controller/DualMCP_Controller.ino",
+    "bytes": 5286,
+    "sha256": "491d7b60f86f9f8607ed41f2f29b8d5fedf7658a544f09e31c497b76d7d1ec9e"
+  },
+  {
+    "path": "程序/firmware/MEGA14/MEGA14.ino",
+    "bytes": 1672,
+    "sha256": "86654ef63ce5d0ab2328868a06ce3060552583f1e8635e6dba0fd8972feb9c1a"
+  },
+  {
+    "path": "程序/vendor/websockets/auth.py",
+    "bytes": 586,
+    "sha256": "359eb4ce8135d309256e8047ce3e16a1ff69895074f633b56c39ff28737c65c1"
+  },
+  {
+    "path": "程序/vendor/websockets/cli.py",
+    "bytes": 5514,
+    "sha256": "74452b5cdea33aad3e1d96ddba3a6f1074d8d96b004d25f617a733196342fb9f"
+  },
+  {
+    "path": "程序/vendor/websockets/client.py",
+    "bytes": 14180,
+    "sha256": "1deec122fbd31b361b1e6a7a1f7d4feb8c0b80644802da7cec286dd30768fea2"
+  },
+  {
+    "path": "程序/vendor/websockets/connection.py",
+    "bytes": 335,
+    "sha256": "b88462e63792df35485aaf037040c93e8bacad835322d3ded22a0ac41af684eb"
+  },
+  {
+    "path": "程序/vendor/websockets/datastructures.py",
+    "bytes": 5701,
+    "sha256": "77b5909846532dfe62fbf49d111e9633ec07d68eeee16b3649902fdb0726fb0f"
+  },
+  {
+    "path": "程序/vendor/websockets/exceptions.py",
+    "bytes": 13332,
+    "sha256": "a72af36da26b49d9b07743eb50a8583517c529639c591f7746985cb50cca363f"
+  },
+  {
+    "path": "程序/vendor/websockets/frames.py",
+    "bytes": 13320,
+    "sha256": "99e3d1920e9929d5af3d93ae11d105561a07b0bb92f00a65fb5bd06dc8fdd1ed"
+  },
+  {
+    "path": "程序/vendor/websockets/headers.py",
+    "bytes": 16632,
+    "sha256": "d9715b504d01cc421fb41476292db281e491218ccf07e6beab7e637dd719d4c0"
+  },
+  {
+    "path": "程序/vendor/websockets/http.py",
+    "bytes": 679,
+    "sha256": "a5099dcd18982bf4ae8b0bd722b3ffaec259023f2d188a25efa7bf4efb0f52b8"
+  },
+  {
+    "path": "程序/vendor/websockets/http11.py",
+    "bytes": 16057,
+    "sha256": "6e0ead9f3df7144a75d72426326dc3532307ce8e72f65f3884f26636fca60ccb"
+  },
+  {
+    "path": "程序/vendor/websockets/imports.py",
+    "bytes": 2895,
+    "sha256": "a05756931ca98ff762baa9de46e0393961172cc43aa40b63fab2aa154e8f99d8"
+  },
+  {
+    "path": "程序/vendor/websockets/protocol.py",
+    "bytes": 28015,
+    "sha256": "ae60727926d9adc11b008dadb934ef19f283ed283b8e7bf03ae3abfec46d63cf"
+  },
+  {
+    "path": "程序/vendor/websockets/proxy.py",
+    "bytes": 5119,
+    "sha256": "571e8286f4256af019d83933966a04c392397bb6a50ea0422128bfc59a2d012d"
+  },
+  {
+    "path": "程序/vendor/websockets/py.typed",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "程序/vendor/websockets/server.py",
+    "bytes": 22379,
+    "sha256": "bd07438779b6064abbe78398b42f7521d906c1271316c51ec64c89b68abda78d"
+  },
+  {
+    "path": "程序/vendor/websockets/speedups.c",
+    "bytes": 6149,
+    "sha256": "7163eff04d092974a7795f1bef7d9dc0d11bc83e495892b3c88e5baa61a25da6"
+  },
+  {
+    "path": "程序/vendor/websockets/speedups.cp313-win_amd64.pyd",
+    "bytes": 11776,
+    "sha256": "dc38d5de91b62022b3bf46b909136076d227e712c2f857c6ce886df7020190da"
+  },
+  {
+    "path": "程序/vendor/websockets/speedups.pyi",
+    "bytes": 105,
+    "sha256": "c49530b0c2dcd75b07d7d96f9f1966bb044e488c7341876f37742de734b4ebbe"
+  },
+  {
+    "path": "程序/vendor/websockets/streams.py",
+    "bytes": 4222,
+    "sha256": "317881d9dea636c0111577705ea55ad861ea6fcc02c66d2772ab713dc7431689"
+  },
+  {
+    "path": "程序/vendor/websockets/typing.py",
+    "bytes": 2021,
+    "sha256": "1541b29fd0aace504dbdf0935341a6ef927420a631105716472c8a0e91936ba4"
+  },
+  {
+    "path": "程序/vendor/websockets/uri.py",
+    "bytes": 3232,
+    "sha256": "82884caf8edb68a19f8e1c9db1a384d6c73c147ffb07c7f5d1276e9cda98da9d"
+  },
+  {
+    "path": "程序/vendor/websockets/utils.py",
+    "bytes": 1250,
+    "sha256": "e62b64d311e1b3bf1fc399d0c2faf3bf6d6e305478235dda1759e4cfaf3b84c8"
+  },
+  {
+    "path": "程序/vendor/websockets/version.py",
+    "bytes": 3294,
+    "sha256": "2c2b78de75182801695e39fca9450862ab0fd975eca25fc7a9bec2a084c4d471"
+  },
+  {
+    "path": "程序/vendor/websockets/__init__.py",
+    "bytes": 7294,
+    "sha256": "8276756bcaa1ad65550a569fee51aa91255000f3e6f9c499de4df9db97e8cda6"
+  },
+  {
+    "path": "程序/vendor/websockets/__main__.py",
+    "bytes": 67,
+    "sha256": "87542982f474f2d3ba4df407bb248a2a04224155d522841128b131e6c561b7f3"
+  },
+  {
+    "path": "程序/vendor/websockets-16.0.dist-info/entry_points.txt",
+    "bytes": 51,
+    "sha256": "0e7867e1d9b912c23864c02c1e574617a0b005766b1979d1edc9cadbe5d1ef36"
+  },
+  {
+    "path": "程序/vendor/websockets-16.0.dist-info/INSTALLER",
+    "bytes": 4,
+    "sha256": "ceebae7b8927a3227e5303cf5e0f1f7b34bb542ad7250ac03fbcde36ec2f1508"
+  },
+  {
+    "path": "程序/vendor/websockets-16.0.dist-info/METADATA",
+    "bytes": 6978,
+    "sha256": "918b2fe38207665a087398b54267e77c9d643ce7706410016c9ef6a88b6e3030"
+  },
+  {
+    "path": "程序/vendor/websockets-16.0.dist-info/RECORD",
+    "bytes": 5111,
+    "sha256": "18533a719bed774b3d2e97551cfa14030556f5faf3a1085b689bdbbaa6fa9ba3"
+  },
+  {
+    "path": "程序/vendor/websockets-16.0.dist-info/REQUESTED",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "程序/vendor/websockets-16.0.dist-info/top_level.txt",
+    "bytes": 11,
+    "sha256": "08ca5d2a49712acbd980283296dc5458e1e26d95d9d6e60856971af71b10f079"
+  },
+  {
+    "path": "程序/vendor/websockets-16.0.dist-info/WHEEL",
+    "bytes": 101,
+    "sha256": "a95d0420f9638f55c2fefb926ad4568e7d369d9233dcdd6df23b19cfb1c1af65"
+  },
+  {
+    "path": "程序/vendor/websockets/asyncio/async_timeout.py",
+    "bytes": 9253,
+    "sha256": "8cc28c41c54a5ad9f4f67ea5a9e7ea769498a0c4653f8124eb446327a07a11ca"
+  },
+  {
+    "path": "程序/vendor/websockets/asyncio/client.py",
+    "bytes": 31654,
+    "sha256": "b4cd08e3845ae68d153537478bbf91a17f120c11d956919e67c83d5f01ad5468"
+  },
+  {
+    "path": "程序/vendor/websockets/asyncio/compatibility.py",
+    "bytes": 816,
+    "sha256": "95de65a5b06027c606022ded73584c888c6e2de4160e0ea928360155b490325e"
+  },
+  {
+    "path": "程序/vendor/websockets/asyncio/connection.py",
+    "bytes": 50346,
+    "sha256": "46fc59a447e3e0214c334b365818bd439786a50f71c6b76565564ead450b8a78"
+  },
+  {
+    "path": "程序/vendor/websockets/asyncio/messages.py",
+    "bytes": 11445,
+    "sha256": "e69bc5122b3a74fd3118b9a8b45646c683c9d6b97d8bb935b3ce62fc76b84eb6"
+  },
+  {
+    "path": "程序/vendor/websockets/asyncio/router.py",
+    "bytes": 7739,
+    "sha256": "f7ccb76112ad5a89a37e870b3d8cf88c6c14e9bbcbf53378780972bca99426ba"
+  },
+  {
+    "path": "程序/vendor/websockets/asyncio/server.py",
+    "bytes": 38938,
+    "sha256": "1b4712252a7adeedfb4bb7143e68442563dd56297b3450ed097473210571cc55"
+  },
+  {
+    "path": "程序/vendor/websockets/asyncio/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "程序/vendor/websockets/extensions/base.py",
+    "bytes": 3026,
+    "sha256": "25ed553011eaeff82aab989db02a8c3c3f3b088ea6ef3a434918ff9422f7ed17"
+  },
+  {
+    "path": "程序/vendor/websockets/extensions/permessage_deflate.py",
+    "bytes": 26469,
+    "sha256": "eaee16197dff93d4b39470074ae58bc398528f3ac81fbd7546c17c35c9b3810b"
+  },
+  {
+    "path": "程序/vendor/websockets/extensions/__init__.py",
+    "bytes": 102,
+    "sha256": "1dd41a4213959024794495512971b95e66fa70ca4084b68a8118a4611cceeb81"
+  },
+  {
+    "path": "程序/vendor/websockets/legacy/auth.py",
+    "bytes": 6721,
+    "sha256": "c082c8244dbc62c40a99071674f33399d33fd12c3aef876a528d971aac94bc7e"
+  },
+  {
+    "path": "程序/vendor/websockets/legacy/client.py",
+    "bytes": 27518,
+    "sha256": "a78230fabf3fd074e5d299ca0f15e6ce981d03c1074945975a44b886dc827ad9"
+  },
+  {
+    "path": "程序/vendor/websockets/legacy/exceptions.py",
+    "bytes": 1995,
+    "sha256": "2abbd4108df50d466cde097a33e43e760b129ec317cd4fdb0d1b8753a01c29b7"
+  },
+  {
+    "path": "程序/vendor/websockets/legacy/framing.py",
+    "bytes": 6590,
+    "sha256": "5f851d6a1b31ce61da43de8b73587527160642695d2779500130082013cc435b"
+  },
+  {
+    "path": "程序/vendor/websockets/legacy/handshake.py",
+    "bytes": 5443,
+    "sha256": "091471909f7a4c8816ba83082f48a89788e9e17ee594c03c6ee5f881fa344b01"
+  },
+  {
+    "path": "程序/vendor/websockets/legacy/http.py",
+    "bytes": 7262,
+    "sha256": "38fbbf5258c5247ef89f193957e8e738e92acdd5dca49e8cd0bca7229b99ef8d"
+  },
+  {
+    "path": "程序/vendor/websockets/legacy/protocol.py",
+    "bytes": 65267,
+    "sha256": "38570014727ca458fbe2e3462236f27aa4a45125c9841c0c7f174a1700494050"
+  },
+  {
+    "path": "程序/vendor/websockets/legacy/server.py",
+    "bytes": 46442,
+    "sha256": "55a89beab10597f5e49acf2e40e6e1d76bb49dda263a216438bb4d6a5460f959"
+  },
+  {
+    "path": "程序/vendor/websockets/legacy/__init__.py",
+    "bytes": 287,
+    "sha256": "552e6644fee84b791709c5d7ec5def3d42e65cf162e1573229b9eff0b935f0c6"
+  },
+  {
+    "path": "程序/vendor/websockets/sync/client.py",
+    "bytes": 22741,
+    "sha256": "10eae65d2d5685e6c0e9bb03c5e26a3a3d3e4908c5e99d159e9e7f0e55293d61"
+  },
+  {
+    "path": "程序/vendor/websockets/sync/connection.py",
+    "bytes": 42946,
+    "sha256": "2a00c08d7a1a827359e605ee2c46c7c449ac0b2a9844c931238083e99b056a23"
+  },
+  {
+    "path": "程序/vendor/websockets/sync/messages.py",
+    "bytes": 13206,
+    "sha256": "0c8cb26cf0d4888cc2ebebaf4aa73753b1630ced41ea994030fad981a41fd9dd"
+  },
+  {
+    "path": "程序/vendor/websockets/sync/router.py",
+    "bytes": 7385,
+    "sha256": "4d5b0c5cdd1223288fe5297d371542e0ebf2fbcf053db1504c6415c394a33984"
+  },
+  {
+    "path": "程序/vendor/websockets/sync/server.py",
+    "bytes": 28420,
+    "sha256": "464c4670e98f2fd361cc19a3b3f8c008b1b93a7f28e75821a76c27dd763f0f38"
+  },
+  {
+    "path": "程序/vendor/websockets/sync/utils.py",
+    "bytes": 1152,
+    "sha256": "260415c4efcd7105d977c9ba843797a5243fb8de86605f2ef572c767b9acbf79"
+  },
+  {
+    "path": "程序/vendor/websockets/sync/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "程序/vendor/websockets-16.0.dist-info/licenses/LICENSE",
+    "bytes": 1538,
+    "sha256": "0f44514998aca209d3482d10204a8adf2aa4296ff157a36a5c0922f2280632d3"
+  }
+]

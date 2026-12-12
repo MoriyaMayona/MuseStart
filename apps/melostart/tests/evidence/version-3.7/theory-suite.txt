@@ -1,0 +1,9 @@
+
+> melostart@3.7.0 test:theory
+> node tests/theory-navigation.mjs && node tests/theory-offline.mjs && node tests/theory-journey.mjs && node tests/theory-lab.mjs
+
+{"passed":true,"cases":["lobby voice restart","double confirmation","fresh round without stale heard","chapter8 unit4","previous unit","cancel","restart current chapter"],"isolatedRuntime":true,"voice":"mock transport; real microphone pending"}
+PASS theory offline routes and durable fresh attempts
+PASS accessible theory journey and all 32 unit transitions
+PASS all 64 theory clips accepted by project schema and reference validation
+PASS listening guards, wrong/right answers, octave transfer, interruption, reload progress, stale adoption invalidation, double-only generation, disk-failure retry, original untouched, real three-track playback, editable archive reimport and nonzero WAV, edit handoff; mocked voice, human listening pending

@@ -1,0 +1,117 @@
+{
+  "date": "2026-11-27",
+  "projects": [
+    {
+      "root": "D:\\学习资料\\大二上\\交互设计\\鼓点",
+      "configurationFiles": [
+        {
+          "path": "D:\\学习资料\\大二上\\交互设计\\鼓点\\鼓点-带语音功能\\.env.example",
+          "fields": [
+            {
+              "name": "PORT",
+              "nonempty": true
+            },
+            {
+              "name": "OPENAI_API_KEY",
+              "nonempty": false
+            },
+            {
+              "name": "DIALOGUE_PROVIDER",
+              "nonempty": true
+            },
+            {
+              "name": "DIALOGUE_API_BASE",
+              "nonempty": true
+            },
+            {
+              "name": "DIALOGUE_MODEL",
+              "nonempty": true
+            },
+            {
+              "name": "DIALOGUE_API_KEY",
+              "nonempty": false
+            },
+            {
+              "name": "STT_PROVIDER",
+              "nonempty": true
+            },
+            {
+              "name": "STT_API_BASE",
+              "nonempty": true
+            },
+            {
+              "name": "STT_MODEL",
+              "nonempty": true
+            },
+            {
+              "name": "STT_API_KEY",
+              "nonempty": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "root": "D:\\学习资料\\大二上\\交互设计\\和弦工作台_交接包_2026-11-23",
+      "configurationFiles": []
+    },
+    {
+      "root": "D:\\学习资料\\大二上\\交互设计\\鼓点与和弦",
+      "configurationFiles": [
+        {
+          "path": "D:\\学习资料\\大二上\\交互设计\\鼓点与和弦\\.env.example",
+          "fields": [
+            {
+              "name": "PORT",
+              "nonempty": true
+            },
+            {
+              "name": "OPENAI_API_KEY",
+              "nonempty": false
+            },
+            {
+              "name": "DIALOGUE_PROVIDER",
+              "nonempty": true
+            },
+            {
+              "name": "DIALOGUE_API_BASE",
+              "nonempty": true
+            },
+            {
+              "name": "DIALOGUE_MODEL",
+              "nonempty": true
+            },
+            {
+              "name": "DIALOGUE_API_KEY",
+              "nonempty": false
+            },
+            {
+              "name": "STT_PROVIDER",
+              "nonempty": true
+            },
+            {
+              "name": "STT_API_BASE",
+              "nonempty": true
+            },
+            {
+              "name": "STT_MODEL",
+              "nonempty": true
+            },
+            {
+              "name": "STT_API_KEY",
+              "nonempty": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "processConfigVariableNames": [],
+  "windowsUserConfigVariableNames": [],
+  "windowsMachineConfigVariableNames": [],
+  "legacyChordSourceExists": false,
+  "notes": [
+    "Only configuration field names and presence are recorded; no credential values.",
+    "User and Machine variable names were separately checked through Environment.GetEnvironmentVariables; neither contained relevant names."
+  ]
+}

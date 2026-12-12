@@ -1,0 +1,62 @@
+{
+  "realWindowsRecognizer": true,
+  "audio": "synthesized, not human microphone",
+  "networkUsed": false,
+  "results": [
+    {
+      "expected": "status",
+      "recognized": true,
+      "confidence": 0.9936869740486145,
+      "tentative": false
+    },
+    {
+      "expected": "next",
+      "recognized": true,
+      "confidence": 0.6990097165107727,
+      "tentative": true
+    },
+    {
+      "expected": "repeat",
+      "recognized": true,
+      "confidence": 0.9503800868988037,
+      "tentative": false
+    },
+    {
+      "expected": "resume",
+      "recognized": true,
+      "confidence": 0.9936861395835876,
+      "tentative": false
+    },
+    {
+      "expected": "restart",
+      "recognized": true,
+      "confidence": 0.9930453896522522,
+      "tentative": false
+    },
+    {
+      "expected": "exit",
+      "recognized": true,
+      "confidence": 0.9924339652061462,
+      "tentative": false
+    },
+    {
+      "expected": null,
+      "recognized": false,
+      "confidence": 0.5504651665687561,
+      "tentative": false
+    },
+    {
+      "expected": null,
+      "recognized": false,
+      "confidence": 0.40920063853263855,
+      "tentative": false
+    },
+    {
+      "expected": null,
+      "recognized": false,
+      "confidence": 0.3882923126220703,
+      "tentative": false
+    }
+  ],
+  "silenceRejected": true
+}

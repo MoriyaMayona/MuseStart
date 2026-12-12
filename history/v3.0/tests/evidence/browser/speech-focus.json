@@ -1,0 +1,11 @@
+{
+  "voiceToolSpeechWaitsForActualAudioEnd": true,
+  "noOverlappingAudioStarts": true,
+  "interruptDropsStaleTutorial": true,
+  "cloudDisconnectReleasesSpeechAndDropsQueue": true,
+  "textToolsAlsoSerialized": true,
+  "realAudioContextAndHTMLAudio": true,
+  "cloudAndVoiceClips": "mocked timing fixture",
+  "errors": [],
+  "humanListening": "pending"
+}

@@ -1,0 +1,15 @@
+{
+  "realWindowsFiniteRecognition": true,
+  "syntheticVoiceNotHuman": true,
+  "simulatedWANOfflineWithLoopbackAvailable": true,
+  "noCloudRequests": true,
+  "locationCommand": true,
+  "nextChapterStillNeedsP": true,
+  "restartKeepsHistory": true,
+  "unknownSpeechRejected": true,
+  "cancelledResultIgnored": true,
+  "exitReturnsFree": true,
+  "microphoneNotOpenedByRecognition": true,
+  "errors": [],
+  "humanMicrophoneAndAccentTest": "pending"
+}

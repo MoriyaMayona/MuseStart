@@ -1,0 +1,54 @@
+[
+  {
+    "file": "open_hat.wav",
+    "source_file": "open_hat_long.wav",
+    "seconds": 0.545578231292517,
+    "peak": 0.55,
+    "sha256": "4D814CC0E430651BC042BB5954C934C3D931A562F7760D999AB36E8471B8966E",
+    "source_sha256": "CDE0AEC2CA84358067859F52BAC7D55B875F30D2BAEA700923E25E21307803E9",
+    "original": "oh8/OH75.WAV",
+    "commit": "85fbecf1bec32553395625ea659e2a56dfd7c0e1",
+    "license": "CC0-1.0",
+    "author": "Michael Fischer / Technopolis; tidalcycles/sounds-tr808-fischer",
+    "processing": "Trim, fade and level calibration; closed hat high-pass/short decay; kick short transient enhancement. Script: tools/prepare_audio_v2.py"
+  },
+  {
+    "file": "closed_hat.wav",
+    "source_file": "closed_hat.wav",
+    "seconds": 0.09498866213151927,
+    "peak": 0.42,
+    "sha256": "92990AB3C83DD2EAC2E974571F889F12D72821F38D1DFDF655BE9DF31F051CAA",
+    "source_sha256": "C9F30FF2B4D73B03F41960E504E03C54E9A59697AF666FE4D155BAB9CD1CCAE6",
+    "original": "ch8/CH.WAV",
+    "commit": "85fbecf1bec32553395625ea659e2a56dfd7c0e1",
+    "license": "CC0-1.0",
+    "author": "Michael Fischer / Technopolis; tidalcycles/sounds-tr808-fischer",
+    "processing": "Trim, fade and level calibration; closed hat high-pass/short decay; kick short transient enhancement. Script: tools/prepare_audio_v2.py"
+  },
+  {
+    "file": "clap.wav",
+    "source_file": "clap.wav",
+    "seconds": 0.4,
+    "peak": 0.48,
+    "sha256": "B332230711E563B0919C0F13FDC6F4C83BEF07EF2F489054A18427B83DF1B80F",
+    "source_sha256": "376429BB81CB48D1F392A11CD066C32FFB7883D445B2488704EA52E46BB08286",
+    "original": "cp8/CP.WAV",
+    "commit": "85fbecf1bec32553395625ea659e2a56dfd7c0e1",
+    "license": "CC0-1.0",
+    "author": "Michael Fischer / Technopolis; tidalcycles/sounds-tr808-fischer",
+    "processing": "Trim, fade and level calibration; closed hat high-pass/short decay; kick short transient enhancement. Script: tools/prepare_audio_v2.py"
+  },
+  {
+    "file": "kick.wav",
+    "source_file": "kick_variant.wav",
+    "seconds": 0.45,
+    "peak": 0.86,
+    "sha256": "D20236F9B1E124E9ED91541A2D82977724800B028A7A359B507CD9B00536AC4C",
+    "source_sha256": "2ED856C1E4C7FCB9727FE436CADC5C52258ECA4735013DD42813B28107E5CF48",
+    "original": "bd8/BD7510.WAV",
+    "commit": "85fbecf1bec32553395625ea659e2a56dfd7c0e1",
+    "license": "CC0-1.0",
+    "author": "Michael Fischer / Technopolis; tidalcycles/sounds-tr808-fischer",
+    "processing": "Trim, fade and level calibration; closed hat high-pass/short decay; kick short transient enhancement. Script: tools/prepare_audio_v2.py"
+  }
+]

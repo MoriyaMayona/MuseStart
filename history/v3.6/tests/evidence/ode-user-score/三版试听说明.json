@@ -1,0 +1,32 @@
+{
+  "source": "用户谱图转录；三版沿用相同旋律、拍位和和弦，伴奏织体为试配，并非Wendy Anderson录音还原",
+  "bpm": 100,
+  "programChanged": false,
+  "humanListening": "当前模型无音频输入，未亲耳听检；已验证事件及渲染无削波非静音",
+  "variants": [
+    {
+      "file": "A_柔和长音和弦.wav",
+      "description": "长音和弦，靠近旋律下方的平顺转位",
+      "seconds": 40.8,
+      "peak": 0.7695752233737096,
+      "rms": 0.1,
+      "events": 159
+    },
+    {
+      "file": "B_低音和弦交替.wav",
+      "description": "每拍低音、和弦交替，保持四拍律动",
+      "seconds": 40.8,
+      "peak": 0.6833689036398763,
+      "rms": 0.1,
+      "events": 191
+    },
+    {
+      "file": "C_流动分解和弦.wav",
+      "description": "八分音符分解，低音与中声部依次展开",
+      "seconds": 40.8,
+      "peak": 0.6566920168813645,
+      "rms": 0.1,
+      "events": 191
+    }
+  ]
+}

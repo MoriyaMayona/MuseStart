@@ -1,0 +1,24 @@
+﻿<ui:UXML xmlns:ui="UnityEngine.UIElements">
+ <ui:Style src="DianPai.uss" />
+ <ui:VisualElement name="screen" picking-mode="Ignore">
+  <ui:VisualElement name="top">
+   <ui:Label text="DIANPAI / 触觉节奏工作台" class="eyebrow" />
+   <ui:Label name="readout" class="readout" />
+   <ui:Label name="timing" />
+  </ui:VisualElement>
+  <ui:VisualElement name="bottom">
+   <ui:Label text="实体操作区：浅灰键保持统一颜色；下沉表示开启。青色游标仅供演示观察，不代表鼓点开关。" />
+   <ui:VisualElement name="actions" class="row" />
+   <ui:VisualElement name="options" class="row" />
+   <ui:VisualElement name="commandRow" class="row">
+    <ui:TextField name="command" label="模拟语音／文字" value="我想学摇滚，请一步一步教我" />
+   </ui:VisualElement>
+   <ui:Label name="courseProgress" class="course-progress" />
+   <ui:VisualElement name="teachingActions" class="row" />
+   <ui:ScrollView name="dialogue" />
+   <ui:Label name="feedback" text="准备就绪。点击四个青色键试听，点击浅灰格编鼓，然后播放。" class="feedback" />
+   <ui:Label name="connection" class="minor" />
+   <ui:Label name="policy" class="minor" />
+  </ui:VisualElement>
+ </ui:VisualElement>
+</ui:UXML>

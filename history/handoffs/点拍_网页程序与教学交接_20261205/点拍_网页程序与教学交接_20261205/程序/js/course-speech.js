@@ -1,0 +1,28 @@
+(()=>{'use strict';
+const number=s=>/^\d+$/.test(s)?+s:s.includes('十')?({'一':1,'二':2}[s.split('十')[0]]||1)*10+({'一':1,'二':2,'三':3,'四':4,'五':5,'六':6,'七':7,'八':8,'九':9}[s.split('十')[1]]||0):({'一':1,'二':2,'两':2,'三':3,'四':4,'五':5,'六':6,'七':7,'八':8,'九':9}[s]);
+function parse(text){let t=text.replace(/[，。！？!?\s]/g,'').replace(/^(?:豆包|请|帮我|我想|我要|给我|麻烦你)+/,'').replace(/([零一二三四五六七八九十两\d]+)(?=小节|到|至)/g,s=>String(number(s)||s));let m;
+ if(/^(都不需要|两个都不需要|都关闭|不需要了|不用了|不需要)$/.test(t))return {type:'record-options',keys:false,instructions:false};
+ if(/^(都保留|两个都保留|都需要|还需要|需要保留)$/.test(t))return {type:'record-options',keys:true,instructions:true};
+ if(/^(关闭|停止|不用|不需要)(录制时|录制中的|逐键|琴键|按键)?(报键|播报键号|报键号|唱名播报|按键播报|琴键播报)$/.test(t))return {type:'record-options',keys:false,instructions:null};
+ if(/^(开启|打开|保留|恢复)(录制时|录制中的|逐键|琴键|按键)?(报键|播报键号|报键号|唱名播报|按键播报|琴键播报)$/.test(t))return {type:'record-options',keys:true,instructions:null};
+ if(/^(关闭|不用|不需要)(每次)?录制(前)?(的)?(说明|提示)$/.test(t))return {type:'record-options',keys:null,instructions:false};
+ if(/^(开启|保留|恢复)(每次)?录制(前)?(的)?(说明|提示)$/.test(t))return {type:'record-options',keys:null,instructions:true};
+ if(/^(记得|我记得|记住了|我记住了|记得了|我记得了|我记得流程|记得流程|我记得流程了|我知道流程了|我已经记得了|我记得了流程|不需要提示|不用提示|减少提示|简短提示|我已经记住流程了)$/.test(t))return {type:'guidance',brief:true};
+ if(/^(不记得|保留提示|保留完整提示|需要提示|我不记得|没记住|还没记住|不记得了|完整提示|还要提示|我还需要提示)$/.test(t))return {type:'guidance',brief:false};
+ if(/^(保存并继续|保留并继续|保存继续|确认并继续|确认保存并继续)$/.test(t))return {type:'accept'};
+ if((m=t.match(/(?:修改|编辑|重录|重新录制)(?:一下)?第?(\d+)小节$/)))return {type:'edit',bar:+m[1]-1};
+ if((m=t.match(/^第?(\d+)小节(?:重录|修改|重新录制)$/)))return {type:'edit',bar:+m[1]-1};
+ if(/^(返回练习|回到练习|继续原来的练习|退出修改)$/.test(t))return {type:'return'};
+ if((m=t.match(/^(?:切换到|改成|开始|按|练习)?(1|2|4|8)小节(?:一组|连奏练习|练习|一段|连奏)$/)))return {type:'unit',size:+m[1]};
+ if(/鼓点|和弦/.test(t))return null;if(/^暂停/.test(t))return {type:'pause'};if(/^(继续播放|恢复播放|继续回放)/.test(t))return {type:'resume'};
+ if(/示范|示例|例子/.test(t)&&/播|听|回放|示范|示例/.test(t))return {type:'reference',whole:/整首|完整|全部|所有/.test(t)};
+ if((m=t.match(/(?:播放|回放|听|试听)(?:我的|已录)?第?(\d+)(?:至|到)第?(\d+)小节/)))return {type:'range',start:+m[1]-1,end:+m[2]};
+ if(/(?:回放|播放|听|试听).*(?:全部|所有|已录|已演奏|录过|录好|演奏过|已经录|已经弹|弹过|目前|整首|我的旋律|我的作品)/.test(t))return {type:'all'};
+ if(/(?:回放|播放|听|试听).*(?:刚才|刚刚|这次录|刚录|录音)/.test(t))return {type:'latest'};
+ if(/^(暂停|暂停播放|暂停回放)$/.test(t))return {type:'pause'};
+ if(/^(继续播放|恢复播放|继续回放)$/.test(t))return {type:'resume'};
+ if(/^(播放|重听|再听一遍|再听一次)$/.test(t))return {type:'play'};
+ return null;
+}
+window.CourseSpeech={parse};
+})();

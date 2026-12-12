@@ -1,0 +1,3 @@
+PASS P14 group6 previous recommends group5 without moving before confirmation; double play enters group5; part2 local group3 enters course group6
+
+Build + unit: 105 passed. Initial browser attempt timed out between consecutive confirmations; retested with 700ms user gesture interval: passed. Real ASR/hardware pending.

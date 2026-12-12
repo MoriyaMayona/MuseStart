@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-10",
+  "result": "PASS",
+  "command": "node tests/three-note-flow.mjs",
+  "checks": [
+    "Mary solfege and key map after demo",
+    "free trial zero takes",
+    "P confirms next course",
+    "second chapter stays P12"
+  ],
+  "speech": "mock",
+  "humanListening": "pending"
+}

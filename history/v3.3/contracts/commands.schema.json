@@ -1,0 +1,5944 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:melostart:contracts:commands:1",
+  "title": "MeloStart commands",
+  "$defs": {
+    "Id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}$"
+    },
+    "Timestamp": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "Mode": {
+      "enum": [
+        "onboarding",
+        "performanceLesson",
+        "theoryLesson",
+        "multitrack",
+        "free"
+      ]
+    },
+    "Track": {
+      "enum": [
+        "melody",
+        "drums",
+        "chords"
+      ]
+    },
+    "Beat": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1000000
+    },
+    "Range": {
+      "type": "object",
+      "properties": {
+        "start": {
+          "$ref": "#/$defs/Beat"
+        },
+        "end": {
+          "$ref": "#/$defs/Beat"
+        }
+      },
+      "required": [
+        "start",
+        "end"
+      ],
+      "additionalProperties": false
+    },
+    "AssetRef": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Id"
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      },
+      "required": [
+        "id",
+        "version",
+        "sha256"
+      ],
+      "additionalProperties": false
+    },
+    "Meter": {
+      "enum": [
+        "2/4",
+        "3/4",
+        "4/4",
+        "5/4",
+        "6/4",
+        "8/4",
+        "6/8",
+        "9/8",
+        "12/8"
+      ]
+    },
+    "Settings": {
+      "type": "object",
+      "properties": {
+        "bpm": {
+          "type": "number",
+          "minimum": 40,
+          "maximum": 180
+        },
+        "meter": {
+          "$ref": "#/$defs/Meter"
+        },
+        "tonic": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 11
+        },
+        "scaleId": {
+          "$ref": "#/$defs/Id"
+        },
+        "styleId": {
+          "$ref": "#/$defs/Id"
+        },
+        "chordPatternId": {
+          "$ref": "#/$defs/Id"
+        },
+        "melodyInstrument": {
+          "$ref": "#/$defs/AssetRef"
+        },
+        "chordInstrument": {
+          "$ref": "#/$defs/AssetRef"
+        },
+        "drumKit": {
+          "$ref": "#/$defs/AssetRef"
+        },
+        "preset": {
+          "$ref": "#/$defs/AssetRef"
+        }
+      },
+      "required": [
+        "bpm",
+        "meter",
+        "tonic",
+        "scaleId",
+        "styleId",
+        "chordPatternId",
+        "melodyInstrument",
+        "chordInstrument",
+        "drumKit",
+        "preset"
+      ],
+      "additionalProperties": false
+    },
+    "MatrixBits": {
+      "type": "string",
+      "pattern": "^[01]{32}$"
+    },
+    "Renderer": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Id"
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "sampleRate": {
+          "enum": [
+            44100,
+            48000
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "version",
+        "sampleRate"
+      ],
+      "additionalProperties": false
+    },
+    "EventValue": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "note"
+            },
+            "noteId": {
+              "$ref": "#/$defs/Id"
+            },
+            "midi": {
+              "type": "integer",
+              "minimum": 21,
+              "maximum": 108
+            },
+            "duration": {
+              "type": "number",
+              "minimum": 1e-06,
+              "maximum": 1000000
+            },
+            "velocity": {
+              "type": "number",
+              "minimum": 1e-06,
+              "maximum": 1
+            },
+            "instrument": {
+              "$ref": "#/$defs/AssetRef"
+            }
+          },
+          "required": [
+            "kind",
+            "noteId",
+            "midi",
+            "duration",
+            "velocity",
+            "instrument"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "chord"
+            },
+            "slot": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 7
+            },
+            "voicing": {
+              "type": "array",
+              "items": {
+                "type": "integer",
+                "minimum": 21,
+                "maximum": 108
+              },
+              "maxItems": 16,
+              "minItems": 1
+            },
+            "pattern": {
+              "$ref": "#/$defs/AssetRef"
+            },
+            "instrument": {
+              "$ref": "#/$defs/AssetRef"
+            }
+          },
+          "required": [
+            "kind",
+            "slot",
+            "voicing",
+            "pattern",
+            "instrument"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "drumConfig"
+            },
+            "bits": {
+              "$ref": "#/$defs/MatrixBits"
+            },
+            "enabled": {
+              "type": "boolean"
+            },
+            "kit": {
+              "$ref": "#/$defs/AssetRef"
+            },
+            "preset": {
+              "$ref": "#/$defs/AssetRef"
+            },
+            "sourceGroove": {
+              "$ref": "#/$defs/GrooveSnapshot"
+            }
+          },
+          "required": [
+            "kind",
+            "bits",
+            "enabled",
+            "kit",
+            "preset"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "trackGain"
+            },
+            "gain": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 2
+            }
+          },
+          "required": [
+            "kind",
+            "gain"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "instrument"
+            },
+            "instrument": {
+              "$ref": "#/$defs/AssetRef"
+            }
+          },
+          "required": [
+            "kind",
+            "instrument"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "chordStop"
+            }
+          },
+          "required": [
+            "kind"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "drumsStop"
+            }
+          },
+          "required": [
+            "kind"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "GrooveSnapshot": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Id"
+        },
+        "bars": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1024
+        },
+        "barTicks": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 100000
+        },
+        "beatTicks": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 100000
+        },
+        "events": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "tick": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1000000
+              },
+              "slot": {
+                "$ref": "#/$defs/Id"
+              },
+              "velocity": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 127
+              }
+            },
+            "required": [
+              "tick",
+              "slot",
+              "velocity"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 200000,
+          "minItems": 0
+        }
+      },
+      "required": [
+        "id",
+        "bars",
+        "barTicks",
+        "beatTicks",
+        "events"
+      ],
+      "additionalProperties": false
+    },
+    "MusicEvent": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Id"
+        },
+        "position": {
+          "$ref": "#/$defs/Beat"
+        },
+        "sequence": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000
+        },
+        "value": {
+          "$ref": "#/$defs/EventValue"
+        }
+      },
+      "required": [
+        "id",
+        "position",
+        "sequence",
+        "value"
+      ],
+      "additionalProperties": false
+    },
+    "RenderEvent": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Id"
+        },
+        "track": {
+          "$ref": "#/$defs/Track"
+        },
+        "startSeconds": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 7200
+        },
+        "durationSeconds": {
+          "type": "number",
+          "minimum": 1e-06,
+          "maximum": 7200
+        },
+        "midi": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 127
+        },
+        "velocity": {
+          "type": "number",
+          "minimum": 1e-06,
+          "maximum": 1
+        },
+        "instrument": {
+          "$ref": "#/$defs/AssetRef"
+        },
+        "gain": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 2
+        }
+      },
+      "required": [
+        "id",
+        "track",
+        "startSeconds",
+        "durationSeconds",
+        "midi",
+        "velocity",
+        "instrument",
+        "gain"
+      ],
+      "additionalProperties": false
+    },
+    "Snapshot": {
+      "type": "object",
+      "properties": {
+        "settings": {
+          "$ref": "#/$defs/Settings"
+        },
+        "drumBits": {
+          "$ref": "#/$defs/MatrixBits"
+        },
+        "drumsEnabled": {
+          "type": "boolean"
+        },
+        "activeChord": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/EventValue"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "heldNotes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/RenderEvent"
+          },
+          "maxItems": 128,
+          "minItems": 0
+        },
+        "trackGains": {
+          "type": "object",
+          "properties": {
+            "melody": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 2
+            },
+            "drums": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 2
+            },
+            "chords": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 2
+            }
+          },
+          "required": [
+            "melody",
+            "drums",
+            "chords"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "settings",
+        "drumBits",
+        "drumsEnabled",
+        "activeChord",
+        "heldNotes",
+        "trackGains"
+      ],
+      "additionalProperties": false
+    },
+    "LayerVersions": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Id"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "muted": {
+          "type": "boolean"
+        },
+        "gain": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 2
+        },
+        "activeTakeId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "takeIds": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Id"
+          },
+          "maxItems": 10000,
+          "minItems": 0
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "muted",
+        "gain",
+        "activeTakeId",
+        "takeIds"
+      ],
+      "additionalProperties": false
+    },
+    "TrackVersions": {
+      "type": "object",
+      "properties": {
+        "baseLayerId": {
+          "$ref": "#/$defs/Id"
+        },
+        "selectedLayerId": {
+          "$ref": "#/$defs/Id"
+        },
+        "layers": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/LayerVersions"
+          },
+          "maxItems": 32,
+          "minItems": 1
+        }
+      },
+      "required": [
+        "baseLayerId",
+        "selectedLayerId",
+        "layers"
+      ],
+      "additionalProperties": false
+    },
+    "TrackTakeBindings": {
+      "type": "object",
+      "properties": {
+        "melody": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "layerId": {
+                "$ref": "#/$defs/Id"
+              },
+              "takeId": {
+                "$ref": "#/$defs/Id"
+              }
+            },
+            "required": [
+              "layerId",
+              "takeId"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 32,
+          "minItems": 0
+        },
+        "drums": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "layerId": {
+                "$ref": "#/$defs/Id"
+              },
+              "takeId": {
+                "$ref": "#/$defs/Id"
+              }
+            },
+            "required": [
+              "layerId",
+              "takeId"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 32,
+          "minItems": 0
+        },
+        "chords": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "layerId": {
+                "$ref": "#/$defs/Id"
+              },
+              "takeId": {
+                "$ref": "#/$defs/Id"
+              }
+            },
+            "required": [
+              "layerId",
+              "takeId"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 32,
+          "minItems": 0
+        }
+      },
+      "required": [
+        "melody",
+        "drums",
+        "chords"
+      ],
+      "additionalProperties": false
+    },
+    "Section": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Id"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "settings": {
+          "$ref": "#/$defs/Settings"
+        },
+        "plannedBars": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1024
+        },
+        "lengthBeats": {
+          "type": "number",
+          "minimum": 1e-06,
+          "maximum": 1000000
+        },
+        "tracks": {
+          "type": "object",
+          "properties": {
+            "melody": {
+              "$ref": "#/$defs/TrackVersions"
+            },
+            "drums": {
+              "$ref": "#/$defs/TrackVersions"
+            },
+            "chords": {
+              "$ref": "#/$defs/TrackVersions"
+            }
+          },
+          "required": [
+            "melody",
+            "drums",
+            "chords"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "settings",
+        "plannedBars",
+        "lengthBeats",
+        "tracks"
+      ],
+      "additionalProperties": false
+    },
+    "Quantization": {
+      "type": "object",
+      "properties": {
+        "enabled": {
+          "type": "boolean"
+        },
+        "gridBeats": {
+          "type": "number",
+          "minimum": 1e-06,
+          "maximum": 4
+        },
+        "strength": {
+          "const": 1
+        },
+        "pitchCorrection": {
+          "type": "boolean"
+        },
+        "algorithmVersion": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        }
+      },
+      "required": [
+        "enabled",
+        "gridBeats",
+        "strength",
+        "pitchCorrection",
+        "algorithmVersion"
+      ],
+      "additionalProperties": false
+    },
+    "CorrectionChange": {
+      "type": "object",
+      "properties": {
+        "sourceEventId": {
+          "$ref": "#/$defs/Id"
+        },
+        "targetEventId": {
+          "$ref": "#/$defs/Id"
+        },
+        "field": {
+          "enum": [
+            "position",
+            "duration",
+            "midi"
+          ]
+        },
+        "before": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1000000
+        },
+        "after": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1000000
+        }
+      },
+      "required": [
+        "sourceEventId",
+        "targetEventId",
+        "field",
+        "before",
+        "after"
+      ],
+      "additionalProperties": false
+    },
+    "Take": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Id"
+        },
+        "sectionId": {
+          "$ref": "#/$defs/Id"
+        },
+        "track": {
+          "$ref": "#/$defs/Track"
+        },
+        "layerId": {
+          "$ref": "#/$defs/Id"
+        },
+        "parentTakeId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "operationId": {
+          "$ref": "#/$defs/Id"
+        },
+        "createdAt": {
+          "$ref": "#/$defs/Timestamp"
+        },
+        "status": {
+          "enum": [
+            "draft",
+            "complete",
+            "empty",
+            "interrupted"
+          ]
+        },
+        "stopReason": {
+          "enum": [
+            "natural",
+            "recordKey",
+            "assistant",
+            "deviceLost",
+            "recovered"
+          ]
+        },
+        "range": {
+          "$ref": "#/$defs/Range"
+        },
+        "initialSnapshot": {
+          "$ref": "#/$defs/Snapshot"
+        },
+        "events": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/MusicEvent"
+          },
+          "maxItems": 200000,
+          "minItems": 0
+        },
+        "renderEvents": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/RenderEvent"
+          },
+          "maxItems": 400000,
+          "minItems": 0
+        },
+        "renderer": {
+          "$ref": "#/$defs/Renderer"
+        },
+        "captureId": {
+          "$ref": "#/$defs/Id"
+        },
+        "derivedFromTakeId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "timing": {
+          "enum": [
+            "raw",
+            "quantized"
+          ]
+        },
+        "quantization": {
+          "$ref": "#/$defs/Quantization"
+        },
+        "corrections": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/CorrectionChange"
+          },
+          "maxItems": 600000,
+          "minItems": 0
+        }
+      },
+      "required": [
+        "id",
+        "sectionId",
+        "track",
+        "layerId",
+        "parentTakeId",
+        "operationId",
+        "createdAt",
+        "status",
+        "stopReason",
+        "range",
+        "initialSnapshot",
+        "events",
+        "renderEvents",
+        "renderer",
+        "captureId",
+        "derivedFromTakeId",
+        "timing",
+        "quantization",
+        "corrections"
+      ],
+      "additionalProperties": false
+    },
+    "ArrangementItem": {
+      "type": "object",
+      "properties": {
+        "instanceId": {
+          "$ref": "#/$defs/Id"
+        },
+        "sectionId": {
+          "$ref": "#/$defs/Id"
+        },
+        "repeatCount": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100
+        },
+        "pinnedTakes": {
+          "$ref": "#/$defs/TrackTakeBindings"
+        }
+      },
+      "required": [
+        "instanceId",
+        "sectionId",
+        "repeatCount",
+        "pinnedTakes"
+      ],
+      "additionalProperties": false
+    },
+    "Source": {
+      "type": "object",
+      "properties": {
+        "mode": {
+          "enum": [
+            "onboarding",
+            "performanceLesson",
+            "theoryLesson"
+          ]
+        },
+        "courseId": {
+          "$ref": "#/$defs/Id"
+        },
+        "chapterId": {
+          "$ref": "#/$defs/Id"
+        },
+        "taskId": {
+          "$ref": "#/$defs/Id"
+        },
+        "courseVersion": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        }
+      },
+      "required": [
+        "mode",
+        "courseId",
+        "chapterId",
+        "taskId",
+        "courseVersion"
+      ],
+      "additionalProperties": false
+    },
+    "RawCapture": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Id"
+        },
+        "audioStartMonotonicMs": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1000000000000000
+        },
+        "onsetGraceMs": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 250
+        },
+        "stopSeconds": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 7200
+        },
+        "lastCheckpointSeconds": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 7200
+        },
+        "events": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "relativeSeconds": {
+                "type": "number",
+                "minimum": -0.25,
+                "maximum": 7200
+              },
+              "input": {
+                "$ref": "#/$defs/InputEvent"
+              }
+            },
+            "required": [
+              "relativeSeconds",
+              "input"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 200000,
+          "minItems": 0
+        }
+      },
+      "required": [
+        "id",
+        "audioStartMonotonicMs",
+        "onsetGraceMs",
+        "stopSeconds",
+        "lastCheckpointSeconds",
+        "events"
+      ],
+      "additionalProperties": false
+    },
+    "Project": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Id"
+        },
+        "schemaVersion": {
+          "const": 1
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "createdAt": {
+          "$ref": "#/$defs/Timestamp"
+        },
+        "updatedAt": {
+          "$ref": "#/$defs/Timestamp"
+        },
+        "sections": {
+          "type": "object",
+          "propertyNames": {
+            "$ref": "#/$defs/Id"
+          },
+          "additionalProperties": {
+            "$ref": "#/$defs/Section"
+          },
+          "maxProperties": 1024
+        },
+        "takes": {
+          "type": "object",
+          "propertyNames": {
+            "$ref": "#/$defs/Id"
+          },
+          "additionalProperties": {
+            "$ref": "#/$defs/Take"
+          },
+          "maxProperties": 10000
+        },
+        "arrangement": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ArrangementItem"
+          },
+          "maxItems": 4096,
+          "minItems": 0
+        },
+        "captures": {
+          "type": "object",
+          "propertyNames": {
+            "$ref": "#/$defs/Id"
+          },
+          "additionalProperties": {
+            "$ref": "#/$defs/RawCapture"
+          },
+          "maxProperties": 10000
+        },
+        "assets": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/AssetRef"
+          },
+          "maxItems": 10000,
+          "minItems": 0
+        },
+        "lessonSource": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Source"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "compositionTask": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/CompositionTask"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "schemaVersion",
+        "revision",
+        "title",
+        "createdAt",
+        "updatedAt",
+        "sections",
+        "takes",
+        "arrangement",
+        "captures",
+        "assets",
+        "lessonSource"
+      ],
+      "additionalProperties": false
+    },
+    "CompositionTask": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Id"
+        },
+        "sectionId": {
+          "$ref": "#/$defs/Id"
+        },
+        "phase": {
+          "enum": [
+            "active",
+            "paused",
+            "ready"
+          ]
+        },
+        "pendingTrack": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Track"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "waiting": {
+          "enum": [
+            "none",
+            "partial",
+            "draft"
+          ]
+        },
+        "drumSetup": {
+          "type": "object",
+          "properties": {
+            "preset": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 2
+            },
+            "manual": {
+              "type": "boolean"
+            },
+            "bits": {
+              "$ref": "#/$defs/MatrixBits"
+            }
+          },
+          "required": [
+            "preset",
+            "manual",
+            "bits"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "id",
+        "sectionId",
+        "phase",
+        "pendingTrack",
+        "waiting"
+      ],
+      "additionalProperties": false
+    },
+    "ProjectArchive": {
+      "type": "object",
+      "properties": {
+        "format": {
+          "const": "melostart-project"
+        },
+        "formatVersion": {
+          "const": 1
+        },
+        "project": {
+          "$ref": "#/$defs/Project"
+        }
+      },
+      "required": [
+        "format",
+        "formatVersion",
+        "project"
+      ],
+      "additionalProperties": false
+    },
+    "TempoPoint": {
+      "type": "object",
+      "properties": {
+        "seconds": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 7200
+        },
+        "beat": {
+          "$ref": "#/$defs/Beat"
+        },
+        "bpm": {
+          "type": "number",
+          "minimum": 40,
+          "maximum": 180
+        }
+      },
+      "required": [
+        "seconds",
+        "beat",
+        "bpm"
+      ],
+      "additionalProperties": false
+    },
+    "MeterPoint": {
+      "type": "object",
+      "properties": {
+        "seconds": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 7200
+        },
+        "beat": {
+          "$ref": "#/$defs/Beat"
+        },
+        "meter": {
+          "$ref": "#/$defs/Meter"
+        }
+      },
+      "required": [
+        "seconds",
+        "beat",
+        "meter"
+      ],
+      "additionalProperties": false
+    },
+    "ControlValue": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "tempo"
+            },
+            "bpm": {
+              "type": "number",
+              "minimum": 40,
+              "maximum": 180
+            }
+          },
+          "required": [
+            "kind",
+            "bpm"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "meter"
+            },
+            "meter": {
+              "$ref": "#/$defs/Meter"
+            }
+          },
+          "required": [
+            "kind",
+            "meter"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "tonality"
+            },
+            "tonic": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 11
+            },
+            "scaleId": {
+              "$ref": "#/$defs/Id"
+            }
+          },
+          "required": [
+            "kind",
+            "tonic",
+            "scaleId"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "style"
+            },
+            "preset": {
+              "$ref": "#/$defs/AssetRef"
+            },
+            "pattern": {
+              "$ref": "#/$defs/AssetRef"
+            }
+          },
+          "required": [
+            "kind",
+            "preset",
+            "pattern"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "music"
+            },
+            "track": {
+              "$ref": "#/$defs/Track"
+            },
+            "event": {
+              "$ref": "#/$defs/EventValue"
+            }
+          },
+          "required": [
+            "kind",
+            "track",
+            "event"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "monitorVolume"
+            },
+            "level": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            }
+          },
+          "required": [
+            "kind",
+            "level"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "Performance": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Id"
+        },
+        "schemaVersion": {
+          "const": 1
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "durationSeconds": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 7200
+        },
+        "status": {
+          "enum": [
+            "draft",
+            "complete",
+            "interrupted"
+          ]
+        },
+        "initialSnapshot": {
+          "$ref": "#/$defs/Snapshot"
+        },
+        "capture": {
+          "$ref": "#/$defs/RawCapture"
+        },
+        "tempoMap": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/TempoPoint"
+          },
+          "maxItems": 10000,
+          "minItems": 1
+        },
+        "meterMap": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/MeterPoint"
+          },
+          "maxItems": 10000,
+          "minItems": 1
+        },
+        "events": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "seconds": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 7200
+              },
+              "sequence": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 1000000
+              },
+              "value": {
+                "$ref": "#/$defs/ControlValue"
+              }
+            },
+            "required": [
+              "seconds",
+              "sequence",
+              "value"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 200000,
+          "minItems": 0
+        },
+        "renderEvents": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/RenderEvent"
+          },
+          "maxItems": 400000,
+          "minItems": 0
+        },
+        "rawRenderEvents": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/RenderEvent"
+          },
+          "maxItems": 400000,
+          "minItems": 0
+        },
+        "quantization": {
+          "$ref": "#/$defs/Quantization"
+        },
+        "corrections": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/CorrectionChange"
+          },
+          "maxItems": 600000,
+          "minItems": 0
+        },
+        "renderer": {
+          "$ref": "#/$defs/Renderer"
+        },
+        "audioAsset": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/AssetRef"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "createdAt": {
+          "$ref": "#/$defs/Timestamp"
+        }
+      },
+      "required": [
+        "id",
+        "schemaVersion",
+        "revision",
+        "title",
+        "durationSeconds",
+        "status",
+        "initialSnapshot",
+        "capture",
+        "tempoMap",
+        "meterMap",
+        "events",
+        "renderEvents",
+        "rawRenderEvents",
+        "quantization",
+        "corrections",
+        "renderer",
+        "audioAsset",
+        "createdAt"
+      ],
+      "additionalProperties": false
+    },
+    "PlaybackSource": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "song"
+            },
+            "projectId": {
+              "$ref": "#/$defs/Id"
+            }
+          },
+          "required": [
+            "kind",
+            "projectId"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "section"
+            },
+            "projectId": {
+              "$ref": "#/$defs/Id"
+            },
+            "instanceId": {
+              "$ref": "#/$defs/Id"
+            },
+            "range": {
+              "$ref": "#/$defs/Range"
+            }
+          },
+          "required": [
+            "kind",
+            "projectId",
+            "instanceId",
+            "range"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "lesson"
+            },
+            "asset": {
+              "$ref": "#/$defs/AssetRef"
+            },
+            "range": {
+              "$ref": "#/$defs/Range"
+            }
+          },
+          "required": [
+            "kind",
+            "asset",
+            "range"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "performance"
+            },
+            "performanceId": {
+              "$ref": "#/$defs/Id"
+            }
+          },
+          "required": [
+            "kind",
+            "performanceId"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "PlaybackSelection": {
+      "type": "object",
+      "properties": {
+        "source": {
+          "$ref": "#/$defs/PlaybackSource"
+        },
+        "tracks": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Track"
+          },
+          "maxItems": 3,
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "takeOverrides": {
+          "$ref": "#/$defs/TrackTakeBindings"
+        },
+        "positionSeconds": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 7200
+        },
+        "purpose": {
+          "enum": [
+            "audition",
+            "reference",
+            "demonstration",
+            "export"
+          ]
+        },
+        "loop": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "source",
+        "tracks",
+        "takeOverrides",
+        "positionSeconds",
+        "purpose",
+        "loop"
+      ],
+      "additionalProperties": false
+    },
+    "RecordingPlan": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Id"
+        },
+        "mode": {
+          "enum": [
+            "onboarding",
+            "performanceLesson",
+            "theoryLesson",
+            "multitrack",
+            "free"
+          ]
+        },
+        "owner": {
+          "oneOf": [
+            {
+              "type": "object",
+              "properties": {
+                "kind": {
+                  "const": "project"
+                },
+                "projectId": {
+                  "$ref": "#/$defs/Id"
+                }
+              },
+              "required": [
+                "kind",
+                "projectId"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "kind": {
+                  "const": "lesson"
+                },
+                "source": {
+                  "$ref": "#/$defs/Source"
+                }
+              },
+              "required": [
+                "kind",
+                "source"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "kind": {
+                  "const": "free"
+                },
+                "performanceId": {
+                  "$ref": "#/$defs/Id"
+                }
+              },
+              "required": [
+                "kind",
+                "performanceId"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        },
+        "sectionId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "track": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Track"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "layerId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "edit": {
+          "enum": [
+            "replace",
+            "overdub",
+            "extend",
+            "newSection",
+            "performance"
+          ]
+        },
+        "range": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Range"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "settings": {
+          "$ref": "#/$defs/Settings"
+        },
+        "reference": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/PlaybackSelection"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "countInBars": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2
+        },
+        "expectedRevision": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000
+        },
+        "confirmedSummary": {
+          "type": "boolean"
+        },
+        "quantization": {
+          "$ref": "#/$defs/Quantization"
+        },
+        "onsetGraceMs": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 250
+        }
+      },
+      "required": [
+        "id",
+        "mode",
+        "owner",
+        "sectionId",
+        "track",
+        "layerId",
+        "edit",
+        "range",
+        "settings",
+        "reference",
+        "countInBars",
+        "expectedRevision",
+        "confirmedSummary",
+        "quantization",
+        "onsetGraceMs"
+      ],
+      "additionalProperties": false
+    },
+    "Observation": {
+      "type": "object",
+      "properties": {
+        "metric": {
+          "enum": [
+            "pitchOrder",
+            "onset",
+            "duration",
+            "inputPosition",
+            "listeningResponse"
+          ]
+        },
+        "status": {
+          "enum": [
+            "observed",
+            "notMeasured",
+            "skipped"
+          ]
+        },
+        "value": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1000000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "unit": {
+          "enum": [
+            "count",
+            "beat",
+            "second",
+            "ratio",
+            "none"
+          ]
+        },
+        "evidenceIds": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Id"
+          },
+          "maxItems": 1000,
+          "minItems": 0
+        },
+        "message": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        }
+      },
+      "required": [
+        "metric",
+        "status",
+        "value",
+        "unit",
+        "evidenceIds",
+        "message"
+      ],
+      "additionalProperties": false
+    },
+    "LessonSession": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Id"
+        },
+        "source": {
+          "$ref": "#/$defs/Source"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000
+        },
+        "phase": {
+          "enum": [
+            "instruction",
+            "demonstration",
+            "practice",
+            "feedback",
+            "reflection",
+            "suspended",
+            "completed"
+          ]
+        },
+        "sentenceIndex": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000
+        },
+        "takeIds": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Id"
+          },
+          "maxItems": 10000,
+          "minItems": 0
+        },
+        "heard": {
+          "type": "boolean"
+        },
+        "selfReport": {
+          "anyOf": [
+            {
+              "enum": [
+                "understood",
+                "unsure",
+                "repeat",
+                "skip",
+                "continue"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "observations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Observation"
+          },
+          "maxItems": 1000,
+          "minItems": 0
+        },
+        "updatedAt": {
+          "$ref": "#/$defs/Timestamp"
+        }
+      },
+      "required": [
+        "id",
+        "source",
+        "revision",
+        "phase",
+        "sentenceIndex",
+        "takeIds",
+        "heard",
+        "selfReport",
+        "observations",
+        "updatedAt"
+      ],
+      "additionalProperties": false
+    },
+    "NavigationTarget": {
+      "type": "object",
+      "properties": {
+        "mode": {
+          "$ref": "#/$defs/Mode"
+        },
+        "lesson": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Source"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "mode",
+        "lesson"
+      ],
+      "additionalProperties": false
+    },
+    "PendingNavigation": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Id"
+        },
+        "target": {
+          "$ref": "#/$defs/NavigationTarget"
+        },
+        "generation": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000
+        },
+        "prompt": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        },
+        "confirmedBy": {
+          "const": "playKey"
+        }
+      },
+      "required": [
+        "id",
+        "target",
+        "generation",
+        "prompt",
+        "confirmedBy"
+      ],
+      "additionalProperties": false
+    },
+    "InputValue": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "assistant"
+            },
+            "pressed": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "kind",
+            "pressed"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "record"
+            },
+            "pressed": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "kind",
+            "pressed"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "play"
+            },
+            "pressed": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "kind",
+            "pressed"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "piano"
+            },
+            "index": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 13
+            },
+            "pressed": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "kind",
+            "index",
+            "pressed"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "chord"
+            },
+            "index": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 7
+            },
+            "pressed": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "kind",
+            "index",
+            "pressed"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "matrix"
+            },
+            "bits": {
+              "$ref": "#/$defs/MatrixBits"
+            }
+          },
+          "required": [
+            "kind",
+            "bits"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "encoder"
+            },
+            "index": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 7
+            },
+            "delta": {
+              "enum": [
+                -1,
+                1
+              ]
+            }
+          },
+          "required": [
+            "kind",
+            "index",
+            "delta"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "encoderPress"
+            },
+            "index": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 7
+            },
+            "pressed": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "kind",
+            "index",
+            "pressed"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "drumPreset"
+            },
+            "index": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 3
+            },
+            "pressed": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "kind",
+            "index",
+            "pressed"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "drumAudition"
+            },
+            "index": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 3
+            },
+            "pressed": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "kind",
+            "index",
+            "pressed"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "disconnect"
+            }
+          },
+          "required": [
+            "kind"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "InputEvent": {
+      "type": "object",
+      "properties": {
+        "deviceId": {
+          "$ref": "#/$defs/Id"
+        },
+        "sequence": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000
+        },
+        "connectionEpoch": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000
+        },
+        "receivedMonotonicMs": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1000000000000000
+        },
+        "deviceMonotonicMs": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1000000000000000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "value": {
+          "$ref": "#/$defs/InputValue"
+        }
+      },
+      "required": [
+        "deviceId",
+        "sequence",
+        "connectionEpoch",
+        "receivedMonotonicMs",
+        "deviceMonotonicMs",
+        "value"
+      ],
+      "additionalProperties": false
+    },
+    "Utterance": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Id"
+        },
+        "generation": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4000
+        },
+        "source": {
+          "enum": [
+            "voice",
+            "text"
+          ]
+        },
+        "contextRevision": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000
+        },
+        "final": {
+          "const": true
+        }
+      },
+      "required": [
+        "id",
+        "generation",
+        "text",
+        "source",
+        "contextRevision",
+        "final"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "oneOf": [
+    {
+      "type": "object",
+      "properties": {
+        "commandId": {
+          "$ref": "#/$defs/Id"
+        },
+        "sessionId": {
+          "$ref": "#/$defs/Id"
+        },
+        "generation": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000
+        },
+        "expectedRevision": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "origin": {
+          "enum": [
+            "assistant",
+            "text",
+            "ui",
+            "shortcut"
+          ]
+        },
+        "projectId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "leaseId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "name": {
+          "const": "status.get"
+        },
+        "args": {
+          "type": "object",
+          "properties": {},
+          "required": [],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "commandId",
+        "sessionId",
+        "generation",
+        "expectedRevision",
+        "origin",
+        "projectId",
+        "leaseId",
+        "name",
+        "args"
+      ],
+      "additionalProperties": false,
+      "x-guard": "any",
+      "x-persistent": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "commandId": {
+          "$ref": "#/$defs/Id"
+        },
+        "sessionId": {
+          "$ref": "#/$defs/Id"
+        },
+        "generation": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000
+        },
+        "expectedRevision": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "origin": {
+          "enum": [
+            "assistant",
+            "text",
+            "ui",
+            "shortcut"
+          ]
+        },
+        "projectId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "leaseId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "name": {
+          "const": "lessons.list"
+        },
+        "args": {
+          "type": "object",
+          "properties": {
+            "mode": {
+              "enum": [
+                "onboarding",
+                "performanceLesson",
+                "theoryLesson"
+              ]
+            }
+          },
+          "required": [
+            "mode"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "commandId",
+        "sessionId",
+        "generation",
+        "expectedRevision",
+        "origin",
+        "projectId",
+        "leaseId",
+        "name",
+        "args"
+      ],
+      "additionalProperties": false,
+      "x-guard": "any",
+      "x-persistent": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "commandId": {
+          "$ref": "#/$defs/Id"
+        },
+        "sessionId": {
+          "$ref": "#/$defs/Id"
+        },
+        "generation": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000
+        },
+        "expectedRevision": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "origin": {
+          "enum": [
+            "assistant",
+            "text",
+            "ui",
+            "shortcut"
+          ]
+        },
+        "projectId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "leaseId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "name": {
+          "const": "navigation.propose"
+        },
+        "args": {
+          "type": "object",
+          "properties": {
+            "target": {
+              "$ref": "#/$defs/NavigationTarget"
+            }
+          },
+          "required": [
+            "target"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "commandId",
+        "sessionId",
+        "generation",
+        "expectedRevision",
+        "origin",
+        "projectId",
+        "leaseId",
+        "name",
+        "args"
+      ],
+      "additionalProperties": false,
+      "x-guard": "safe",
+      "x-persistent": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "commandId": {
+          "$ref": "#/$defs/Id"
+        },
+        "sessionId": {
+          "$ref": "#/$defs/Id"
+        },
+        "generation": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000
+        },
+        "expectedRevision": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "origin": {
+          "enum": [
+            "assistant",
+            "text",
+            "ui",
+            "shortcut"
+          ]
+        },
+        "projectId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "leaseId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "name": {
+          "const": "navigation.cancel"
+        },
+        "args": {
+          "type": "object",
+          "properties": {},
+          "required": [],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "commandId",
+        "sessionId",
+        "generation",
+        "expectedRevision",
+        "origin",
+        "projectId",
+        "leaseId",
+        "name",
+        "args"
+      ],
+      "additionalProperties": false,
+      "x-guard": "any",
+      "x-persistent": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "commandId": {
+          "$ref": "#/$defs/Id"
+        },
+        "sessionId": {
+          "$ref": "#/$defs/Id"
+        },
+        "generation": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000
+        },
+        "expectedRevision": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "origin": {
+          "enum": [
+            "assistant",
+            "text",
+            "ui",
+            "shortcut"
+          ]
+        },
+        "projectId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "leaseId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "name": {
+          "const": "mode.enter"
+        },
+        "args": {
+          "type": "object",
+          "properties": {
+            "mode": {
+              "enum": [
+                "multitrack",
+                "free"
+              ]
+            }
+          },
+          "required": [
+            "mode"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "commandId",
+        "sessionId",
+        "generation",
+        "expectedRevision",
+        "origin",
+        "projectId",
+        "leaseId",
+        "name",
+        "args"
+      ],
+      "additionalProperties": false,
+      "x-guard": "safe",
+      "x-persistent": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "commandId": {
+          "$ref": "#/$defs/Id"
+        },
+        "sessionId": {
+          "$ref": "#/$defs/Id"
+        },
+        "generation": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000
+        },
+        "expectedRevision": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "origin": {
+          "enum": [
+            "assistant",
+            "text",
+            "ui",
+            "shortcut"
+          ]
+        },
+        "projectId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "leaseId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "name": {
+          "const": "lesson.report"
+        },
+        "args": {
+          "type": "object",
+          "properties": {
+            "report": {
+              "enum": [
+                "understood",
+                "unsure",
+                "repeat",
+                "skip",
+                "continue"
+              ]
+            }
+          },
+          "required": [
+            "report"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "commandId",
+        "sessionId",
+        "generation",
+        "expectedRevision",
+        "origin",
+        "projectId",
+        "leaseId",
+        "name",
+        "args"
+      ],
+      "additionalProperties": false,
+      "x-guard": "lesson",
+      "x-persistent": true
+    },
+    {
+      "type": "object",
+      "properties": {
+        "commandId": {
+          "$ref": "#/$defs/Id"
+        },
+        "sessionId": {
+          "$ref": "#/$defs/Id"
+        },
+        "generation": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000
+        },
+        "expectedRevision": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "origin": {
+          "enum": [
+            "assistant",
+            "text",
+            "ui",
+            "shortcut"
+          ]
+        },
+        "projectId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "leaseId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "name": {
+          "const": "lesson.explanation"
+        },
+        "args": {
+          "type": "object",
+          "properties": {
+            "action": {
+              "enum": [
+                "resume",
+                "repeat",
+                "pause"
+              ]
+            }
+          },
+          "required": [
+            "action"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "commandId",
+        "sessionId",
+        "generation",
+        "expectedRevision",
+        "origin",
+        "projectId",
+        "leaseId",
+        "name",
+        "args"
+      ],
+      "additionalProperties": false,
+      "x-guard": "lesson",
+      "x-persistent": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "commandId": {
+          "$ref": "#/$defs/Id"
+        },
+        "sessionId": {
+          "$ref": "#/$defs/Id"
+        },
+        "generation": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000
+        },
+        "expectedRevision": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "origin": {
+          "enum": [
+            "assistant",
+            "text",
+            "ui",
+            "shortcut"
+          ]
+        },
+        "projectId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "leaseId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "name": {
+          "const": "recording.prepare"
+        },
+        "args": {
+          "type": "object",
+          "properties": {
+            "plan": {
+              "$ref": "#/$defs/RecordingPlan"
+            }
+          },
+          "required": [
+            "plan"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "commandId",
+        "sessionId",
+        "generation",
+        "expectedRevision",
+        "origin",
+        "projectId",
+        "leaseId",
+        "name",
+        "args"
+      ],
+      "additionalProperties": false,
+      "x-guard": "stopped",
+      "x-persistent": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "commandId": {
+          "$ref": "#/$defs/Id"
+        },
+        "sessionId": {
+          "$ref": "#/$defs/Id"
+        },
+        "generation": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000
+        },
+        "expectedRevision": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "origin": {
+          "enum": [
+            "assistant",
+            "text",
+            "ui",
+            "shortcut"
+          ]
+        },
+        "projectId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "leaseId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "name": {
+          "const": "transport.play"
+        },
+        "args": {
+          "type": "object",
+          "properties": {},
+          "required": [],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "commandId",
+        "sessionId",
+        "generation",
+        "expectedRevision",
+        "origin",
+        "projectId",
+        "leaseId",
+        "name",
+        "args"
+      ],
+      "additionalProperties": false,
+      "x-guard": "playable",
+      "x-persistent": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "commandId": {
+          "$ref": "#/$defs/Id"
+        },
+        "sessionId": {
+          "$ref": "#/$defs/Id"
+        },
+        "generation": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000
+        },
+        "expectedRevision": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "origin": {
+          "enum": [
+            "assistant",
+            "text",
+            "ui",
+            "shortcut"
+          ]
+        },
+        "projectId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "leaseId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "name": {
+          "const": "transport.pause"
+        },
+        "args": {
+          "type": "object",
+          "properties": {},
+          "required": [],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "commandId",
+        "sessionId",
+        "generation",
+        "expectedRevision",
+        "origin",
+        "projectId",
+        "leaseId",
+        "name",
+        "args"
+      ],
+      "additionalProperties": false,
+      "x-guard": "playing",
+      "x-persistent": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "commandId": {
+          "$ref": "#/$defs/Id"
+        },
+        "sessionId": {
+          "$ref": "#/$defs/Id"
+        },
+        "generation": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000
+        },
+        "expectedRevision": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "origin": {
+          "enum": [
+            "assistant",
+            "text",
+            "ui",
+            "shortcut"
+          ]
+        },
+        "projectId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "leaseId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "name": {
+          "const": "transport.stop"
+        },
+        "args": {
+          "type": "object",
+          "properties": {},
+          "required": [],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "commandId",
+        "sessionId",
+        "generation",
+        "expectedRevision",
+        "origin",
+        "projectId",
+        "leaseId",
+        "name",
+        "args"
+      ],
+      "additionalProperties": false,
+      "x-guard": "any",
+      "x-persistent": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "commandId": {
+          "$ref": "#/$defs/Id"
+        },
+        "sessionId": {
+          "$ref": "#/$defs/Id"
+        },
+        "generation": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000
+        },
+        "expectedRevision": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "origin": {
+          "enum": [
+            "assistant",
+            "text",
+            "ui",
+            "shortcut"
+          ]
+        },
+        "projectId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "leaseId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "name": {
+          "const": "playback.select"
+        },
+        "args": {
+          "type": "object",
+          "properties": {
+            "selection": {
+              "$ref": "#/$defs/PlaybackSelection"
+            }
+          },
+          "required": [
+            "selection"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "commandId",
+        "sessionId",
+        "generation",
+        "expectedRevision",
+        "origin",
+        "projectId",
+        "leaseId",
+        "name",
+        "args"
+      ],
+      "additionalProperties": false,
+      "x-guard": "safe",
+      "x-persistent": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "commandId": {
+          "$ref": "#/$defs/Id"
+        },
+        "sessionId": {
+          "$ref": "#/$defs/Id"
+        },
+        "generation": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000
+        },
+        "expectedRevision": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "origin": {
+          "enum": [
+            "assistant",
+            "text",
+            "ui",
+            "shortcut"
+          ]
+        },
+        "projectId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "leaseId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "name": {
+          "const": "tracks.select"
+        },
+        "args": {
+          "type": "object",
+          "properties": {
+            "tracks": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/Track"
+              },
+              "maxItems": 3,
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "tracks"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "commandId",
+        "sessionId",
+        "generation",
+        "expectedRevision",
+        "origin",
+        "projectId",
+        "leaseId",
+        "name",
+        "args"
+      ],
+      "additionalProperties": false,
+      "x-guard": "safe",
+      "x-persistent": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "commandId": {
+          "$ref": "#/$defs/Id"
+        },
+        "sessionId": {
+          "$ref": "#/$defs/Id"
+        },
+        "generation": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000
+        },
+        "expectedRevision": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "origin": {
+          "enum": [
+            "assistant",
+            "text",
+            "ui",
+            "shortcut"
+          ]
+        },
+        "projectId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "leaseId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "name": {
+          "const": "project.create"
+        },
+        "args": {
+          "type": "object",
+          "properties": {
+            "title": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 100
+            }
+          },
+          "required": [
+            "title"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "commandId",
+        "sessionId",
+        "generation",
+        "expectedRevision",
+        "origin",
+        "projectId",
+        "leaseId",
+        "name",
+        "args"
+      ],
+      "additionalProperties": false,
+      "x-guard": "safe",
+      "x-persistent": true
+    },
+    {
+      "type": "object",
+      "properties": {
+        "commandId": {
+          "$ref": "#/$defs/Id"
+        },
+        "sessionId": {
+          "$ref": "#/$defs/Id"
+        },
+        "generation": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000
+        },
+        "expectedRevision": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "origin": {
+          "enum": [
+            "assistant",
+            "text",
+            "ui",
+            "shortcut"
+          ]
+        },
+        "projectId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "leaseId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "name": {
+          "const": "project.open"
+        },
+        "args": {
+          "type": "object",
+          "properties": {
+            "projectId": {
+              "$ref": "#/$defs/Id"
+            }
+          },
+          "required": [
+            "projectId"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "commandId",
+        "sessionId",
+        "generation",
+        "expectedRevision",
+        "origin",
+        "projectId",
+        "leaseId",
+        "name",
+        "args"
+      ],
+      "additionalProperties": false,
+      "x-guard": "safe",
+      "x-persistent": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "commandId": {
+          "$ref": "#/$defs/Id"
+        },
+        "sessionId": {
+          "$ref": "#/$defs/Id"
+        },
+        "generation": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000
+        },
+        "expectedRevision": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "origin": {
+          "enum": [
+            "assistant",
+            "text",
+            "ui",
+            "shortcut"
+          ]
+        },
+        "projectId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "leaseId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "name": {
+          "const": "project.saveAs"
+        },
+        "args": {
+          "type": "object",
+          "properties": {
+            "title": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 100
+            }
+          },
+          "required": [
+            "title"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "commandId",
+        "sessionId",
+        "generation",
+        "expectedRevision",
+        "origin",
+        "projectId",
+        "leaseId",
+        "name",
+        "args"
+      ],
+      "additionalProperties": false,
+      "x-guard": "safe",
+      "x-persistent": true
+    },
+    {
+      "type": "object",
+      "properties": {
+        "commandId": {
+          "$ref": "#/$defs/Id"
+        },
+        "sessionId": {
+          "$ref": "#/$defs/Id"
+        },
+        "generation": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000
+        },
+        "expectedRevision": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "origin": {
+          "enum": [
+            "assistant",
+            "text",
+            "ui",
+            "shortcut"
+          ]
+        },
+        "projectId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "leaseId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "name": {
+          "const": "section.create"
+        },
+        "args": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 100
+            },
+            "settings": {
+              "$ref": "#/$defs/Settings"
+            },
+            "bars": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 1024
+            }
+          },
+          "required": [
+            "name",
+            "settings",
+            "bars"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "commandId",
+        "sessionId",
+        "generation",
+        "expectedRevision",
+        "origin",
+        "projectId",
+        "leaseId",
+        "name",
+        "args"
+      ],
+      "additionalProperties": false,
+      "x-guard": "safe",
+      "x-persistent": true
+    },
+    {
+      "type": "object",
+      "properties": {
+        "commandId": {
+          "$ref": "#/$defs/Id"
+        },
+        "sessionId": {
+          "$ref": "#/$defs/Id"
+        },
+        "generation": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000
+        },
+        "expectedRevision": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "origin": {
+          "enum": [
+            "assistant",
+            "text",
+            "ui",
+            "shortcut"
+          ]
+        },
+        "projectId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "leaseId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "name": {
+          "const": "section.select"
+        },
+        "args": {
+          "type": "object",
+          "properties": {
+            "instanceId": {
+              "$ref": "#/$defs/Id"
+            }
+          },
+          "required": [
+            "instanceId"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "commandId",
+        "sessionId",
+        "generation",
+        "expectedRevision",
+        "origin",
+        "projectId",
+        "leaseId",
+        "name",
+        "args"
+      ],
+      "additionalProperties": false,
+      "x-guard": "safe",
+      "x-persistent": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "commandId": {
+          "$ref": "#/$defs/Id"
+        },
+        "sessionId": {
+          "$ref": "#/$defs/Id"
+        },
+        "generation": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000
+        },
+        "expectedRevision": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "origin": {
+          "enum": [
+            "assistant",
+            "text",
+            "ui",
+            "shortcut"
+          ]
+        },
+        "projectId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "leaseId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "name": {
+          "const": "section.clone"
+        },
+        "args": {
+          "type": "object",
+          "properties": {
+            "instanceId": {
+              "$ref": "#/$defs/Id"
+            },
+            "name": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 100
+            }
+          },
+          "required": [
+            "instanceId",
+            "name"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "commandId",
+        "sessionId",
+        "generation",
+        "expectedRevision",
+        "origin",
+        "projectId",
+        "leaseId",
+        "name",
+        "args"
+      ],
+      "additionalProperties": false,
+      "x-guard": "safe",
+      "x-persistent": true
+    },
+    {
+      "type": "object",
+      "properties": {
+        "commandId": {
+          "$ref": "#/$defs/Id"
+        },
+        "sessionId": {
+          "$ref": "#/$defs/Id"
+        },
+        "generation": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000
+        },
+        "expectedRevision": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "origin": {
+          "enum": [
+            "assistant",
+            "text",
+            "ui",
+            "shortcut"
+          ]
+        },
+        "projectId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "leaseId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "name": {
+          "const": "arrangement.set"
+        },
+        "args": {
+          "type": "object",
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/ArrangementItem"
+              },
+              "maxItems": 4096,
+              "minItems": 0
+            }
+          },
+          "required": [
+            "items"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "commandId",
+        "sessionId",
+        "generation",
+        "expectedRevision",
+        "origin",
+        "projectId",
+        "leaseId",
+        "name",
+        "args"
+      ],
+      "additionalProperties": false,
+      "x-guard": "safe",
+      "x-persistent": true
+    },
+    {
+      "type": "object",
+      "properties": {
+        "commandId": {
+          "$ref": "#/$defs/Id"
+        },
+        "sessionId": {
+          "$ref": "#/$defs/Id"
+        },
+        "generation": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000
+        },
+        "expectedRevision": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "origin": {
+          "enum": [
+            "assistant",
+            "text",
+            "ui",
+            "shortcut"
+          ]
+        },
+        "projectId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "leaseId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "name": {
+          "const": "takes.list"
+        },
+        "args": {
+          "type": "object",
+          "properties": {
+            "sectionId": {
+              "$ref": "#/$defs/Id"
+            },
+            "track": {
+              "$ref": "#/$defs/Track"
+            }
+          },
+          "required": [
+            "sectionId",
+            "track"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "commandId",
+        "sessionId",
+        "generation",
+        "expectedRevision",
+        "origin",
+        "projectId",
+        "leaseId",
+        "name",
+        "args"
+      ],
+      "additionalProperties": false,
+      "x-guard": "any",
+      "x-persistent": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "commandId": {
+          "$ref": "#/$defs/Id"
+        },
+        "sessionId": {
+          "$ref": "#/$defs/Id"
+        },
+        "generation": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000
+        },
+        "expectedRevision": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "origin": {
+          "enum": [
+            "assistant",
+            "text",
+            "ui",
+            "shortcut"
+          ]
+        },
+        "projectId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "leaseId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "name": {
+          "const": "take.adopt"
+        },
+        "args": {
+          "type": "object",
+          "properties": {
+            "takeId": {
+              "$ref": "#/$defs/Id"
+            }
+          },
+          "required": [
+            "takeId"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "commandId",
+        "sessionId",
+        "generation",
+        "expectedRevision",
+        "origin",
+        "projectId",
+        "leaseId",
+        "name",
+        "args"
+      ],
+      "additionalProperties": false,
+      "x-guard": "safe",
+      "x-persistent": true
+    },
+    {
+      "type": "object",
+      "properties": {
+        "commandId": {
+          "$ref": "#/$defs/Id"
+        },
+        "sessionId": {
+          "$ref": "#/$defs/Id"
+        },
+        "generation": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000
+        },
+        "expectedRevision": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "origin": {
+          "enum": [
+            "assistant",
+            "text",
+            "ui",
+            "shortcut"
+          ]
+        },
+        "projectId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "leaseId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "name": {
+          "const": "layer.select"
+        },
+        "args": {
+          "type": "object",
+          "properties": {
+            "layerId": {
+              "$ref": "#/$defs/Id"
+            }
+          },
+          "required": [
+            "layerId"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "commandId",
+        "sessionId",
+        "generation",
+        "expectedRevision",
+        "origin",
+        "projectId",
+        "leaseId",
+        "name",
+        "args"
+      ],
+      "additionalProperties": false,
+      "x-guard": "safe",
+      "x-persistent": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "commandId": {
+          "$ref": "#/$defs/Id"
+        },
+        "sessionId": {
+          "$ref": "#/$defs/Id"
+        },
+        "generation": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000
+        },
+        "expectedRevision": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "origin": {
+          "enum": [
+            "assistant",
+            "text",
+            "ui",
+            "shortcut"
+          ]
+        },
+        "projectId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "leaseId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "name": {
+          "const": "layer.mix"
+        },
+        "args": {
+          "type": "object",
+          "properties": {
+            "layerId": {
+              "$ref": "#/$defs/Id"
+            },
+            "muted": {
+              "type": "boolean"
+            },
+            "gain": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 2
+            }
+          },
+          "required": [
+            "layerId",
+            "muted",
+            "gain"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "commandId",
+        "sessionId",
+        "generation",
+        "expectedRevision",
+        "origin",
+        "projectId",
+        "leaseId",
+        "name",
+        "args"
+      ],
+      "additionalProperties": false,
+      "x-guard": "safe",
+      "x-persistent": true
+    },
+    {
+      "type": "object",
+      "properties": {
+        "commandId": {
+          "$ref": "#/$defs/Id"
+        },
+        "sessionId": {
+          "$ref": "#/$defs/Id"
+        },
+        "generation": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000
+        },
+        "expectedRevision": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "origin": {
+          "enum": [
+            "assistant",
+            "text",
+            "ui",
+            "shortcut"
+          ]
+        },
+        "projectId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "leaseId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "name": {
+          "const": "edit.clear"
+        },
+        "args": {
+          "type": "object",
+          "properties": {
+            "sectionId": {
+              "$ref": "#/$defs/Id"
+            },
+            "track": {
+              "$ref": "#/$defs/Track"
+            },
+            "range": {
+              "$ref": "#/$defs/Range"
+            }
+          },
+          "required": [
+            "sectionId",
+            "track",
+            "range"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "commandId",
+        "sessionId",
+        "generation",
+        "expectedRevision",
+        "origin",
+        "projectId",
+        "leaseId",
+        "name",
+        "args"
+      ],
+      "additionalProperties": false,
+      "x-guard": "safe",
+      "x-persistent": true
+    },
+    {
+      "type": "object",
+      "properties": {
+        "commandId": {
+          "$ref": "#/$defs/Id"
+        },
+        "sessionId": {
+          "$ref": "#/$defs/Id"
+        },
+        "generation": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000
+        },
+        "expectedRevision": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "origin": {
+          "enum": [
+            "assistant",
+            "text",
+            "ui",
+            "shortcut"
+          ]
+        },
+        "projectId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "leaseId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "name": {
+          "const": "edit.undo"
+        },
+        "args": {
+          "type": "object",
+          "properties": {},
+          "required": [],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "commandId",
+        "sessionId",
+        "generation",
+        "expectedRevision",
+        "origin",
+        "projectId",
+        "leaseId",
+        "name",
+        "args"
+      ],
+      "additionalProperties": false,
+      "x-guard": "safe",
+      "x-persistent": true
+    },
+    {
+      "type": "object",
+      "properties": {
+        "commandId": {
+          "$ref": "#/$defs/Id"
+        },
+        "sessionId": {
+          "$ref": "#/$defs/Id"
+        },
+        "generation": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000
+        },
+        "expectedRevision": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "origin": {
+          "enum": [
+            "assistant",
+            "text",
+            "ui",
+            "shortcut"
+          ]
+        },
+        "projectId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "leaseId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "name": {
+          "const": "edit.quantizePreview"
+        },
+        "args": {
+          "type": "object",
+          "properties": {
+            "takeId": {
+              "$ref": "#/$defs/Id"
+            },
+            "division": {
+              "enum": [
+                2,
+                3,
+                4
+              ]
+            },
+            "strength": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            }
+          },
+          "required": [
+            "takeId",
+            "division",
+            "strength"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "commandId",
+        "sessionId",
+        "generation",
+        "expectedRevision",
+        "origin",
+        "projectId",
+        "leaseId",
+        "name",
+        "args"
+      ],
+      "additionalProperties": false,
+      "x-guard": "safe",
+      "x-persistent": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "commandId": {
+          "$ref": "#/$defs/Id"
+        },
+        "sessionId": {
+          "$ref": "#/$defs/Id"
+        },
+        "generation": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000
+        },
+        "expectedRevision": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "origin": {
+          "enum": [
+            "assistant",
+            "text",
+            "ui",
+            "shortcut"
+          ]
+        },
+        "projectId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "leaseId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "name": {
+          "const": "parameter.set"
+        },
+        "args": {
+          "type": "object",
+          "properties": {
+            "value": {
+              "$ref": "#/$defs/ControlValue"
+            }
+          },
+          "required": [
+            "value"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "commandId",
+        "sessionId",
+        "generation",
+        "expectedRevision",
+        "origin",
+        "projectId",
+        "leaseId",
+        "name",
+        "args"
+      ],
+      "additionalProperties": false,
+      "x-guard": "parameter",
+      "x-persistent": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "commandId": {
+          "$ref": "#/$defs/Id"
+        },
+        "sessionId": {
+          "$ref": "#/$defs/Id"
+        },
+        "generation": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000
+        },
+        "expectedRevision": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "origin": {
+          "enum": [
+            "assistant",
+            "text",
+            "ui",
+            "shortcut"
+          ]
+        },
+        "projectId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "leaseId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "name": {
+          "const": "matrix.respond"
+        },
+        "args": {
+          "type": "object",
+          "properties": {
+            "action": {
+              "enum": [
+                "adoptPanel",
+                "alignThenEdit",
+                "cancel",
+                "queryDifference"
+              ]
+            }
+          },
+          "required": [
+            "action"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "commandId",
+        "sessionId",
+        "generation",
+        "expectedRevision",
+        "origin",
+        "projectId",
+        "leaseId",
+        "name",
+        "args"
+      ],
+      "additionalProperties": false,
+      "x-guard": "matrix",
+      "x-persistent": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "commandId": {
+          "$ref": "#/$defs/Id"
+        },
+        "sessionId": {
+          "$ref": "#/$defs/Id"
+        },
+        "generation": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000
+        },
+        "expectedRevision": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "origin": {
+          "enum": [
+            "assistant",
+            "text",
+            "ui",
+            "shortcut"
+          ]
+        },
+        "projectId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "leaseId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "name": {
+          "const": "lesson.copyToProject"
+        },
+        "args": {
+          "type": "object",
+          "properties": {
+            "title": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 100
+            }
+          },
+          "required": [
+            "title"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "commandId",
+        "sessionId",
+        "generation",
+        "expectedRevision",
+        "origin",
+        "projectId",
+        "leaseId",
+        "name",
+        "args"
+      ],
+      "additionalProperties": false,
+      "x-guard": "lesson",
+      "x-persistent": true
+    },
+    {
+      "type": "object",
+      "properties": {
+        "commandId": {
+          "$ref": "#/$defs/Id"
+        },
+        "sessionId": {
+          "$ref": "#/$defs/Id"
+        },
+        "generation": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000
+        },
+        "expectedRevision": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "origin": {
+          "enum": [
+            "assistant",
+            "text",
+            "ui",
+            "shortcut"
+          ]
+        },
+        "projectId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "leaseId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "name": {
+          "const": "performance.convertPreview"
+        },
+        "args": {
+          "type": "object",
+          "properties": {
+            "performanceId": {
+              "$ref": "#/$defs/Id"
+            }
+          },
+          "required": [
+            "performanceId"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "commandId",
+        "sessionId",
+        "generation",
+        "expectedRevision",
+        "origin",
+        "projectId",
+        "leaseId",
+        "name",
+        "args"
+      ],
+      "additionalProperties": false,
+      "x-guard": "safe",
+      "x-persistent": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "commandId": {
+          "$ref": "#/$defs/Id"
+        },
+        "sessionId": {
+          "$ref": "#/$defs/Id"
+        },
+        "generation": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000
+        },
+        "expectedRevision": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "origin": {
+          "enum": [
+            "assistant",
+            "text",
+            "ui",
+            "shortcut"
+          ]
+        },
+        "projectId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "leaseId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "name": {
+          "const": "performance.convertCommit"
+        },
+        "args": {
+          "type": "object",
+          "properties": {
+            "previewId": {
+              "$ref": "#/$defs/Id"
+            },
+            "padSilence": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "previewId",
+            "padSilence"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "commandId",
+        "sessionId",
+        "generation",
+        "expectedRevision",
+        "origin",
+        "projectId",
+        "leaseId",
+        "name",
+        "args"
+      ],
+      "additionalProperties": false,
+      "x-guard": "safe",
+      "x-persistent": true
+    },
+    {
+      "type": "object",
+      "properties": {
+        "commandId": {
+          "$ref": "#/$defs/Id"
+        },
+        "sessionId": {
+          "$ref": "#/$defs/Id"
+        },
+        "generation": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000
+        },
+        "expectedRevision": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "origin": {
+          "enum": [
+            "assistant",
+            "text",
+            "ui",
+            "shortcut"
+          ]
+        },
+        "projectId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "leaseId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "name": {
+          "const": "export.project"
+        },
+        "args": {
+          "type": "object",
+          "properties": {
+            "includeAssets": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "includeAssets"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "commandId",
+        "sessionId",
+        "generation",
+        "expectedRevision",
+        "origin",
+        "projectId",
+        "leaseId",
+        "name",
+        "args"
+      ],
+      "additionalProperties": false,
+      "x-guard": "snapshot",
+      "x-persistent": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "commandId": {
+          "$ref": "#/$defs/Id"
+        },
+        "sessionId": {
+          "$ref": "#/$defs/Id"
+        },
+        "generation": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000
+        },
+        "expectedRevision": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "origin": {
+          "enum": [
+            "assistant",
+            "text",
+            "ui",
+            "shortcut"
+          ]
+        },
+        "projectId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "leaseId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "name": {
+          "const": "export.audio"
+        },
+        "args": {
+          "type": "object",
+          "properties": {
+            "selection": {
+              "$ref": "#/$defs/PlaybackSelection"
+            },
+            "sampleRate": {
+              "enum": [
+                44100,
+                48000
+              ]
+            },
+            "tailSeconds": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 10
+            }
+          },
+          "required": [
+            "selection",
+            "sampleRate",
+            "tailSeconds"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "commandId",
+        "sessionId",
+        "generation",
+        "expectedRevision",
+        "origin",
+        "projectId",
+        "leaseId",
+        "name",
+        "args"
+      ],
+      "additionalProperties": false,
+      "x-guard": "snapshot",
+      "x-persistent": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "commandId": {
+          "$ref": "#/$defs/Id"
+        },
+        "sessionId": {
+          "$ref": "#/$defs/Id"
+        },
+        "generation": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000
+        },
+        "expectedRevision": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "origin": {
+          "enum": [
+            "assistant",
+            "text",
+            "ui",
+            "shortcut"
+          ]
+        },
+        "projectId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "leaseId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "name": {
+          "const": "import.validate"
+        },
+        "args": {
+          "type": "object",
+          "properties": {
+            "uploadId": {
+              "$ref": "#/$defs/Id"
+            }
+          },
+          "required": [
+            "uploadId"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "commandId",
+        "sessionId",
+        "generation",
+        "expectedRevision",
+        "origin",
+        "projectId",
+        "leaseId",
+        "name",
+        "args"
+      ],
+      "additionalProperties": false,
+      "x-guard": "safe",
+      "x-persistent": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "commandId": {
+          "$ref": "#/$defs/Id"
+        },
+        "sessionId": {
+          "$ref": "#/$defs/Id"
+        },
+        "generation": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000
+        },
+        "expectedRevision": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "origin": {
+          "enum": [
+            "assistant",
+            "text",
+            "ui",
+            "shortcut"
+          ]
+        },
+        "projectId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "leaseId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "name": {
+          "const": "import.commit"
+        },
+        "args": {
+          "type": "object",
+          "properties": {
+            "previewId": {
+              "$ref": "#/$defs/Id"
+            }
+          },
+          "required": [
+            "previewId"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "commandId",
+        "sessionId",
+        "generation",
+        "expectedRevision",
+        "origin",
+        "projectId",
+        "leaseId",
+        "name",
+        "args"
+      ],
+      "additionalProperties": false,
+      "x-guard": "safe",
+      "x-persistent": true
+    },
+    {
+      "type": "object",
+      "properties": {
+        "commandId": {
+          "$ref": "#/$defs/Id"
+        },
+        "sessionId": {
+          "$ref": "#/$defs/Id"
+        },
+        "generation": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000
+        },
+        "expectedRevision": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "origin": {
+          "enum": [
+            "assistant",
+            "text",
+            "ui",
+            "shortcut"
+          ]
+        },
+        "projectId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "leaseId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "name": {
+          "const": "job.cancel"
+        },
+        "args": {
+          "type": "object",
+          "properties": {
+            "jobId": {
+              "$ref": "#/$defs/Id"
+            }
+          },
+          "required": [
+            "jobId"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "commandId",
+        "sessionId",
+        "generation",
+        "expectedRevision",
+        "origin",
+        "projectId",
+        "leaseId",
+        "name",
+        "args"
+      ],
+      "additionalProperties": false,
+      "x-guard": "any",
+      "x-persistent": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "commandId": {
+          "$ref": "#/$defs/Id"
+        },
+        "sessionId": {
+          "$ref": "#/$defs/Id"
+        },
+        "generation": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000
+        },
+        "expectedRevision": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "origin": {
+          "enum": [
+            "ui"
+          ]
+        },
+        "projectId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "leaseId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "name": {
+          "const": "lease.takeover"
+        },
+        "args": {
+          "type": "object",
+          "properties": {
+            "projectId": {
+              "$ref": "#/$defs/Id"
+            }
+          },
+          "required": [
+            "projectId"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "commandId",
+        "sessionId",
+        "generation",
+        "expectedRevision",
+        "origin",
+        "projectId",
+        "leaseId",
+        "name",
+        "args"
+      ],
+      "additionalProperties": false,
+      "x-guard": "stopped",
+      "x-persistent": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "commandId": {
+          "$ref": "#/$defs/Id"
+        },
+        "sessionId": {
+          "$ref": "#/$defs/Id"
+        },
+        "generation": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000
+        },
+        "expectedRevision": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "origin": {
+          "enum": [
+            "hardware",
+            "ui",
+            "keyboard",
+            "test"
+          ]
+        },
+        "projectId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "leaseId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "name": {
+          "const": "input.dispatch"
+        },
+        "args": {
+          "type": "object",
+          "properties": {
+            "event": {
+              "$ref": "#/$defs/InputEvent"
+            }
+          },
+          "required": [
+            "event"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "commandId",
+        "sessionId",
+        "generation",
+        "expectedRevision",
+        "origin",
+        "projectId",
+        "leaseId",
+        "name",
+        "args"
+      ],
+      "additionalProperties": false,
+      "x-guard": "input",
+      "x-persistent": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "commandId": {
+          "$ref": "#/$defs/Id"
+        },
+        "sessionId": {
+          "$ref": "#/$defs/Id"
+        },
+        "generation": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000
+        },
+        "expectedRevision": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "origin": {
+          "enum": [
+            "engine"
+          ]
+        },
+        "projectId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "leaseId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "name": {
+          "const": "capture.checkpoint"
+        },
+        "args": {
+          "type": "object",
+          "properties": {
+            "capture": {
+              "$ref": "#/$defs/RawCapture"
+            },
+            "batchIndex": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000
+            },
+            "previousHash": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^[0-9a-f]{64}$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [
+            "capture",
+            "batchIndex",
+            "previousHash"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "commandId",
+        "sessionId",
+        "generation",
+        "expectedRevision",
+        "origin",
+        "projectId",
+        "leaseId",
+        "name",
+        "args"
+      ],
+      "additionalProperties": false,
+      "x-guard": "capture",
+      "x-persistent": true
+    },
+    {
+      "type": "object",
+      "properties": {
+        "commandId": {
+          "$ref": "#/$defs/Id"
+        },
+        "sessionId": {
+          "$ref": "#/$defs/Id"
+        },
+        "generation": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000
+        },
+        "expectedRevision": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "origin": {
+          "enum": [
+            "engine"
+          ]
+        },
+        "projectId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "leaseId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "name": {
+          "const": "recording.finalize"
+        },
+        "args": {
+          "type": "object",
+          "properties": {
+            "captureId": {
+              "$ref": "#/$defs/Id"
+            },
+            "rawTake": {
+              "$ref": "#/$defs/Take"
+            },
+            "correctedTake": {
+              "$ref": "#/$defs/Take"
+            },
+            "adopt": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "captureId",
+            "rawTake",
+            "correctedTake",
+            "adopt"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "commandId",
+        "sessionId",
+        "generation",
+        "expectedRevision",
+        "origin",
+        "projectId",
+        "leaseId",
+        "name",
+        "args"
+      ],
+      "additionalProperties": false,
+      "x-guard": "finalizing",
+      "x-persistent": true
+    }
+  ]
+}

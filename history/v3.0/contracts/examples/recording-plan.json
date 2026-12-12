@@ -1,0 +1,59 @@
+{
+  "kind": "RecordingPlan",
+  "data": {
+    "id": "plan-1",
+    "mode": "multitrack",
+    "owner": {
+      "kind": "project",
+      "projectId": "project-1"
+    },
+    "sectionId": "section-A",
+    "track": "melody",
+    "layerId": "melody-base",
+    "edit": "replace",
+    "range": {
+      "start": 0,
+      "end": 4
+    },
+    "settings": {
+      "bpm": 90,
+      "meter": "4/4",
+      "tonic": 0,
+      "scaleId": "major",
+      "styleId": "pop",
+      "chordPatternId": "legacy",
+      "melodyInstrument": {
+        "id": "synthetic-piano",
+        "version": "fixture-1",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "chordInstrument": {
+        "id": "synthetic-piano",
+        "version": "fixture-1",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "drumKit": {
+        "id": "synthetic-piano",
+        "version": "fixture-1",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "preset": {
+        "id": "synthetic-piano",
+        "version": "fixture-1",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    "reference": null,
+    "countInBars": 1,
+    "expectedRevision": 1,
+    "confirmedSummary": true,
+    "quantization": {
+      "enabled": true,
+      "gridBeats": 0.25,
+      "strength": 1,
+      "pitchCorrection": false,
+      "algorithmVersion": "quantize-1"
+    },
+    "onsetGraceMs": 120
+  }
+}

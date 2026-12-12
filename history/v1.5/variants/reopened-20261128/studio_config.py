@@ -1,0 +1,67 @@
+"""Local configuration; environment wins. Never return credentials to clients."""
+import json, os, re, threading
+from pathlib import Path
+
+class ServiceFault(Exception):
+    def __init__(self, code, message, status=502):
+        super().__init__(message); self.code, self.message, self.status = code, message, status
+
+class ConfigStore:
+    def __init__(self, root, env=None):
+        self.root = Path(root); self.file = self.root / '.local/doubao.json'
+        self.env = dict(os.environ if env is None else env); self.lock = threading.RLock()
+        envfile = self.root / '.env'
+        if envfile.exists():
+            for line in envfile.read_text(encoding='utf-8-sig').splitlines():
+                match = re.match(r'^\s*(PORT)\s*=\s*(.*?)\s*$',line)
+                if match and not self.env.get(match[1]): self.env[match[1]] = match[2].strip().strip('\"\'')
+        self.migrated = None
+
+    def migrate_legacy(self):
+        if self.file.exists() or self.env.get('DOUBAO_API_KEY'): return
+        candidates = [self.root.parent / '.local/doubao.json', self.root.parent / '点拍_语音模式与音量控制版/.local/doubao.json']
+        if self.env.get('DIANPAI_CONFIG_DIR'): candidates.insert(0,Path(self.env['DIANPAI_CONFIG_DIR'])/'doubao.json')
+        for candidate in candidates:
+            if not candidate.exists(): continue
+            try:
+                data = json.loads(candidate.read_text(encoding='utf-8-sig'))
+                if isinstance(data,dict) and isinstance(data.get('apiKey'),str) and data['apiKey'].strip():
+                    self.save({k:data[k] for k in ('apiKey','voice','speed') if k in data}); self.migrated=str(candidate); return
+            except (OSError,ValueError,ServiceFault): continue
+
+    def load(self):
+        try:
+            with self.lock: data = json.loads(self.file.read_text(encoding='utf-8-sig')) if self.file.exists() else {}
+        except (OSError,ValueError): raise ServiceFault('CONFIG_READ','豆包配置读取失败，请检查项目 .local/doubao.json 的格式和读取权限。',500)
+        if not isinstance(data,dict): raise ServiceFault('CONFIG_READ','豆包配置必须为JSON对象。',500)
+        result = {'apiKey':self.env.get('DOUBAO_API_KEY') or data.get('apiKey',''), 'voice':data.get('voice') or 'zh_female_vv_jupiter_bigtts', 'speed':data.get('speed',-10),
+                  'arkKey':self.env.get('ARK_API_KEY') or data.get('arkApiKey',''), 'arkModel':self.env.get('ARK_MODEL') or data.get('arkModel',''), 'arkBase':self.env.get('ARK_API_BASE') or 'https://ark.cn-beijing.volces.com/api/v3'}
+        if not all(isinstance(result[k],str) for k in ('apiKey','voice','arkKey','arkModel','arkBase')) or type(result['speed']) is not int or not -50<=result['speed']<=100:
+            raise ServiceFault('CONFIG_READ','豆包配置字段类型或语速范围不正确。',500)
+        return result
+
+    def status(self):
+        common={'provider':'doubao','model':'1.2.6.1','configFile':'.local/doubao.json','environmentKey':bool(self.env.get('DOUBAO_API_KEY')),'migrated':bool(self.migrated)}
+        try:
+            c=self.load();return {**common,'configured':bool(c['apiKey'].strip()),'textConfigured':bool(c['arkKey'].strip() and c['arkModel'].strip()),'voice':c['voice'],'speed':c['speed']}
+        except ServiceFault as e:return {**common,'configured':False,'textConfigured':False,'error':{'code':e.code,'message':e.message}}
+
+    def save(self, body):
+        if not isinstance(body,dict) or set(body)-{'apiKey','voice','speed','arkApiKey','arkModel'}: raise ServiceFault('CONFIG_INVALID','设置字段不正确。',400)
+        for key in ('apiKey','arkApiKey'):
+            value=body.get(key,'')
+            if not isinstance(value,str) or len(value)>4096 or any(ord(c)<32 for c in value): raise ServiceFault('CONFIG_INVALID','凭据格式不正确。',400)
+        if 'voice' in body and (not isinstance(body['voice'],str) or not re.fullmatch(r'[\w-]{1,150}',body['voice'])): raise ServiceFault('CONFIG_INVALID','音色ID格式不正确。',400)
+        if 'speed' in body and (type(body['speed']) is not int or not -50<=body['speed']<=100): raise ServiceFault('CONFIG_INVALID','语速范围为-50至100。',400)
+        if 'arkModel' in body and (not isinstance(body['arkModel'],str) or not re.fullmatch(r'[\w.:-]{1,200}',body['arkModel'])): raise ServiceFault('CONFIG_INVALID','方舟模型ID格式不正确。',400)
+        with self.lock:
+            try: old=json.loads(self.file.read_text(encoding='utf-8-sig')) if self.file.exists() else {}
+            except (OSError,ValueError): old={}
+            if not isinstance(old,dict): old={}
+            for k,v in body.items():
+                if k in ('apiKey','arkApiKey') and not v.strip(): continue
+                old[k]=v.strip() if isinstance(v,str) else v
+            try:
+                self.file.parent.mkdir(parents=True,exist_ok=True);temp=self.file.with_suffix('.tmp');temp.write_text(json.dumps(old,ensure_ascii=False,indent=2),encoding='utf-8');temp.replace(self.file)
+            except OSError:raise ServiceFault('CONFIG_WRITE','配置保存失败，请检查项目 .local 目录的写入权限。',500)
+        return self.status()

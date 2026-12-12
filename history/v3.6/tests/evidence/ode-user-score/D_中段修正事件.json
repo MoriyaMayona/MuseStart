@@ -1,0 +1,457 @@
+{
+  "status": "用户反馈后的试配；本次改动不同于原谱的提前连音",
+  "changes": [
+    "第12小节整小节G三和弦，第13小节首拍C三和弦",
+    "第12小节低G延长至2拍，下一句E从第13小节首拍开始",
+    "其余旋律及和弦事件保留"
+  ],
+  "score": {
+    "bpm": 100,
+    "notes": [
+      {
+        "midi": 64,
+        "beat": 0,
+        "duration": 1
+      },
+      {
+        "midi": 64,
+        "beat": 1,
+        "duration": 1
+      },
+      {
+        "midi": 65,
+        "beat": 2,
+        "duration": 1
+      },
+      {
+        "midi": 67,
+        "beat": 3,
+        "duration": 1
+      },
+      {
+        "midi": 67,
+        "beat": 4,
+        "duration": 1
+      },
+      {
+        "midi": 65,
+        "beat": 5,
+        "duration": 1
+      },
+      {
+        "midi": 64,
+        "beat": 6,
+        "duration": 1
+      },
+      {
+        "midi": 62,
+        "beat": 7,
+        "duration": 1
+      },
+      {
+        "midi": 60,
+        "beat": 8,
+        "duration": 1
+      },
+      {
+        "midi": 60,
+        "beat": 9,
+        "duration": 1
+      },
+      {
+        "midi": 62,
+        "beat": 10,
+        "duration": 1
+      },
+      {
+        "midi": 64,
+        "beat": 11,
+        "duration": 1
+      },
+      {
+        "midi": 64,
+        "beat": 12,
+        "duration": 1.5
+      },
+      {
+        "midi": 62,
+        "beat": 13.5,
+        "duration": 0.5
+      },
+      {
+        "midi": 62,
+        "beat": 14,
+        "duration": 2
+      },
+      {
+        "midi": 64,
+        "beat": 16,
+        "duration": 1
+      },
+      {
+        "midi": 64,
+        "beat": 17,
+        "duration": 1
+      },
+      {
+        "midi": 65,
+        "beat": 18,
+        "duration": 1
+      },
+      {
+        "midi": 67,
+        "beat": 19,
+        "duration": 1
+      },
+      {
+        "midi": 67,
+        "beat": 20,
+        "duration": 1
+      },
+      {
+        "midi": 65,
+        "beat": 21,
+        "duration": 1
+      },
+      {
+        "midi": 64,
+        "beat": 22,
+        "duration": 1
+      },
+      {
+        "midi": 62,
+        "beat": 23,
+        "duration": 1
+      },
+      {
+        "midi": 60,
+        "beat": 24,
+        "duration": 1
+      },
+      {
+        "midi": 60,
+        "beat": 25,
+        "duration": 1
+      },
+      {
+        "midi": 62,
+        "beat": 26,
+        "duration": 1
+      },
+      {
+        "midi": 64,
+        "beat": 27,
+        "duration": 1
+      },
+      {
+        "midi": 62,
+        "beat": 28,
+        "duration": 1.5
+      },
+      {
+        "midi": 60,
+        "beat": 29.5,
+        "duration": 0.5
+      },
+      {
+        "midi": 60,
+        "beat": 30,
+        "duration": 2
+      },
+      {
+        "midi": 62,
+        "beat": 32,
+        "duration": 1
+      },
+      {
+        "midi": 62,
+        "beat": 33,
+        "duration": 1
+      },
+      {
+        "midi": 64,
+        "beat": 34,
+        "duration": 1
+      },
+      {
+        "midi": 60,
+        "beat": 35,
+        "duration": 1
+      },
+      {
+        "midi": 62,
+        "beat": 36,
+        "duration": 1
+      },
+      {
+        "midi": 64,
+        "beat": 37,
+        "duration": 0.5
+      },
+      {
+        "midi": 65,
+        "beat": 37.5,
+        "duration": 0.5
+      },
+      {
+        "midi": 64,
+        "beat": 38,
+        "duration": 1
+      },
+      {
+        "midi": 60,
+        "beat": 39,
+        "duration": 1
+      },
+      {
+        "midi": 62,
+        "beat": 40,
+        "duration": 1
+      },
+      {
+        "midi": 64,
+        "beat": 41,
+        "duration": 0.5
+      },
+      {
+        "midi": 65,
+        "beat": 41.5,
+        "duration": 0.5
+      },
+      {
+        "midi": 64,
+        "beat": 42,
+        "duration": 1
+      },
+      {
+        "midi": 62,
+        "beat": 43,
+        "duration": 1
+      },
+      {
+        "midi": 60,
+        "beat": 44,
+        "duration": 1
+      },
+      {
+        "midi": 62,
+        "beat": 45,
+        "duration": 1
+      },
+      {
+        "midi": 55,
+        "beat": 46,
+        "duration": 2
+      },
+      {
+        "midi": 64,
+        "beat": 48,
+        "duration": 1
+      },
+      {
+        "midi": 64,
+        "beat": 49,
+        "duration": 1
+      },
+      {
+        "midi": 65,
+        "beat": 50,
+        "duration": 1
+      },
+      {
+        "midi": 67,
+        "beat": 51,
+        "duration": 1
+      },
+      {
+        "midi": 67,
+        "beat": 52,
+        "duration": 1
+      },
+      {
+        "midi": 65,
+        "beat": 53,
+        "duration": 1
+      },
+      {
+        "midi": 64,
+        "beat": 54,
+        "duration": 1
+      },
+      {
+        "midi": 65,
+        "beat": 55,
+        "duration": 0.5
+      },
+      {
+        "midi": 62,
+        "beat": 55.5,
+        "duration": 0.5
+      },
+      {
+        "midi": 60,
+        "beat": 56,
+        "duration": 1
+      },
+      {
+        "midi": 60,
+        "beat": 57,
+        "duration": 1
+      },
+      {
+        "midi": 62,
+        "beat": 58,
+        "duration": 1
+      },
+      {
+        "midi": 64,
+        "beat": 59,
+        "duration": 1
+      },
+      {
+        "midi": 62,
+        "beat": 60,
+        "duration": 1.5
+      },
+      {
+        "midi": 60,
+        "beat": 61.5,
+        "duration": 0.5
+      },
+      {
+        "midi": 60,
+        "beat": 62,
+        "duration": 2
+      }
+    ],
+    "chords": [
+      [
+        0,
+        "C"
+      ],
+      [
+        4,
+        "G"
+      ],
+      [
+        8,
+        "C"
+      ],
+      [
+        12,
+        "G"
+      ],
+      [
+        16,
+        "C"
+      ],
+      [
+        20,
+        "G"
+      ],
+      [
+        24,
+        "C"
+      ],
+      [
+        26,
+        "G"
+      ],
+      [
+        28,
+        "G"
+      ],
+      [
+        29.5,
+        "C"
+      ],
+      [
+        32,
+        "G"
+      ],
+      [
+        34,
+        "C"
+      ],
+      [
+        36,
+        "G"
+      ],
+      [
+        38,
+        "C"
+      ],
+      [
+        40,
+        "G"
+      ],
+      [
+        42,
+        "C"
+      ],
+      [
+        44,
+        "G"
+      ],
+      [
+        48,
+        "C"
+      ],
+      [
+        52,
+        "G"
+      ],
+      [
+        56,
+        "C"
+      ],
+      [
+        60,
+        "G7"
+      ],
+      [
+        61.5,
+        "C"
+      ]
+    ],
+    "chart": {
+      "C": [
+        36,
+        48,
+        52,
+        55
+      ],
+      "G": [
+        43,
+        50,
+        55,
+        59
+      ],
+      "Am": [
+        45,
+        52,
+        57,
+        60
+      ],
+      "D": [
+        38,
+        50,
+        54,
+        57
+      ],
+      "G7": [
+        43,
+        50,
+        53,
+        59
+      ]
+    },
+    "source": "用户提供谱图；演奏16小节一遍，不加开头六小节等待、不展开反复；保留第12至13小节连音和第14小节旋律变化。"
+  },
+  "validation": {
+    "peak": 0.7152808886929324,
+    "rms": 0.1,
+    "humanListening": "pending"
+  },
+  "programChanged": false
+}

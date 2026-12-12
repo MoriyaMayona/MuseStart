@@ -1,0 +1,32 @@
+{
+  "pianoKeys": [
+    "Tab",
+    "q",
+    "w",
+    "e",
+    "r",
+    "t",
+    "y",
+    "u",
+    "i",
+    "o",
+    "p",
+    "[",
+    "]",
+    "\\"
+  ],
+  "chordKeys": [
+    "z",
+    "x",
+    "c",
+    "v",
+    "b",
+    "n",
+    "m",
+    ","
+  ],
+  "allPianoPressReleasePassed": true,
+  "allChordTriggersPassed": true,
+  "textInputDoesNotPlay": true,
+  "realHardware": "not used"
+}

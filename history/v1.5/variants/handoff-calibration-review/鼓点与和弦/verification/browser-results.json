@@ -1,0 +1,12 @@
+{
+  "checks": [],
+  "errors": [
+    "Assistant is not defined"
+  ],
+  "limits": [
+    "未配置真实对话/STT密钥；语音链路用明确标注的测试供应商验证，不代表真实识别或API可用。",
+    "自动化不代替真人听感和真实手机触摸验收。"
+  ],
+  "passed": false,
+  "failure": "page.waitForFunction: ReferenceError: Assistant is not defined\n    at eval (eval at predicate (eval at evaluate (:290:30)), <anonymous>:1:32)\n    at predicate (eval at evaluate (:290:30), <anonymous>:7:23)\n    at next (eval at evaluate (:290:30), <anonymous>:29:29)\n    at eval (eval at evaluate (:290:30), <anonymous>:42:9)\n    at UtilityScript.evaluate (<anonymous>:292:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)\n    at D:\\大三上\\交互技术\\仿真演示\\handoff-calibration-review\\鼓点与和弦\\tests\\browser.cjs:7:181"
+}

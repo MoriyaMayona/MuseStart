@@ -1,0 +1,550 @@
+[
+  {
+    "path": "ark_chat.py",
+    "sha256": "8750cb67937a14c61ad29fbdd3b8f61af8eeec842b5f802666bad20f5fb1432c"
+  },
+  {
+    "path": "compile-full-controller.py",
+    "sha256": "adce7018641c3aefd594fc461b25a408ad7f5d9e91cea4d4ba18c0ba85f92ae6"
+  },
+  {
+    "path": "css\\app.css",
+    "sha256": "576663d23bcdf2b5685322958b009476c9daeeae1b110c36b98253bc1ecdbf35"
+  },
+  {
+    "path": "docs\\豆包产品知识.md",
+    "sha256": "eb07f69f644bcac8368ee2c28e9998073b22c647b5bf60ae7a852c558293b628"
+  },
+  {
+    "path": "doubao.py",
+    "sha256": "a44052ac4ea57193040b40394778212915c5a1140a12130e8616392bcda70c14"
+  },
+  {
+    "path": "firmware\\Drum32_GPIO8_11\\Drum32_GPIO8_11.ino",
+    "sha256": "c4206737990e1d9c0ceb998c192be9cca4ee18457b6f10d5bed07f4623091d7a"
+  },
+  {
+    "path": "firmware\\FullController\\build\\esp32.esp32.esp32s3\\boot_app0.bin",
+    "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+  },
+  {
+    "path": "firmware\\FullController\\build\\esp32.esp32.esp32s3\\build.options.json",
+    "sha256": "2cf5a987e575a0eb6fd3cfa056e9c130cd30f551029bbc2d32a1a774ed5a17e4"
+  },
+  {
+    "path": "firmware\\FullController\\build\\esp32.esp32.esp32s3\\flash_args",
+    "sha256": "783f20325ec3bcbcb5acc159c4ea711d34fd1763b8a4282db32198b3f7b25fd3"
+  },
+  {
+    "path": "firmware\\FullController\\build\\esp32.esp32.esp32s3\\FullController.ino.bin",
+    "sha256": "8e26b27ca6d75776b4b63d2208190801c13a64a913e21343c1c637c271877de0"
+  },
+  {
+    "path": "firmware\\FullController\\build\\esp32.esp32.esp32s3\\FullController.ino.bootloader.bin",
+    "sha256": "b41be55ae9a52aeeb21645c51b86c14027f84c2c91bf67bee6aa0e1b15d18e8b"
+  },
+  {
+    "path": "firmware\\FullController\\build\\esp32.esp32.esp32s3\\FullController.ino.elf",
+    "sha256": "aa70aea0f4fc8e06507527d205b86b815e0ce358e89f5a824f911857d2d06f8c"
+  },
+  {
+    "path": "firmware\\FullController\\build\\esp32.esp32.esp32s3\\FullController.ino.map",
+    "sha256": "7d8a00f6e2bd68f1ab2f72184cf23b3952f695a0554c86b200344d9bfc762b43"
+  },
+  {
+    "path": "firmware\\FullController\\build\\esp32.esp32.esp32s3\\FullController.ino.merged.bin",
+    "sha256": "e6ee344b22c0e9295184d6d943b9ef2d55d3af79caee129f95a06a105246ee01"
+  },
+  {
+    "path": "firmware\\FullController\\build\\esp32.esp32.esp32s3\\FullController.ino.partitions.bin",
+    "sha256": "148b959cbff1c38aa8e1d5c0ba9d612c54997b945e56a63f41223eef650653a1"
+  },
+  {
+    "path": "firmware\\FullController\\build\\esp32.esp32.esp32s3\\partitions.csv",
+    "sha256": "2683fd26b661bc909dcb8a9f05723d36c4000f9396995941a278fda409b753f7"
+  },
+  {
+    "path": "firmware\\FullController\\build\\esp32.esp32.esp32s3\\sdkconfig",
+    "sha256": "abb8abcf2dc98e7d3962de6dabe535160d34b64756ae267d78dd86a38a3764d0"
+  },
+  {
+    "path": "firmware\\FullController\\Controls.h",
+    "sha256": "5801003dbdcad56388d93f966a30099006ee59e4e13695b1ee68b89237d74b8d"
+  },
+  {
+    "path": "firmware\\FullController\\FullController.ino",
+    "sha256": "62bb75c7125499bfe0a4a137ee66c41d741dd0fda08f919cdf70e5e93684d7aa"
+  },
+  {
+    "path": "firmware\\FullController\\FullMcp.h",
+    "sha256": "bac9006c0c0caa91c776d6be7ae0ffd53abaca7f1d709dfa9e686c74cb502c33"
+  },
+  {
+    "path": "firmware\\FullController\\Pinout.h",
+    "sha256": "815ce4473ae071cc4a641b5763bae8aa396a77db7d02f19789c8618ada5fe264"
+  },
+  {
+    "path": "firmware\\FullController\\PotValue.h",
+    "sha256": "e39043ce61975a98201ddf01c23ca855b66a7cce5dbff855880f798436f2248c"
+  },
+  {
+    "path": "firmware\\MEGA14\\MEGA14.ino",
+    "sha256": "86654ef63ce5d0ab2328868a06ce3060552583f1e8635e6dba0fd8972feb9c1a"
+  },
+  {
+    "path": "index.html",
+    "sha256": "fdac02be4890f553312a0e601f30ffd3dc66092d1456e2f20a412d7f6b082710"
+  },
+  {
+    "path": "js\\app.js",
+    "sha256": "f95b0908ef1274c9142ab0ba60b65f0367d1c987b5e4c37591b464742602580d"
+  },
+  {
+    "path": "js\\assistant.js",
+    "sha256": "b3a256345e92e211690baade6770f9822bbc80c6d0683b51184877bfb207fd39"
+  },
+  {
+    "path": "js\\balance.js",
+    "sha256": "3698bac051e3135f30627dcc4f0a44518161d3968dc7e7585c1ae3cd8f751c63"
+  },
+  {
+    "path": "js\\chord-data.js",
+    "sha256": "15575c6a6a17ae66e10ac1434e868aef4976276c007150b62dc30595a06ed09a"
+  },
+  {
+    "path": "js\\chord-rules.js",
+    "sha256": "cc45f57f77c4276de6d0e9282873f4d981243846a130fec54076ac30bda83ec2"
+  },
+  {
+    "path": "js\\chord-ui.js",
+    "sha256": "f28356f19ee2a46d1484125be45381ef1e32bd99073d121e3d28c374146af8f1"
+  },
+  {
+    "path": "js\\demo-loops.js",
+    "sha256": "6fa70b73205f23ee3e7a233c82c2274e8e99f69751f238c9ba3dae27d3db37d4"
+  },
+  {
+    "path": "js\\doubao-bootstrap.js",
+    "sha256": "3c7f2d9a96f34c0f990dfec3747cd5b75403b9133aa0c15a671441b322434b56"
+  },
+  {
+    "path": "js\\full-hardware-input.js",
+    "sha256": "39fa15417c4047b9161cf18bf9989a44ee35ba7f414fcde3de70ab01cfe1c554"
+  },
+  {
+    "path": "js\\hardware-diagnostics.js",
+    "sha256": "dbf8566a3fdbd5211e25992ff26020d44a88fbff9716cc2f6c9d12b207391220"
+  },
+  {
+    "path": "js\\hardware.js",
+    "sha256": "ebdcad65dd42d53c3d7b6b0434b64b24e7e92a0777de1a29f26c2805a45b2df4"
+  },
+  {
+    "path": "js\\kits.js",
+    "sha256": "c6d24968e495bf39d616e6c1f8845dd1767629b0b8333590730830eebe6875b1"
+  },
+  {
+    "path": "js\\legacy-patterns.js",
+    "sha256": "f75e45dab3bf8e1ef5ad01438ca925e75ab9914395d164a42235596c7d683695"
+  },
+  {
+    "path": "js\\matrix-serial.js",
+    "sha256": "290b9b5aa8d9a9da51e17622aa0c1bc8bd8e74c3307bed0a38276cbbdcdbf920"
+  },
+  {
+    "path": "js\\matrix-test-input.js",
+    "sha256": "edb4ec29d54ef3fdf413ecb66ab53db2490fd4f58f299be6e56b5e86b2b3dad3"
+  },
+  {
+    "path": "js\\project-serial.js",
+    "sha256": "47570c627711a7e2a8755ddf2c1ba78427edab77f122147aeda70d37373ea527"
+  },
+  {
+    "path": "js\\project-studio.js",
+    "sha256": "51f7071495245f8d5d59e6d5ddf2fc8ea63ae70bccf993d3f8c6e884d3461c74"
+  },
+  {
+    "path": "js\\sample-bank.js",
+    "sha256": "a7e8821af1003f4c99f10c712e95bdb060678c86acda41c8f4376dcbecc87945"
+  },
+  {
+    "path": "js\\song-lesson.js",
+    "sha256": "c4124e0cfa4c4d78bebcbc39d55832f402a87aa4581d8386d61541ea94eacad0"
+  },
+  {
+    "path": "js\\synth-engine.js",
+    "sha256": "945fa30dfb32bd795ae7b6a8677df1b7f35fbdbae25f0f186d28a2bed1b00807"
+  },
+  {
+    "path": "js\\utils.js",
+    "sha256": "2016e7543cef2ad8f961585f7fd217579b352e6ae0a49581f1d517486621a664"
+  },
+  {
+    "path": "js\\voice-service.js",
+    "sha256": "09eefdac7edf42e7e4571f14b769de6bed5339ebc2330db431f8544239a2dcc6"
+  },
+  {
+    "path": "launch.py",
+    "sha256": "f7fc701f44e312ada0bf3c259e86255e105847e25c967535426f0fa924a49329"
+  },
+  {
+    "path": "requirements.txt",
+    "sha256": "787277474ff6967484dc95e414e00169a367391f87abf9d6de7fd13e5c19df5a"
+  },
+  {
+    "path": "server.py",
+    "sha256": "29615a57af7cd18221d33eb7bdb1695987f60ff1bd693c8c79b8d8df1e807e68"
+  },
+  {
+    "path": "static\\doubao.mjs",
+    "sha256": "3431be78b4bf9a43f878866d3e91212afdc04b131e2deddb39ba1c94467d5ee6"
+  },
+  {
+    "path": "static\\key-guide.mjs",
+    "sha256": "33a13d5888521c5202529c59d02112a805ef1798a3fbe90cd2c0b48fbc704a0f"
+  },
+  {
+    "path": "static\\sample-acoustic_grand_piano.json",
+    "sha256": "72ccd735d9cbb81b82becf0f2b61aeb6683d2fd5ba2f78288eddb688aabe866c"
+  },
+  {
+    "path": "static\\sample-acoustic_guitar_nylon.json",
+    "sha256": "8d98a2d8bd940de8a814bb974e2dfb341b9cd663e73da79a0237d3c476969f73"
+  },
+  {
+    "path": "static\\sample-alto_sax.json",
+    "sha256": "89879bbd2375e8c4c66ea0632570edb11a137b67f8d317e699841d109393e7dd"
+  },
+  {
+    "path": "static\\sample-catalog.json",
+    "sha256": "073fef168b1c4b09ba37627d6c700a36b79819005aac864025153caf18743785"
+  },
+  {
+    "path": "static\\sample-cello.json",
+    "sha256": "5185919efa315e07b7d082f5e34fba6a953317fb182a71dce1b7c82224ff275e"
+  },
+  {
+    "path": "static\\sample-clarinet.json",
+    "sha256": "989ca8ae6989a3cca50277795f70a741f7fec34969f30635f411be3f1c7cdca8"
+  },
+  {
+    "path": "static\\sample-electric_piano_1.json",
+    "sha256": "f16e42e368f22032950af3dd3fb30f70de9937de98adae832f0c2f6495adcecf"
+  },
+  {
+    "path": "static\\sample-flute.json",
+    "sha256": "dc3789513938afd085a67e18c79556620aea955af5f848aef22435a95f490cc5"
+  },
+  {
+    "path": "static\\sample-harmonica.json",
+    "sha256": "cf6ad3576759d9e77c996389201cff82cb116df5f78d47eb6d01d7154a9b9b18"
+  },
+  {
+    "path": "static\\sample-string_ensemble_1.json",
+    "sha256": "46483059cbe20e88a64c2de3104f3ec51783e200422a8ccc05168cb7d7b68baa"
+  },
+  {
+    "path": "static\\sample-trumpet.json",
+    "sha256": "f9a6278f4ff3e57f6ca20b548be6f2cf79a523ec2ee7b5ddcd5dd57e2edffcef"
+  },
+  {
+    "path": "static\\sample-vibraphone.json",
+    "sha256": "32520b33acd93aa56897e58b7b9d46c2285b2906e08e1700a7e811f5db6103d9"
+  },
+  {
+    "path": "static\\sample-violin.json",
+    "sha256": "2eeb9539b2ffbc36dcbcd65b96163d138aef129d1b1f296f0f12c556513aff50"
+  },
+  {
+    "path": "static\\tools.json",
+    "sha256": "7897ba07adc9e0a5c9e363d05f44365716bb77cd002ad7e86b1833d24f0d44e1"
+  },
+  {
+    "path": "static\\voice-codec.mjs",
+    "sha256": "ff6fc06ab3183b75544528a8ca028cfeacd37865e9d1785ea3835fe754706374"
+  },
+  {
+    "path": "static\\voice-controls.mjs",
+    "sha256": "0063ed6d091991a43b46d75e5bf2a492ee8a7413989d12718860d2dc83fb27d4"
+  },
+  {
+    "path": "static\\voice-state.mjs",
+    "sha256": "95a61552db206cdcd7bde170f44d075c06a998fb9e319b8ba69a71e609b05d3b"
+  },
+  {
+    "path": "static\\voice-worklet.mjs",
+    "sha256": "9dcc1b894930a8a23af045fdafb9f1dc4a3ca97bc1ab28e87eb89c7e4331c277"
+  },
+  {
+    "path": "static\\workstation-assistant.mjs",
+    "sha256": "1ca815555da71d96a0c63298c1c073d81f2fb061671d281db61a27e38dbed264"
+  },
+  {
+    "path": "studio_config.py",
+    "sha256": "1db71c4c8c474fee7d6b4fd8673d0465ffacee2b4d7402e454630a3f8a4bffb5"
+  },
+  {
+    "path": "studio_tools.py",
+    "sha256": "c0fdd45ad1e6e86d5a2e53857ac4ca494c6d831fa47340550fc6a0564441b7d5"
+  },
+  {
+    "path": "vendor\\websockets\\asyncio\\async_timeout.py",
+    "sha256": "8cc28c41c54a5ad9f4f67ea5a9e7ea769498a0c4653f8124eb446327a07a11ca"
+  },
+  {
+    "path": "vendor\\websockets\\asyncio\\client.py",
+    "sha256": "b4cd08e3845ae68d153537478bbf91a17f120c11d956919e67c83d5f01ad5468"
+  },
+  {
+    "path": "vendor\\websockets\\asyncio\\compatibility.py",
+    "sha256": "95de65a5b06027c606022ded73584c888c6e2de4160e0ea928360155b490325e"
+  },
+  {
+    "path": "vendor\\websockets\\asyncio\\connection.py",
+    "sha256": "46fc59a447e3e0214c334b365818bd439786a50f71c6b76565564ead450b8a78"
+  },
+  {
+    "path": "vendor\\websockets\\asyncio\\messages.py",
+    "sha256": "e69bc5122b3a74fd3118b9a8b45646c683c9d6b97d8bb935b3ce62fc76b84eb6"
+  },
+  {
+    "path": "vendor\\websockets\\asyncio\\router.py",
+    "sha256": "f7ccb76112ad5a89a37e870b3d8cf88c6c14e9bbcbf53378780972bca99426ba"
+  },
+  {
+    "path": "vendor\\websockets\\asyncio\\server.py",
+    "sha256": "1b4712252a7adeedfb4bb7143e68442563dd56297b3450ed097473210571cc55"
+  },
+  {
+    "path": "vendor\\websockets\\asyncio\\__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "vendor\\websockets\\auth.py",
+    "sha256": "359eb4ce8135d309256e8047ce3e16a1ff69895074f633b56c39ff28737c65c1"
+  },
+  {
+    "path": "vendor\\websockets\\cli.py",
+    "sha256": "74452b5cdea33aad3e1d96ddba3a6f1074d8d96b004d25f617a733196342fb9f"
+  },
+  {
+    "path": "vendor\\websockets\\client.py",
+    "sha256": "1deec122fbd31b361b1e6a7a1f7d4feb8c0b80644802da7cec286dd30768fea2"
+  },
+  {
+    "path": "vendor\\websockets\\connection.py",
+    "sha256": "b88462e63792df35485aaf037040c93e8bacad835322d3ded22a0ac41af684eb"
+  },
+  {
+    "path": "vendor\\websockets\\datastructures.py",
+    "sha256": "77b5909846532dfe62fbf49d111e9633ec07d68eeee16b3649902fdb0726fb0f"
+  },
+  {
+    "path": "vendor\\websockets\\exceptions.py",
+    "sha256": "a72af36da26b49d9b07743eb50a8583517c529639c591f7746985cb50cca363f"
+  },
+  {
+    "path": "vendor\\websockets\\extensions\\base.py",
+    "sha256": "25ed553011eaeff82aab989db02a8c3c3f3b088ea6ef3a434918ff9422f7ed17"
+  },
+  {
+    "path": "vendor\\websockets\\extensions\\permessage_deflate.py",
+    "sha256": "eaee16197dff93d4b39470074ae58bc398528f3ac81fbd7546c17c35c9b3810b"
+  },
+  {
+    "path": "vendor\\websockets\\extensions\\__init__.py",
+    "sha256": "1dd41a4213959024794495512971b95e66fa70ca4084b68a8118a4611cceeb81"
+  },
+  {
+    "path": "vendor\\websockets\\frames.py",
+    "sha256": "99e3d1920e9929d5af3d93ae11d105561a07b0bb92f00a65fb5bd06dc8fdd1ed"
+  },
+  {
+    "path": "vendor\\websockets\\headers.py",
+    "sha256": "d9715b504d01cc421fb41476292db281e491218ccf07e6beab7e637dd719d4c0"
+  },
+  {
+    "path": "vendor\\websockets\\http.py",
+    "sha256": "a5099dcd18982bf4ae8b0bd722b3ffaec259023f2d188a25efa7bf4efb0f52b8"
+  },
+  {
+    "path": "vendor\\websockets\\http11.py",
+    "sha256": "6e0ead9f3df7144a75d72426326dc3532307ce8e72f65f3884f26636fca60ccb"
+  },
+  {
+    "path": "vendor\\websockets\\imports.py",
+    "sha256": "a05756931ca98ff762baa9de46e0393961172cc43aa40b63fab2aa154e8f99d8"
+  },
+  {
+    "path": "vendor\\websockets\\legacy\\auth.py",
+    "sha256": "c082c8244dbc62c40a99071674f33399d33fd12c3aef876a528d971aac94bc7e"
+  },
+  {
+    "path": "vendor\\websockets\\legacy\\client.py",
+    "sha256": "a78230fabf3fd074e5d299ca0f15e6ce981d03c1074945975a44b886dc827ad9"
+  },
+  {
+    "path": "vendor\\websockets\\legacy\\exceptions.py",
+    "sha256": "2abbd4108df50d466cde097a33e43e760b129ec317cd4fdb0d1b8753a01c29b7"
+  },
+  {
+    "path": "vendor\\websockets\\legacy\\framing.py",
+    "sha256": "5f851d6a1b31ce61da43de8b73587527160642695d2779500130082013cc435b"
+  },
+  {
+    "path": "vendor\\websockets\\legacy\\handshake.py",
+    "sha256": "091471909f7a4c8816ba83082f48a89788e9e17ee594c03c6ee5f881fa344b01"
+  },
+  {
+    "path": "vendor\\websockets\\legacy\\http.py",
+    "sha256": "38fbbf5258c5247ef89f193957e8e738e92acdd5dca49e8cd0bca7229b99ef8d"
+  },
+  {
+    "path": "vendor\\websockets\\legacy\\protocol.py",
+    "sha256": "38570014727ca458fbe2e3462236f27aa4a45125c9841c0c7f174a1700494050"
+  },
+  {
+    "path": "vendor\\websockets\\legacy\\server.py",
+    "sha256": "55a89beab10597f5e49acf2e40e6e1d76bb49dda263a216438bb4d6a5460f959"
+  },
+  {
+    "path": "vendor\\websockets\\legacy\\__init__.py",
+    "sha256": "552e6644fee84b791709c5d7ec5def3d42e65cf162e1573229b9eff0b935f0c6"
+  },
+  {
+    "path": "vendor\\websockets\\protocol.py",
+    "sha256": "ae60727926d9adc11b008dadb934ef19f283ed283b8e7bf03ae3abfec46d63cf"
+  },
+  {
+    "path": "vendor\\websockets\\proxy.py",
+    "sha256": "571e8286f4256af019d83933966a04c392397bb6a50ea0422128bfc59a2d012d"
+  },
+  {
+    "path": "vendor\\websockets\\py.typed",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "vendor\\websockets\\server.py",
+    "sha256": "bd07438779b6064abbe78398b42f7521d906c1271316c51ec64c89b68abda78d"
+  },
+  {
+    "path": "vendor\\websockets\\speedups.c",
+    "sha256": "7163eff04d092974a7795f1bef7d9dc0d11bc83e495892b3c88e5baa61a25da6"
+  },
+  {
+    "path": "vendor\\websockets\\speedups.cp313-win_amd64.pyd",
+    "sha256": "dc38d5de91b62022b3bf46b909136076d227e712c2f857c6ce886df7020190da"
+  },
+  {
+    "path": "vendor\\websockets\\speedups.pyi",
+    "sha256": "c49530b0c2dcd75b07d7d96f9f1966bb044e488c7341876f37742de734b4ebbe"
+  },
+  {
+    "path": "vendor\\websockets\\streams.py",
+    "sha256": "317881d9dea636c0111577705ea55ad861ea6fcc02c66d2772ab713dc7431689"
+  },
+  {
+    "path": "vendor\\websockets\\sync\\client.py",
+    "sha256": "10eae65d2d5685e6c0e9bb03c5e26a3a3d3e4908c5e99d159e9e7f0e55293d61"
+  },
+  {
+    "path": "vendor\\websockets\\sync\\connection.py",
+    "sha256": "2a00c08d7a1a827359e605ee2c46c7c449ac0b2a9844c931238083e99b056a23"
+  },
+  {
+    "path": "vendor\\websockets\\sync\\messages.py",
+    "sha256": "0c8cb26cf0d4888cc2ebebaf4aa73753b1630ced41ea994030fad981a41fd9dd"
+  },
+  {
+    "path": "vendor\\websockets\\sync\\router.py",
+    "sha256": "4d5b0c5cdd1223288fe5297d371542e0ebf2fbcf053db1504c6415c394a33984"
+  },
+  {
+    "path": "vendor\\websockets\\sync\\server.py",
+    "sha256": "464c4670e98f2fd361cc19a3b3f8c008b1b93a7f28e75821a76c27dd763f0f38"
+  },
+  {
+    "path": "vendor\\websockets\\sync\\utils.py",
+    "sha256": "260415c4efcd7105d977c9ba843797a5243fb8de86605f2ef572c767b9acbf79"
+  },
+  {
+    "path": "vendor\\websockets\\sync\\__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "vendor\\websockets\\typing.py",
+    "sha256": "1541b29fd0aace504dbdf0935341a6ef927420a631105716472c8a0e91936ba4"
+  },
+  {
+    "path": "vendor\\websockets\\uri.py",
+    "sha256": "82884caf8edb68a19f8e1c9db1a384d6c73c147ffb07c7f5d1276e9cda98da9d"
+  },
+  {
+    "path": "vendor\\websockets\\utils.py",
+    "sha256": "e62b64d311e1b3bf1fc399d0c2faf3bf6d6e305478235dda1759e4cfaf3b84c8"
+  },
+  {
+    "path": "vendor\\websockets\\version.py",
+    "sha256": "2c2b78de75182801695e39fca9450862ab0fd975eca25fc7a9bec2a084c4d471"
+  },
+  {
+    "path": "vendor\\websockets\\__init__.py",
+    "sha256": "8276756bcaa1ad65550a569fee51aa91255000f3e6f9c499de4df9db97e8cda6"
+  },
+  {
+    "path": "vendor\\websockets\\__main__.py",
+    "sha256": "87542982f474f2d3ba4df407bb248a2a04224155d522841128b131e6c561b7f3"
+  },
+  {
+    "path": "vendor\\websockets-16.0.dist-info\\entry_points.txt",
+    "sha256": "0e7867e1d9b912c23864c02c1e574617a0b005766b1979d1edc9cadbe5d1ef36"
+  },
+  {
+    "path": "vendor\\websockets-16.0.dist-info\\INSTALLER",
+    "sha256": "ceebae7b8927a3227e5303cf5e0f1f7b34bb542ad7250ac03fbcde36ec2f1508"
+  },
+  {
+    "path": "vendor\\websockets-16.0.dist-info\\licenses\\LICENSE",
+    "sha256": "0f44514998aca209d3482d10204a8adf2aa4296ff157a36a5c0922f2280632d3"
+  },
+  {
+    "path": "vendor\\websockets-16.0.dist-info\\METADATA",
+    "sha256": "918b2fe38207665a087398b54267e77c9d643ce7706410016c9ef6a88b6e3030"
+  },
+  {
+    "path": "vendor\\websockets-16.0.dist-info\\RECORD",
+    "sha256": "18533a719bed774b3d2e97551cfa14030556f5faf3a1085b689bdbbaa6fa9ba3"
+  },
+  {
+    "path": "vendor\\websockets-16.0.dist-info\\REQUESTED",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "vendor\\websockets-16.0.dist-info\\top_level.txt",
+    "sha256": "08ca5d2a49712acbd980283296dc5458e1e26d95d9d6e60856971af71b10f079"
+  },
+  {
+    "path": "vendor\\websockets-16.0.dist-info\\WHEEL",
+    "sha256": "a95d0420f9638f55c2fefb926ad4568e7d369d9233dcdd6df23b19cfb1c1af65"
+  },
+  {
+    "path": "verification\\full-controller\\compile.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "交接说明.md",
+    "sha256": "f47d656a28d8ffd085901de9ad622d162bd857521275273f166c8053617c929b"
+  },
+  {
+    "path": "启动工作台.bat",
+    "sha256": "91ab5b7648bad7c630aa6d2862456cea699bf8139b2da05e7c7c65466924cc69"
+  },
+  {
+    "path": "文件校验.json",
+    "sha256": "b9d1a33b9d590aed350a413b19297de315c1057bcb00b3251dd10fc372ad1b84"
+  },
+  {
+    "path": "鼓点与和弦_最新接线说明书.docx",
+    "sha256": "319965303939a6049ea69fca6a2cf072395902b98f5904e27d863858c5339337"
+  }
+]

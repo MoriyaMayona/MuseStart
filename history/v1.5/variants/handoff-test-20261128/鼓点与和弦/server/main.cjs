@@ -1,0 +1,2 @@
+// Compatibility entry only; production now runs the supplied Python/Doubao stack.
+const {spawn}=require('node:child_process');const path=require('node:path');const child=spawn(process.env.PYTHON||'python',[path.resolve(__dirname,'../launch.py'),...process.argv.slice(2)],{cwd:path.resolve(__dirname,'..'),stdio:'inherit',windowsHide:true});child.on('error',()=>{console.error('Python未能启动，请检查Python 3.12及PATH。');process.exitCode=1});child.on('exit',code=>process.exitCode=code||0);process.on('SIGINT',()=>child.kill());

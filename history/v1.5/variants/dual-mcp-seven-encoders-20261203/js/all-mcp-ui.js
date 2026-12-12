@@ -1,0 +1,1 @@
+for(const id of ['connectMega','disconnectMega','megaState'])document.getElementById(id)?.remove();document.getElementById('connectHardware').textContent='连接整机ESP32（全部MCP）';

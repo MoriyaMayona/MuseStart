@@ -1,0 +1,11 @@
+{
+  "visibleModes": 5,
+  "allFiveModeEntriesWork": true,
+  "teachingRequiresPlay": true,
+  "headerButtonCount": 4,
+  "pianoKeys": 14,
+  "chordKeys": 8,
+  "matrixKeys": 32,
+  "openingMenuCannotInterruptCapture": true,
+  "errors": []
+}

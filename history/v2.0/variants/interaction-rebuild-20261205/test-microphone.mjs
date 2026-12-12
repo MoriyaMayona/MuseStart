@@ -1,0 +1,27 @@
+import assert from 'node:assert/strict';
+import {MicrophoneResource} from './static/microphone-resource.mjs';
+import {DoubaoVoice} from './static/doubao.mjs';
+let streams=[];
+function createStream(){const track={readyState:'live',enabled:true,muted:false,stop(){this.readyState='ended'}};const stream={getAudioTracks:()=>[track],getTracks:()=>[track]};streams.push(stream);return stream}
+const resource=new MicrophoneResource(async()=>createStream());
+const first=await resource.acquire();for(let i=0;i<20;i++){resource.setEnabled(false);assert.equal(first.getAudioTracks()[0].enabled,false);assert.equal(await resource.acquire(),first)}assert.equal(resource.requests,1);
+first.getAudioTracks()[0].stop();assert.notEqual(await resource.acquire(),first);assert.equal(resource.requests,2);resource.release();assert.equal(resource.live(),false);
+let finish;const canceled=new MicrophoneResource(()=>new Promise(r=>finish=r));const pending=canceled.acquire();canceled.release();const late=createStream();finish(late);await assert.rejects(pending,/取消/);assert.equal(late.getAudioTracks()[0].readyState,'ended');
+Object.defineProperty(globalThis,'navigator',{value:{mediaDevices:{getUserMedia:async()=>createStream()}},configurable:true});
+globalThis.location={protocol:'http:',hostname:'127.0.0.1'};
+globalThis.AudioContext=class{constructor(){this.state='running';this.audioWorklet={addModule:async()=>{}};this.destination={}}createGain(){return {gain:{value:0,setTargetAtTime(){}},connect(){}}}resume(){return Promise.resolve()}createMediaStreamSource(){return {connect(){},disconnect(){}}}close(){this.state='closed';return Promise.resolve()}};
+globalThis.AudioWorkletNode=class{constructor(){this.port={}}connect(){}disconnect(){}};
+globalThis.WebSocket=class{static OPEN=1;constructor(){this.readyState=1;this.bufferedAmount=0;this.messages=[];setTimeout(()=>this.onopen?.(),0)}send(raw){const e=JSON.parse(raw);this.messages.push(e);if(e.type==='start')setTimeout(()=>this.onmessage?.({data:JSON.stringify({type:'session.created'})}),0)}close(){this.readyState=3}};
+const voice=new DoubaoVoice({settings:async()=>({configured:true,wsPort:9999,token:'test'}),context:()=>({}),status(){},error(){},duck(){},chat(){return {textContent:''}}});
+await voice.start();const stream=voice.stream;
+voice.mic.port.onmessage({data:new Int16Array(160).buffer});const audioCount=()=>voice.ws.messages.filter(e=>e.type==='audio').length;assert.equal(audioCount(),1);voice.toggleMute();voice.mic.port.onmessage({data:new Int16Array(160).buffer});assert.equal(audioCount(),1);voice.toggleMute();
+for(let i=0;i<20;i++){voice.toggleMute();assert.equal(voice.manualMuted,true);assert.equal(stream.getAudioTracks()[0].enabled,false);voice.toggleMute();assert.equal(voice.stream,stream)}assert.equal(voice.capture.requests,1);
+voice.fail('模拟网络断开','TEST');assert.equal(voice.capture.live(),true);assert.equal(voice.capture.snapshot().enabled,false);await voice.start();assert.equal(voice.stream,stream);assert.equal(voice.capture.requests,1);
+voice.question='old';voice.interrupt();voice.lastInbound=Date.now()-600000;voice.handle({type:'conversation.item.input_audio_transcription.completed',text:'我回来了'});assert.equal(voice.suppress,false);voice.handle({type:'response.output_audio.started',question_id:'old'});assert.equal(voice.acceptAudio,false);voice.handle({type:'response.output_audio.started',question_id:'new'});assert.equal(voice.acceptAudio,true);voice.handle({type:'response.canceled'});assert.equal(voice.acceptAudio,true);voice.handle({type:'response.done',question_id:'new'});
+voice.setMuted(true);await voice.resumeListening();assert.equal(voice.manualMuted,false);assert.equal(voice.suppress,false);assert.equal(voice.capture.requests,1);
+voice.fail('模拟长停顿后服务关闭','UPSTREAM_NETWORK');await new Promise(resolve=>setTimeout(resolve,1300));assert.equal(voice.active,true);assert.equal(voice.capture.requests,1);
+let recovered=0;voice.hooks.recovery=()=>recovered++;
+voice.speak('测试缺少音频和结束事件');voice.handle({type:'response.output_audio.started',question_id:'stalled'});voice.lastProgress=Date.now()-19000;voice.watchdog();assert.equal(recovered,1);assert.equal(voice.cueText,null);assert.equal(voice.suppress,false);
+voice.memory.add('user','我在练习和弦，喜欢先听唱名');voice.completedTurns=20;voice.lastProgress=Date.now()-3000;voice.transcribing=false;voice.watchdog();await new Promise(r=>setTimeout(r,2700));assert.equal(voice.active,true);assert.equal(voice.capture.requests,1);assert(voice.context().dialogueMemory.recent.some(x=>x.text.includes('先听唱名')));
+voice.stop();assert.equal(stream.getAudioTracks()[0].readyState,'ended');
+console.log('PASS: 20轮静音恢复仅获取一次；网络重连复用；真正结束释放；轨道结束重新获取；取消迟到授权释放。模拟环境不代表实机免弹窗。');

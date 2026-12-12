@@ -1,0 +1,22 @@
+import {createRequire} from 'node:module';
+import {resolve} from 'node:path';
+import {readFile,writeFile} from 'node:fs/promises';
+import assert from 'node:assert/strict';
+const require=createRequire(import.meta.url),{chromium}=require('C:/Users/moria/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright-core');
+const queued=process.argv.includes('--queue'),wave=await readFile('tests/tmp/online-voice.wav'),duration=(wave.length-44)/32000;
+const browser=await chromium.launch({executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true,args:['--autoplay-policy=no-user-gesture-required','--use-fake-device-for-media-stream','--use-fake-ui-for-media-stream','--use-file-for-fake-audio-capture='+resolve('tests/tmp/online-voice.wav')]});
+try{
+ const page=await browser.newPage(),errors=[],bridgeErrors=[],tools=[];let transcript=false,text=false,audioBytes=0,localFallback=0;
+ page.on('pageerror',e=>errors.push(e.message));page.on('request',r=>{if(r.url().endsWith('/api/voice/local-command'))localFallback++;});
+ page.on('websocket',ws=>ws.on('framereceived',({payload})=>{try{const e=JSON.parse(payload);if(e.type==='bridge.error')bridgeErrors.push({code:e.code,message:e.message});if(e.type==='conversation.item.input_audio_transcription.completed')transcript=true;if(e.type==='response.output_text.done')text=true;if(e.type==='response.output_audio.delta')audioBytes+=(e.audio||e.delta||'').length;if(e.type==='bridge.tools')tools.push(...e.items.map(i=>i.name));}catch{}}));
+ await page.goto('http://127.0.0.1:8793/');await page.waitForFunction(()=>window.MeloStart);const original=await page.evaluate(()=>JSON.stringify(MeloStart.project));
+ // This probe must never change the user's work, even if the model asks for a tool.
+ await page.evaluate(()=>{const execute=MeloStart.assistant.hooks.execute;MeloStart.assistant.hooks.execute=(name,...args)=>{if(name!=='get_status'&&name!=='locate_control')throw Error('Read-only voice verification');return execute(name,...args);};window.fixedStarts=[];const play=HTMLMediaElement.prototype.play;HTMLMediaElement.prototype.play=function(){window.fixedStarts.push({aiSources:MeloStart.voice.sources.size,busy:MeloStart.guide.assistantBusy});return play.call(this);};});
+ const button=page.locator('#assistantAttention');await button.scrollIntoViewIfNeeded();const b=await button.boundingBox();await page.mouse.move(b.x+b.width/2,b.y+b.height/2);await page.mouse.down();await page.waitForFunction(()=>MeloStart.voice.stream?.active&&document.querySelector('#consoleVoice').textContent.includes('正在收音'));await page.waitForTimeout(Math.ceil(duration*1000)+300);await page.evaluate(()=>window.probeTrack=MeloStart.voice.stream.getAudioTracks()[0]);await page.mouse.up();const closedBeforeReply=await page.evaluate(()=>window.probeTrack.readyState==='ended');
+ if(queued){await page.waitForFunction(()=>{if(MeloStart.voice.sources.size>0){MeloStart.guide.say('把手放到顶面靠近身体的一排长琴键，先试左侧的一枚。');window.queueWasHeld=MeloStart.guide.assistantBusy&&MeloStart.guide.phase==='waiting'&&MeloStart.guide.audio===null;return true;}return false;},null,{timeout:45000});assert.equal(await page.evaluate(()=>window.queueWasHeld),true);}
+ await page.waitForFunction(()=>MeloStart.assistant.history.some(m=>m.role==='assistant'),null,{timeout:45000});
+ if(queued){await page.waitForFunction(()=>window.fixedStarts.length>0,null,{timeout:45000});assert.ok(await page.evaluate(()=>window.fixedStarts.every(s=>s.aiSources===0&&!s.busy)));}
+ assert.equal(closedBeforeReply,true);assert.ok(transcript);assert.ok(text);assert.ok(audioBytes>0);assert.equal(localFallback,0);assert.deepEqual(bridgeErrors,[]);assert.deepEqual(errors,[]);assert.equal(await page.evaluate(()=>JSON.stringify(MeloStart.project)),original);
+ const result={actualCloud:true,actualChrome:true,syntheticMicrophone:true,microphoneClosedBeforeReply:closedBeforeReply,transcriptionReturned:transcript,textReturned:text,audioBase64Characters:audioBytes,noLocalFallback:true,presetPromptInjectedDuringRealReply:queued,fixedSpeechWaitedForActualAudioEnd:queued?true:undefined,bridgeErrors,tools,originalProjectUnchanged:true,errors,humanMicrophoneAndListening:'pending'};
+ await writeFile(queued?'tests/evidence/browser/voice-online-queued.json':'tests/evidence/browser/voice-online.json',JSON.stringify(result,null,2));console.log(result);
+}finally{await browser.close();}

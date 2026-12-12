@@ -1,0 +1,15 @@
+{
+  "actualDeepSeek": true,
+  "isolatedProjectStorage": true,
+  "noCredentialsCopied": true,
+  "newProjectCreated": true,
+  "oldProjectPreserved": true,
+  "taskPrepared": true,
+  "noAutomaticRecording": true,
+  "settings": {
+    "bpm": 90,
+    "meter": "4/4",
+    "tonic": 0,
+    "scale": "major"
+  }
+}

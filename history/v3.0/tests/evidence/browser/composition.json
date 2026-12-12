@@ -1,0 +1,19 @@
+{
+  "newProjectDoesNotOverwriteOld": true,
+  "normalThreeTrackJourney": true,
+  "oneRPerPreparedTrack": true,
+  "noAutomaticRecording": true,
+  "reloadResumesAtDrums": true,
+  "confirmedDrumPresetSurvivesReload": true,
+  "chordCountInPracticeNotRecorded": true,
+  "chordMonitorSustains": true,
+  "allThreeTracksInReview": true,
+  "reviewPeak": 0.9475159645080566,
+  "autoSavedEditableProject": true,
+  "noAutomaticWav": true,
+  "partialRecordingRequiresDecision": true,
+  "tonalityMismatchBlocked": true,
+  "failedSaveDoesNotAdvance": true,
+  "errors": [],
+  "humanListening": "pending"
+}

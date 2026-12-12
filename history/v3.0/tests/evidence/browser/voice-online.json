@@ -1,0 +1,17 @@
+{
+  "actualCloud": true,
+  "actualChrome": true,
+  "syntheticMicrophone": true,
+  "microphoneClosedBeforeReply": true,
+  "transcriptionReturned": true,
+  "textReturned": true,
+  "audioBase64Characters": 46424,
+  "noLocalFallback": true,
+  "bridgeErrors": [],
+  "tools": [
+    "explanation"
+  ],
+  "originalProjectUnchanged": true,
+  "errors": [],
+  "humanMicrophoneAndListening": "pending"
+}

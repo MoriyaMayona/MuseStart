@@ -1,0 +1,10 @@
+import {startTestApp} from './app-harness.mjs';
+import {createRequire} from 'node:module';import assert from 'node:assert/strict';
+const require=createRequire(import.meta.url),{chromium}=require('C:/Users/moria/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright-core');
+const app=await startTestApp(),browser=await chromium.launch({executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true,args:['--autoplay-policy=no-user-gesture-required']});
+try{const page=await browser.newPage();const errors=[];page.on('pageerror',e=>errors.push(e.message));await page.goto(app.url);await page.waitForFunction(()=>window.MeloStart);await page.locator('#openingDebug').getByRole('button',{name:'自由演奏',exact:true}).click();
+await page.evaluate(async()=>{MeloStart.settings.bpm=180;await MeloStart.record();});await page.waitForFunction(()=>MeloStart.state.transport==='recording');await page.evaluate(()=>MeloStart.piano(0,true));await page.waitForTimeout(100);await page.evaluate(()=>MeloStart.piano(0,false));await page.evaluate(()=>MeloStart.record());await page.waitForFunction(()=>!MeloStart.capture&&!MeloStart.inspect().saving);const saved=await page.evaluate(()=>({id:MeloStart.project.id,project:JSON.stringify(MeloStart.project)}));
+await page.evaluate(async id=>{await MeloStart.assistant.execute('open_project',{projectId:id},()=>true);},saved.id);assert.equal(await page.evaluate(()=>MeloStart.state.mode),'free');assert.equal(await page.evaluate(()=>JSON.stringify(MeloStart.project)),saved.project);
+await page.evaluate(()=>MeloStart.command('/mode multitrack'));await page.evaluate(async id=>{await MeloStart.configureEntry('existing',{projectId:id},false);},saved.id);assert.equal(await page.evaluate(()=>MeloStart.state.mode),'multitrack');assert.deepEqual(errors,[]);console.log('Free three-track recording saved and reopened without changing mode or project; explicit multitrack entry retained');
+}finally{await browser.close();app.close();}
+

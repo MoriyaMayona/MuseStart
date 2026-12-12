@@ -1,0 +1,183 @@
+2026-12-13 Asia/Shanghai
+Commands: npm run build; npm run test:unit; node tests/approved-chord-teaching.mjs; node tests/demo-target-consistency.mjs
+Build PASS; unit 117/117 PASS; Chrome scenarios PASS. Human web listening and hardware pending.
+
+> melostart@3.6.0 test:unit
+> node --experimental-strip-types --test tests/unit/*.test.ts
+
+✔ approved full audition chord table is used only by P16 and melody remains unchanged (5.7085ms)
+✔ D major override is gated by the recorded lesson resource, ordinary Dm stays minor (0.4493ms)
+✔ feedback explains missing, wrong and late chord with a concrete retry position (1.2198ms)
+✔ first chord exercise requires four presses on four bar downbeats (1.1968ms)
+✔ historical classic harmony restores half-bar bridge changes in all lesson references (0.2667ms)
+✔ success failure and replay ending explain retry and navigation (0.2474ms)
+✔ three-track task progresses only from adopted real material (6.3722ms)
+✔ partial and interrupted work require a decision; muted source is not audible ready (0.4555ms)
+✔ unknown references and empty recordings do not count (0.4617ms)
+✔ re-recording another existing track does not discard a saved unreviewed track (0.5094ms)
+✔ performance sections cover all 105 groups without gaps or overlap (1.5376ms)
+✔ all eight theory courses have four real lecture units in two sections (0.4139ms)
+✔ theory unit attempts and lecture scripts are isolated by source task (7.0714ms)
+✔ missing and surplus cells report correct instrument and column without changing target (1.0857ms)
+✔ slightly early first note is retained and its held duration closes after zero (1.3288ms)
+✔ notes before the grace window do not leak into the recording (0.1058ms)
+✔ short first note released before zero still exists (0.1451ms)
+✔ quantization preserves source and repeated same-grid notes (3.4612ms)
+✔ teaching correction changes matched wrong pitch without filling missing notes (0.3239ms)
+✔ partial replacement splits crossing note and preserves outside notes (0.3687ms)
+✔ early stop correction cannot extend audio beyond captured end (0.1535ms)
+✔ onset tolerance remains valid integer milliseconds at every tempo (0.1393ms)
+✔ eighth-note offbeats stay on their subdivision and large deviations are not forced early (0.33ms)
+✔ one sentence collects numeric settings and key/mode; later changes retain all other fields (2.0522ms)
+✔ missing fields are requested together without discarding provided fields (0.4253ms)
+✔ spoken fractional meter and digit-by-digit speed collect together (0.1367ms)
+✔ expressive correction moves onset only 30 percent and preserves held duration (3.2664ms)
+✔ migrated preset, kit, synthesis, chord-pattern and meter files are byte-identical to source (14.2423ms)
+✔ every preset in eight meters preserves all source event times, slots and velocities (12.3747ms)
+✔ recorded preset playback uses complete multi-bar events, not overview bits (0.7075ms)
+✔ 7/8 and 11/8 fill every style and three presets with bounded events (2.91ms)
+✔ existing chord styles retain old-meter event output after odd-meter extension (12.8226ms)
+✔ feedback waits and coalesces; explicit cancel discards stale feedback (1.4253ms)
+✔ interrupt replays only interrupted sentence; repeated feedback retains original checkpoint (0.5898ms)
+✔ assistant ownership defers fixed speech and preserves its completion callback (6.5378ms)
+✔ interrupted assistant turn discards queued speech and stale release cannot unlock a newer turn (0.409ms)
+✔ performer-facing layout follows confirmed near/far order; manual is farthest (2.0594ms)
+✔ all optional hardware exploration chapters have ordered actual-action tasks and physical prompts (0.937ms)
+✔ all fourteen physical keys preserve order and release without heartbeat repeats (1.2565ms)
+✔ modern matrix is not reversed; legacy D32 is reversed exactly once (0.3077ms)
+✔ function buttons validate and deduplicate both edges, reset permits reconnect (0.2663ms)
+✔ fourteen piano keys map from Tab through backslash without A (0.9563ms)
+✔ eight chords map Z through comma (0.12ms)
+✔ common chapter requests and completed-course requests are local, with questions excluded (1.4532ms)
+✔ skip requests use pending guide chapter and actual panel order (0.891ms)
+✔ first visit, resumable visit and completed visit differ; review is a fresh attempt with full instructions (14.8067ms)
+✔ stopped live preparation cannot restart accompaniment after section change (2.9958ms)
+✔ simple and compound meters retain eighth-note grid (1.1724ms)
+✔ chord lesson limits basics and covers all sixteen bars with shared references (1.1581ms)
+✔ ensemble targets all three roles with independent reference data (0.2351ms)
+✔ guide actions require the actual current task in order; no extra action can mark another chapter (2.8484ms)
+✔ recording only unlocks review task; persisted steps restore without skill claims (0.3346ms)
+✔ panel exploration visits front then top then left exactly once (0.9197ms)
+✔ wrong control reports actual location and target without fabricated distance (0.3255ms)
+✔ silence reminder is once per real unfinished target and never claims mastery (0.246ms)
+✔ spoken chord uses actual root and intervals with Chinese fixed pitch names (0.1283ms)
+✔ four bar same note lesson preserves real long durations (1.3305ms)
+✔ missing and extra notes never count one reference twice (0.2544ms)
+✔ two courses contain eight real exercises and Ode starts E E F G (1.1254ms)
+✔ strong encouragement only follows complete original match (0.4978ms)
+✔ five courses each have eight groups with actionable instructions (0.9118ms)
+✔ chord praise requires actual matching slot and timing without duplicates (0.3911ms)
+✔ rhythm is four then three then independent dotted lessons then varied combinations (0.3079ms)
+✔ three note course only uses do re mi; phrase demos do not repeat to fill four bars (0.2024ms)
+✔ ten stages have independent versions of content and fixed capstone roles (0.1933ms)
+✔ simple rhythm uses compact timing and names actual key without premature dotted concept (0.3759ms)
+✔ rhythm uses non-repeated neighboring bars and requested dotted targets (0.1453ms)
+✔ three-note speech uses solfege then C major physical keys then exploratory and R cue (0.2001ms)
+✔ chapter navigation is local to performance and explicit onboarding is not hijacked (0.8156ms)
+✔ incorrect original pitch gets ordinal target and key feedback (0.129ms)
+✔ six rhythm section entries cover every group once (0.2382ms)
+✔ encouragement rotates without consecutive repetition (0.1657ms)
+✔ Ode solfege preserves dotted and half beat lengths and rest before exploratory cue (0.1609ms)
+✔ polite and explicit performance chapter requests stay in performance (0.2785ms)
+✔ Ode progresses in score order without inserted rest and concludes with complete 16 bars (0.4615ms)
+✔ mode tutorials are explicit non-recording lessons with navigation and recovery (0.1705ms)
+✔ double press cancels single; triple does not trigger a new single (150.7068ms)
+✔ context changes invalidate delayed press and cross-context double (124.3273ms)
+✔ whole song uses each section tempo and preserves silent time (4.8873ms)
+✔ repeated arrangement references and pinned versions are respected (0.3607ms)
+✔ selected tracks, muted layers and raw versions stay isolated (0.2498ms)
+✔ range clips sustained notes; resume clips again without restarting duration (0.2336ms)
+✔ bad references and ranges fail rather than playing a different take (0.3213ms)
+✔ previous group stays in P14; partial phrases use current context (1.4117ms)
+✔ parts use local group numbers and respect boundaries (0.2745ms)
+✔ content requests and drum chapter end resolve without restarting (0.1177ms)
+✔ Mary content routes to three-note lesson (0.0709ms)
+✔ names are explicit and filenames cannot contain path separators or device names (1.7281ms)
+✔ editable archive preserves source and copy is independent of original (5.114ms)
+✔ requested personal title normalizes only targeted homophones (0.1409ms)
+✔ entry asks one missing setting and never invents defaults (0.8364ms)
+✔ explicit defaults, validation and existing project ambiguity (0.8156ms)
+✔ simple meters tick quarters and compound meters tick dotted quarters (1.7513ms)
+✔ recording summary states actual range, parameters, references and explicit R confirmation (0.3368ms)
+✔ empty references and explicit overdub are described without pretending recorded tracks exist (0.1039ms)
+✔ spoken section operations recognize add, selection and full-song review (4.1846ms)
+✔ common next-section phrases never mean re-record current section (0.3511ms)
+✔ queries, rerecording and cancellation never mean add (4.7725ms)
+✔ natural language maps copy deletion and movement explicitly (0.77ms)
+✔ copies raw and corrected recordings independently; moving and deleting retain other content (4.4415ms)
+✔ meters read numerator then denominator in Chinese without duplicated beat (1.0304ms)
+✔ speech dictionary rewrites ambiguous music words without changing display source (0.1904ms)
+✔ score ratio followed by count is never a meter (0.2968ms)
+✔ speech chunks preserve full text and bound UTF8 bytes (0.7816ms)
+✔ P cannot save or navigate while recording (0.6231ms)
+✔ assistant interrupts recording as draft before capture (0.171ms)
+✔ navigation requires P and is invalidated by performance (0.1006ms)
+✔ repeated release does not submit twice (0.1028ms)
+✔ restart token refresh retries rejected request once without changing command body (17.816ms)
+✔ 32 distinct theory lessons have 96 bounded rounds with playable meaningful comparisons (1.5844ms)
+✔ octave transfer swaps sides and expected answer without mutating the source (0.235ms)
+✔ controlled contrasts preserve what their questions claim (0.1475ms)
+✔ teaching projects retain source notes and all tracks, explicitly identify generated material (2.7762ms)
+✔ answer labels are separate from playback and application commands (0.2962ms)
+✔ transfer explanation swaps the same labels as the sound pair (0.2085ms)
+✔ opening welcomes through voice, listens only after completion and closes microphone (0.7444ms)
+✔ experienced answer asks mode, ambiguous selection does not route, first use routes directly (2241.9292ms)
+ℹ tests 117
+ℹ suites 0
+ℹ pass 117
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3133.9216
+PASS P16 8 target slots, reference tracks and duration 64
+PASS P17 7 target slots, reference tracks and duration 16
+PASS P18 3 target slots, reference tracks and duration 64
+
+{
+  hint: '建议进入P16第6组，欢乐颂中段后半，第11至12小节。双击播放键确认，或说取消。',
+  index: { index: 1, total: 8, title: '四小节主和弦定位与保持' },
+  prompt: '演奏教学 · A段 · 和弦 · 准备'
+}
+{
+  hint: '本次5个目标匹配0个。第1小节第1拍应按5号和弦键。这次按成了2号。录制提前结束，未覆盖后面的目标。先单独练这一处，按播放键回听或说重听示范，再按录制键重练；也可双击播放键进入下一组，或按住助手说下一组练习。',
+  takes: [
+    '50476ae2-f7fd-48bf-b0b8-31af66f85bd0',
+    'd18347cc-b171-4001-8ee3-355749e71938'
+  ]
+}
+PASS P16 approved bridge/demo/D-major preview and recording persistence; P17 restores Dm.
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+
+  [
++   1,
+    0,
+    4,
+    0,
+    4,
+    0,
+
+    at file:///D:/%E5%A4%A7%E4%B8%89%E4%B8%8A/%E4%BA%A4%E4%BA%92%E6%8A%80%E6%9C%AF/%E4%BB%BF%E7%9C%9F%E6%BC%94%E7%A4%BA/%E4%B9%90%E5%90%AFMeloStart3.6/tests/demo-target-consistency.mjs:1:2511 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: [
+    1, 0, 4, 0, 4, 0, 4, 0,
+    4, 4, 0, 4, 0, 4, 0, 4,
+    0, 5, 1, 4, 0, 4, 0, 7,
+    0
+  ],
+  expected: [
+    0, 4, 0, 4, 0, 4, 0, 4,
+    4, 0, 4, 0, 4, 0, 4, 0,
+    5, 1, 4, 0, 4, 0, 7, 0
+  ],
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.14.1

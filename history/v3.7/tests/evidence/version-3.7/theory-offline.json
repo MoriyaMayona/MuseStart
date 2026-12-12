@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "cases": [
+    "local cancel clears candidate",
+    "local restart stays theory",
+    "independent source task survives SQLite",
+    "old attempt retained",
+    "local position",
+    "local exit"
+  ],
+  "recognizer": "mock response; actual local OS recognizer pending"
+}

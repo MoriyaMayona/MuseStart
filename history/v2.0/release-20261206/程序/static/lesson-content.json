@@ -1,0 +1,1277 @@
+{
+  "version": 1,
+  "source": "当前项目chord-data.js原MIDI数据",
+  "note": "保留原参考和弦；备选仅按旋律共同音加权，不等于已审定编配",
+  "songs": [
+    {
+      "id": 0,
+      "title": "小星星_经典和弦版",
+      "bpm": 100,
+      "meter": "4/4",
+      "status": "源MIDI已核对；候选为规则生成草案，待整曲试听审阅",
+      "bars": [
+        {
+          "number": 1,
+          "notes": [
+            {
+              "at": 0,
+              "duration": 0.91875,
+              "midi": 60
+            },
+            {
+              "at": 1,
+              "duration": 0.91875,
+              "midi": 60
+            },
+            {
+              "at": 2,
+              "duration": 0.91875,
+              "midi": 67
+            },
+            {
+              "at": 3,
+              "duration": 0.91875,
+              "midi": 67
+            }
+          ],
+          "reference": [
+            {
+              "beat": 1,
+              "name": "C"
+            }
+          ],
+          "alternatives": [
+            {
+              "slot": 3,
+              "name": "Em",
+              "reason": "包含本小节部分旋律音，适合作为对比候选；并非唯一答案"
+            },
+            {
+              "slot": 5,
+              "name": "G",
+              "reason": "包含本小节部分旋律音，适合作为对比候选；并非唯一答案"
+            }
+          ],
+          "invitation": "也可以尝试其余和弦键，比较稳定或紧张的感觉，再决定保留哪一个。"
+        },
+        {
+          "number": 2,
+          "notes": [
+            {
+              "at": 0,
+              "duration": 0.91875,
+              "midi": 69
+            },
+            {
+              "at": 1,
+              "duration": 0.91875,
+              "midi": 69
+            },
+            {
+              "at": 2,
+              "duration": 1.8395833333333333,
+              "midi": 67
+            }
+          ],
+          "reference": [
+            {
+              "beat": 1,
+              "name": "F"
+            },
+            {
+              "beat": 3,
+              "name": "C"
+            }
+          ],
+          "alternatives": [
+            {
+              "slot": 3,
+              "name": "Em",
+              "reason": "包含本小节部分旋律音，适合作为对比候选；并非唯一答案"
+            },
+            {
+              "slot": 5,
+              "name": "G",
+              "reason": "包含本小节部分旋律音，适合作为对比候选；并非唯一答案"
+            }
+          ],
+          "invitation": "也可以尝试其余和弦键，比较稳定或紧张的感觉，再决定保留哪一个。"
+        },
+        {
+          "number": 3,
+          "notes": [
+            {
+              "at": 0,
+              "duration": 0.91875,
+              "midi": 65
+            },
+            {
+              "at": 1,
+              "duration": 0.91875,
+              "midi": 65
+            },
+            {
+              "at": 2,
+              "duration": 0.91875,
+              "midi": 64
+            },
+            {
+              "at": 3,
+              "duration": 0.91875,
+              "midi": 64
+            }
+          ],
+          "reference": [
+            {
+              "beat": 1,
+              "name": "F"
+            },
+            {
+              "beat": 3,
+              "name": "C"
+            }
+          ],
+          "alternatives": [
+            {
+              "slot": 2,
+              "name": "Dm",
+              "reason": "包含本小节部分旋律音，适合作为对比候选；并非唯一答案"
+            },
+            {
+              "slot": 3,
+              "name": "Em",
+              "reason": "包含本小节部分旋律音，适合作为对比候选；并非唯一答案"
+            }
+          ],
+          "invitation": "也可以尝试其余和弦键，比较稳定或紧张的感觉，再决定保留哪一个。"
+        },
+        {
+          "number": 4,
+          "notes": [
+            {
+              "at": 0,
+              "duration": 0.91875,
+              "midi": 62
+            },
+            {
+              "at": 1,
+              "duration": 0.91875,
+              "midi": 62
+            },
+            {
+              "at": 2,
+              "duration": 1.8395833333333333,
+              "midi": 60
+            }
+          ],
+          "reference": [
+            {
+              "beat": 1,
+              "name": "G7"
+            },
+            {
+              "beat": 3,
+              "name": "C"
+            }
+          ],
+          "alternatives": [
+            {
+              "slot": 4,
+              "name": "F",
+              "reason": "包含本小节部分旋律音，适合作为对比候选；并非唯一答案"
+            },
+            {
+              "slot": 6,
+              "name": "Am",
+              "reason": "包含本小节部分旋律音，适合作为对比候选；并非唯一答案"
+            }
+          ],
+          "invitation": "也可以尝试其余和弦键，比较稳定或紧张的感觉，再决定保留哪一个。"
+        },
+        {
+          "number": 5,
+          "notes": [
+            {
+              "at": 0,
+              "duration": 0.91875,
+              "midi": 67
+            },
+            {
+              "at": 1,
+              "duration": 0.91875,
+              "midi": 67
+            },
+            {
+              "at": 2,
+              "duration": 0.91875,
+              "midi": 65
+            },
+            {
+              "at": 3,
+              "duration": 0.91875,
+              "midi": 65
+            }
+          ],
+          "reference": [
+            {
+              "beat": 1,
+              "name": "C"
+            },
+            {
+              "beat": 3,
+              "name": "F"
+            }
+          ],
+          "alternatives": [
+            {
+              "slot": 8,
+              "name": "G7",
+              "reason": "包含本小节部分旋律音，适合作为对比候选；并非唯一答案"
+            },
+            {
+              "slot": 2,
+              "name": "Dm",
+              "reason": "包含本小节部分旋律音，适合作为对比候选；并非唯一答案"
+            }
+          ],
+          "invitation": "也可以尝试其余和弦键，比较稳定或紧张的感觉，再决定保留哪一个。"
+        },
+        {
+          "number": 6,
+          "notes": [
+            {
+              "at": 0,
+              "duration": 0.91875,
+              "midi": 64
+            },
+            {
+              "at": 1,
+              "duration": 0.91875,
+              "midi": 64
+            },
+            {
+              "at": 2,
+              "duration": 1.8395833333333333,
+              "midi": 62
+            }
+          ],
+          "reference": [
+            {
+              "beat": 1,
+              "name": "C"
+            },
+            {
+              "beat": 3,
+              "name": "G7"
+            }
+          ],
+          "alternatives": [
+            {
+              "slot": 2,
+              "name": "Dm",
+              "reason": "包含本小节部分旋律音，适合作为对比候选；并非唯一答案"
+            },
+            {
+              "slot": 5,
+              "name": "G",
+              "reason": "包含本小节部分旋律音，适合作为对比候选；并非唯一答案"
+            }
+          ],
+          "invitation": "也可以尝试其余和弦键，比较稳定或紧张的感觉，再决定保留哪一个。"
+        },
+        {
+          "number": 7,
+          "notes": [
+            {
+              "at": 0,
+              "duration": 0.91875,
+              "midi": 67
+            },
+            {
+              "at": 1,
+              "duration": 0.91875,
+              "midi": 67
+            },
+            {
+              "at": 2,
+              "duration": 0.91875,
+              "midi": 65
+            },
+            {
+              "at": 3,
+              "duration": 0.91875,
+              "midi": 65
+            }
+          ],
+          "reference": [
+            {
+              "beat": 1,
+              "name": "C"
+            },
+            {
+              "beat": 3,
+              "name": "F"
+            }
+          ],
+          "alternatives": [
+            {
+              "slot": 8,
+              "name": "G7",
+              "reason": "包含本小节部分旋律音，适合作为对比候选；并非唯一答案"
+            },
+            {
+              "slot": 2,
+              "name": "Dm",
+              "reason": "包含本小节部分旋律音，适合作为对比候选；并非唯一答案"
+            }
+          ],
+          "invitation": "也可以尝试其余和弦键，比较稳定或紧张的感觉，再决定保留哪一个。"
+        },
+        {
+          "number": 8,
+          "notes": [
+            {
+              "at": 0,
+              "duration": 0.91875,
+              "midi": 64
+            },
+            {
+              "at": 1,
+              "duration": 0.91875,
+              "midi": 64
+            },
+            {
+              "at": 2,
+              "duration": 1.8395833333333333,
+              "midi": 62
+            }
+          ],
+          "reference": [
+            {
+              "beat": 1,
+              "name": "C"
+            },
+            {
+              "beat": 3,
+              "name": "G7"
+            }
+          ],
+          "alternatives": [
+            {
+              "slot": 2,
+              "name": "Dm",
+              "reason": "包含本小节部分旋律音，适合作为对比候选；并非唯一答案"
+            },
+            {
+              "slot": 5,
+              "name": "G",
+              "reason": "包含本小节部分旋律音，适合作为对比候选；并非唯一答案"
+            }
+          ],
+          "invitation": "也可以尝试其余和弦键，比较稳定或紧张的感觉，再决定保留哪一个。"
+        },
+        {
+          "number": 9,
+          "notes": [
+            {
+              "at": 0,
+              "duration": 0.91875,
+              "midi": 60
+            },
+            {
+              "at": 1,
+              "duration": 0.91875,
+              "midi": 60
+            },
+            {
+              "at": 2,
+              "duration": 0.91875,
+              "midi": 67
+            },
+            {
+              "at": 3,
+              "duration": 0.91875,
+              "midi": 67
+            }
+          ],
+          "reference": [
+            {
+              "beat": 1,
+              "name": "C"
+            }
+          ],
+          "alternatives": [
+            {
+              "slot": 3,
+              "name": "Em",
+              "reason": "包含本小节部分旋律音，适合作为对比候选；并非唯一答案"
+            },
+            {
+              "slot": 4,
+              "name": "F",
+              "reason": "包含本小节部分旋律音，适合作为对比候选；并非唯一答案"
+            }
+          ],
+          "invitation": "也可以尝试其余和弦键，比较稳定或紧张的感觉，再决定保留哪一个。"
+        },
+        {
+          "number": 10,
+          "notes": [
+            {
+              "at": 0,
+              "duration": 0.91875,
+              "midi": 69
+            },
+            {
+              "at": 1,
+              "duration": 0.91875,
+              "midi": 69
+            },
+            {
+              "at": 2,
+              "duration": 1.8395833333333333,
+              "midi": 67
+            }
+          ],
+          "reference": [
+            {
+              "beat": 1,
+              "name": "F"
+            },
+            {
+              "beat": 3,
+              "name": "C"
+            }
+          ],
+          "alternatives": [
+            {
+              "slot": 3,
+              "name": "Em",
+              "reason": "包含本小节部分旋律音，适合作为对比候选；并非唯一答案"
+            },
+            {
+              "slot": 5,
+              "name": "G",
+              "reason": "包含本小节部分旋律音，适合作为对比候选；并非唯一答案"
+            }
+          ],
+          "invitation": "也可以尝试其余和弦键，比较稳定或紧张的感觉，再决定保留哪一个。"
+        },
+        {
+          "number": 11,
+          "notes": [
+            {
+              "at": 0,
+              "duration": 0.91875,
+              "midi": 65
+            },
+            {
+              "at": 1,
+              "duration": 0.91875,
+              "midi": 65
+            },
+            {
+              "at": 2,
+              "duration": 0.91875,
+              "midi": 64
+            },
+            {
+              "at": 3,
+              "duration": 0.91875,
+              "midi": 64
+            }
+          ],
+          "reference": [
+            {
+              "beat": 1,
+              "name": "F"
+            },
+            {
+              "beat": 3,
+              "name": "C"
+            }
+          ],
+          "alternatives": [
+            {
+              "slot": 2,
+              "name": "Dm",
+              "reason": "包含本小节部分旋律音，适合作为对比候选；并非唯一答案"
+            },
+            {
+              "slot": 3,
+              "name": "Em",
+              "reason": "包含本小节部分旋律音，适合作为对比候选；并非唯一答案"
+            }
+          ],
+          "invitation": "也可以尝试其余和弦键，比较稳定或紧张的感觉，再决定保留哪一个。"
+        },
+        {
+          "number": 12,
+          "notes": [
+            {
+              "at": 0,
+              "duration": 0.91875,
+              "midi": 62
+            },
+            {
+              "at": 1,
+              "duration": 0.91875,
+              "midi": 62
+            },
+            {
+              "at": 2,
+              "duration": 1.8395833333333333,
+              "midi": 60
+            }
+          ],
+          "reference": [
+            {
+              "beat": 1,
+              "name": "G7"
+            },
+            {
+              "beat": 3,
+              "name": "C"
+            }
+          ],
+          "alternatives": [
+            {
+              "slot": 4,
+              "name": "F",
+              "reason": "包含本小节部分旋律音，适合作为对比候选；并非唯一答案"
+            },
+            {
+              "slot": 6,
+              "name": "Am",
+              "reason": "包含本小节部分旋律音，适合作为对比候选；并非唯一答案"
+            }
+          ],
+          "invitation": "也可以尝试其余和弦键，比较稳定或紧张的感觉，再决定保留哪一个。"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "title": "欢乐颂_经典和弦版",
+      "bpm": 108,
+      "meter": "4/4",
+      "status": "源MIDI已核对；候选为规则生成草案，待整曲试听审阅",
+      "bars": [
+        {
+          "number": 1,
+          "notes": [
+            {
+              "at": 0,
+              "duration": 0.91875,
+              "midi": 64
+            },
+            {
+              "at": 1,
+              "duration": 0.91875,
+              "midi": 64
+            },
+            {
+              "at": 2,
+              "duration": 0.91875,
+              "midi": 65
+            },
+            {
+              "at": 3,
+              "duration": 0.91875,
+              "midi": 67
+            }
+          ],
+          "reference": [
+            {
+              "beat": 1,
+              "name": "C"
+            }
+          ],
+          "alternatives": [
+            {
+              "slot": 3,
+              "name": "Em",
+              "reason": "包含本小节部分旋律音，适合作为对比候选；并非唯一答案"
+            },
+            {
+              "slot": 8,
+              "name": "G7",
+              "reason": "包含本小节部分旋律音，适合作为对比候选；并非唯一答案"
+            }
+          ],
+          "invitation": "也可以尝试其余和弦键，比较稳定或紧张的感觉，再决定保留哪一个。"
+        },
+        {
+          "number": 2,
+          "notes": [
+            {
+              "at": 0,
+              "duration": 0.91875,
+              "midi": 67
+            },
+            {
+              "at": 1,
+              "duration": 0.91875,
+              "midi": 65
+            },
+            {
+              "at": 2,
+              "duration": 0.91875,
+              "midi": 64
+            },
+            {
+              "at": 3,
+              "duration": 0.91875,
+              "midi": 62
+            }
+          ],
+          "reference": [
+            {
+              "beat": 1,
+              "name": "G7"
+            }
+          ],
+          "alternatives": [
+            {
+              "slot": 1,
+              "name": "C",
+              "reason": "包含本小节部分旋律音，适合作为对比候选；并非唯一答案"
+            },
+            {
+              "slot": 2,
+              "name": "Dm",
+              "reason": "包含本小节部分旋律音，适合作为对比候选；并非唯一答案"
+            }
+          ],
+          "invitation": "也可以尝试其余和弦键，比较稳定或紧张的感觉，再决定保留哪一个。"
+        },
+        {
+          "number": 3,
+          "notes": [
+            {
+              "at": 0,
+              "duration": 0.91875,
+              "midi": 60
+            },
+            {
+              "at": 1,
+              "duration": 0.91875,
+              "midi": 60
+            },
+            {
+              "at": 2,
+              "duration": 0.91875,
+              "midi": 62
+            },
+            {
+              "at": 3,
+              "duration": 0.91875,
+              "midi": 64
+            }
+          ],
+          "reference": [
+            {
+              "beat": 1,
+              "name": "C"
+            }
+          ],
+          "alternatives": [
+            {
+              "slot": 6,
+              "name": "Am",
+              "reason": "包含本小节部分旋律音，适合作为对比候选；并非唯一答案"
+            },
+            {
+              "slot": 4,
+              "name": "F",
+              "reason": "包含本小节部分旋律音，适合作为对比候选；并非唯一答案"
+            }
+          ],
+          "invitation": "也可以尝试其余和弦键，比较稳定或紧张的感觉，再决定保留哪一个。"
+        },
+        {
+          "number": 4,
+          "notes": [
+            {
+              "at": 0,
+              "duration": 1.3791666666666667,
+              "midi": 64
+            },
+            {
+              "at": 1.5,
+              "duration": 0.4583333333333333,
+              "midi": 62
+            },
+            {
+              "at": 2,
+              "duration": 1.8395833333333333,
+              "midi": 62
+            }
+          ],
+          "reference": [
+            {
+              "beat": 1,
+              "name": "G7"
+            }
+          ],
+          "alternatives": [
+            {
+              "slot": 2,
+              "name": "Dm",
+              "reason": "包含本小节部分旋律音，适合作为对比候选；并非唯一答案"
+            },
+            {
+              "slot": 5,
+              "name": "G",
+              "reason": "包含本小节部分旋律音，适合作为对比候选；并非唯一答案"
+            }
+          ],
+          "invitation": "也可以尝试其余和弦键，比较稳定或紧张的感觉，再决定保留哪一个。"
+        },
+        {
+          "number": 5,
+          "notes": [
+            {
+              "at": 0,
+              "duration": 0.91875,
+              "midi": 64
+            },
+            {
+              "at": 1,
+              "duration": 0.91875,
+              "midi": 64
+            },
+            {
+              "at": 2,
+              "duration": 0.91875,
+              "midi": 65
+            },
+            {
+              "at": 3,
+              "duration": 0.91875,
+              "midi": 67
+            }
+          ],
+          "reference": [
+            {
+              "beat": 1,
+              "name": "C"
+            }
+          ],
+          "alternatives": [
+            {
+              "slot": 3,
+              "name": "Em",
+              "reason": "包含本小节部分旋律音，适合作为对比候选；并非唯一答案"
+            },
+            {
+              "slot": 6,
+              "name": "Am",
+              "reason": "包含本小节部分旋律音，适合作为对比候选；并非唯一答案"
+            }
+          ],
+          "invitation": "也可以尝试其余和弦键，比较稳定或紧张的感觉，再决定保留哪一个。"
+        },
+        {
+          "number": 6,
+          "notes": [
+            {
+              "at": 0,
+              "duration": 0.91875,
+              "midi": 67
+            },
+            {
+              "at": 1,
+              "duration": 0.91875,
+              "midi": 65
+            },
+            {
+              "at": 2,
+              "duration": 0.91875,
+              "midi": 64
+            },
+            {
+              "at": 3,
+              "duration": 0.91875,
+              "midi": 62
+            }
+          ],
+          "reference": [
+            {
+              "beat": 1,
+              "name": "G7"
+            }
+          ],
+          "alternatives": [
+            {
+              "slot": 1,
+              "name": "C",
+              "reason": "包含本小节部分旋律音，适合作为对比候选；并非唯一答案"
+            },
+            {
+              "slot": 2,
+              "name": "Dm",
+              "reason": "包含本小节部分旋律音，适合作为对比候选；并非唯一答案"
+            }
+          ],
+          "invitation": "也可以尝试其余和弦键，比较稳定或紧张的感觉，再决定保留哪一个。"
+        },
+        {
+          "number": 7,
+          "notes": [
+            {
+              "at": 0,
+              "duration": 0.91875,
+              "midi": 60
+            },
+            {
+              "at": 1,
+              "duration": 0.91875,
+              "midi": 60
+            },
+            {
+              "at": 2,
+              "duration": 0.91875,
+              "midi": 62
+            },
+            {
+              "at": 3,
+              "duration": 0.91875,
+              "midi": 64
+            }
+          ],
+          "reference": [
+            {
+              "beat": 1,
+              "name": "C"
+            },
+            {
+              "beat": 3,
+              "name": "G7"
+            }
+          ],
+          "alternatives": [
+            {
+              "slot": 6,
+              "name": "Am",
+              "reason": "包含本小节部分旋律音，适合作为对比候选；并非唯一答案"
+            },
+            {
+              "slot": 4,
+              "name": "F",
+              "reason": "包含本小节部分旋律音，适合作为对比候选；并非唯一答案"
+            }
+          ],
+          "invitation": "也可以尝试其余和弦键，比较稳定或紧张的感觉，再决定保留哪一个。"
+        },
+        {
+          "number": 8,
+          "notes": [
+            {
+              "at": 0,
+              "duration": 1.3791666666666667,
+              "midi": 62
+            },
+            {
+              "at": 1.5,
+              "duration": 0.4583333333333333,
+              "midi": 60
+            },
+            {
+              "at": 2,
+              "duration": 1.8395833333333333,
+              "midi": 60
+            }
+          ],
+          "reference": [
+            {
+              "beat": 1,
+              "name": "C"
+            }
+          ],
+          "alternatives": [
+            {
+              "slot": 4,
+              "name": "F",
+              "reason": "包含本小节部分旋律音，适合作为对比候选；并非唯一答案"
+            },
+            {
+              "slot": 6,
+              "name": "Am",
+              "reason": "包含本小节部分旋律音，适合作为对比候选；并非唯一答案"
+            }
+          ],
+          "invitation": "也可以尝试其余和弦键，比较稳定或紧张的感觉，再决定保留哪一个。"
+        },
+        {
+          "number": 9,
+          "notes": [
+            {
+              "at": 0,
+              "duration": 0.91875,
+              "midi": 62
+            },
+            {
+              "at": 1,
+              "duration": 0.91875,
+              "midi": 62
+            },
+            {
+              "at": 2,
+              "duration": 0.91875,
+              "midi": 64
+            },
+            {
+              "at": 3,
+              "duration": 0.91875,
+              "midi": 60
+            }
+          ],
+          "reference": [
+            {
+              "beat": 1,
+              "name": "G7"
+            },
+            {
+              "beat": 3,
+              "name": "C"
+            }
+          ],
+          "alternatives": [
+            {
+              "slot": 2,
+              "name": "Dm",
+              "reason": "包含本小节部分旋律音，适合作为对比候选；并非唯一答案"
+            },
+            {
+              "slot": 5,
+              "name": "G",
+              "reason": "包含本小节部分旋律音，适合作为对比候选；并非唯一答案"
+            }
+          ],
+          "invitation": "也可以尝试其余和弦键，比较稳定或紧张的感觉，再决定保留哪一个。"
+        },
+        {
+          "number": 10,
+          "notes": [
+            {
+              "at": 0,
+              "duration": 0.91875,
+              "midi": 62
+            },
+            {
+              "at": 1,
+              "duration": 0.4583333333333333,
+              "midi": 64
+            },
+            {
+              "at": 1.5,
+              "duration": 0.4583333333333333,
+              "midi": 65
+            },
+            {
+              "at": 2,
+              "duration": 0.91875,
+              "midi": 64
+            },
+            {
+              "at": 3,
+              "duration": 0.91875,
+              "midi": 60
+            }
+          ],
+          "reference": [
+            {
+              "beat": 1,
+              "name": "G7"
+            },
+            {
+              "beat": 3,
+              "name": "C"
+            }
+          ],
+          "alternatives": [
+            {
+              "slot": 6,
+              "name": "Am",
+              "reason": "包含本小节部分旋律音，适合作为对比候选；并非唯一答案"
+            },
+            {
+              "slot": 2,
+              "name": "Dm",
+              "reason": "包含本小节部分旋律音，适合作为对比候选；并非唯一答案"
+            }
+          ],
+          "invitation": "也可以尝试其余和弦键，比较稳定或紧张的感觉，再决定保留哪一个。"
+        },
+        {
+          "number": 11,
+          "notes": [
+            {
+              "at": 0,
+              "duration": 0.91875,
+              "midi": 62
+            },
+            {
+              "at": 1,
+              "duration": 0.4583333333333333,
+              "midi": 64
+            },
+            {
+              "at": 1.5,
+              "duration": 0.4583333333333333,
+              "midi": 65
+            },
+            {
+              "at": 2,
+              "duration": 0.91875,
+              "midi": 64
+            },
+            {
+              "at": 3,
+              "duration": 0.91875,
+              "midi": 62
+            }
+          ],
+          "reference": [
+            {
+              "beat": 1,
+              "name": "G7"
+            },
+            {
+              "beat": 3,
+              "name": "C"
+            }
+          ],
+          "alternatives": [
+            {
+              "slot": 2,
+              "name": "Dm",
+              "reason": "包含本小节部分旋律音，适合作为对比候选；并非唯一答案"
+            },
+            {
+              "slot": 7,
+              "name": "Bdim",
+              "reason": "包含本小节部分旋律音，适合作为对比候选；并非唯一答案"
+            }
+          ],
+          "invitation": "也可以尝试其余和弦键，比较稳定或紧张的感觉，再决定保留哪一个。"
+        },
+        {
+          "number": 12,
+          "notes": [
+            {
+              "at": 0,
+              "duration": 0.91875,
+              "midi": 60
+            },
+            {
+              "at": 1,
+              "duration": 0.91875,
+              "midi": 62
+            },
+            {
+              "at": 2,
+              "duration": 1.8395833333333333,
+              "midi": 67
+            }
+          ],
+          "reference": [
+            {
+              "beat": 1,
+              "name": "G7"
+            }
+          ],
+          "alternatives": [
+            {
+              "slot": 1,
+              "name": "C",
+              "reason": "包含本小节部分旋律音，适合作为对比候选；并非唯一答案"
+            },
+            {
+              "slot": 5,
+              "name": "G",
+              "reason": "包含本小节部分旋律音，适合作为对比候选；并非唯一答案"
+            }
+          ],
+          "invitation": "也可以尝试其余和弦键，比较稳定或紧张的感觉，再决定保留哪一个。"
+        },
+        {
+          "number": 13,
+          "notes": [
+            {
+              "at": 0,
+              "duration": 0.91875,
+              "midi": 64
+            },
+            {
+              "at": 1,
+              "duration": 0.91875,
+              "midi": 64
+            },
+            {
+              "at": 2,
+              "duration": 0.91875,
+              "midi": 65
+            },
+            {
+              "at": 3,
+              "duration": 0.91875,
+              "midi": 67
+            }
+          ],
+          "reference": [
+            {
+              "beat": 1,
+              "name": "C"
+            }
+          ],
+          "alternatives": [
+            {
+              "slot": 3,
+              "name": "Em",
+              "reason": "包含本小节部分旋律音，适合作为对比候选；并非唯一答案"
+            },
+            {
+              "slot": 6,
+              "name": "Am",
+              "reason": "包含本小节部分旋律音，适合作为对比候选；并非唯一答案"
+            }
+          ],
+          "invitation": "也可以尝试其余和弦键，比较稳定或紧张的感觉，再决定保留哪一个。"
+        },
+        {
+          "number": 14,
+          "notes": [
+            {
+              "at": 0,
+              "duration": 0.91875,
+              "midi": 67
+            },
+            {
+              "at": 1,
+              "duration": 0.91875,
+              "midi": 65
+            },
+            {
+              "at": 2,
+              "duration": 0.91875,
+              "midi": 64
+            },
+            {
+              "at": 3,
+              "duration": 0.91875,
+              "midi": 62
+            }
+          ],
+          "reference": [
+            {
+              "beat": 1,
+              "name": "G7"
+            }
+          ],
+          "alternatives": [
+            {
+              "slot": 1,
+              "name": "C",
+              "reason": "包含本小节部分旋律音，适合作为对比候选；并非唯一答案"
+            },
+            {
+              "slot": 2,
+              "name": "Dm",
+              "reason": "包含本小节部分旋律音，适合作为对比候选；并非唯一答案"
+            }
+          ],
+          "invitation": "也可以尝试其余和弦键，比较稳定或紧张的感觉，再决定保留哪一个。"
+        },
+        {
+          "number": 15,
+          "notes": [
+            {
+              "at": 0,
+              "duration": 0.91875,
+              "midi": 60
+            },
+            {
+              "at": 1,
+              "duration": 0.91875,
+              "midi": 60
+            },
+            {
+              "at": 2,
+              "duration": 0.91875,
+              "midi": 62
+            },
+            {
+              "at": 3,
+              "duration": 0.91875,
+              "midi": 64
+            }
+          ],
+          "reference": [
+            {
+              "beat": 1,
+              "name": "C"
+            },
+            {
+              "beat": 3,
+              "name": "G7"
+            }
+          ],
+          "alternatives": [
+            {
+              "slot": 6,
+              "name": "Am",
+              "reason": "包含本小节部分旋律音，适合作为对比候选；并非唯一答案"
+            },
+            {
+              "slot": 4,
+              "name": "F",
+              "reason": "包含本小节部分旋律音，适合作为对比候选；并非唯一答案"
+            }
+          ],
+          "invitation": "也可以尝试其余和弦键，比较稳定或紧张的感觉，再决定保留哪一个。"
+        },
+        {
+          "number": 16,
+          "notes": [
+            {
+              "at": 0,
+              "duration": 1.3791666666666667,
+              "midi": 62
+            },
+            {
+              "at": 1.5,
+              "duration": 0.4583333333333333,
+              "midi": 60
+            },
+            {
+              "at": 2,
+              "duration": 1.8395833333333333,
+              "midi": 60
+            }
+          ],
+          "reference": [
+            {
+              "beat": 1,
+              "name": "C"
+            }
+          ],
+          "alternatives": [
+            {
+              "slot": 4,
+              "name": "F",
+              "reason": "包含本小节部分旋律音，适合作为对比候选；并非唯一答案"
+            },
+            {
+              "slot": 6,
+              "name": "Am",
+              "reason": "包含本小节部分旋律音，适合作为对比候选；并非唯一答案"
+            }
+          ],
+          "invitation": "也可以尝试其余和弦键，比较稳定或紧张的感觉，再决定保留哪一个。"
+        }
+      ]
+    }
+  ]
+}

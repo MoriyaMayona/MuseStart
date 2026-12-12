@@ -1,0 +1,11 @@
+{
+  "chapterChoices": 16,
+  "nonSequentialNavigation": true,
+  "playKeyConfirmation": true,
+  "independentProgress": true,
+  "isolatedPractice": true,
+  "exitRestoresProject": true,
+  "persistedAfterReload": true,
+  "manualSpeechListening": "pending",
+  "completeMusicalExamples": "not yet implemented"
+}

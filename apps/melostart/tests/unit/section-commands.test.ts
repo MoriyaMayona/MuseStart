@@ -1,0 +1,4 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {sectionRequest} from '../../src/section-commands.ts';
+test('spoken section operations recognize add, selection and full-song review',()=>{assert.deepEqual(sectionRequest('新增下一段，八小节'),{action:'add',bars:8});assert.deepEqual(sectionRequest('返回A段'),{action:'switch',section:'A'});assert.deepEqual(sectionRequest('切换到第二段'),{action:'switch',section:'二'});assert.deepEqual(sectionRequest('回到二段'),{action:'switch',section:'二'});assert.deepEqual(sectionRequest('回听全曲'),{action:'review',scope:'song'});assert.equal(sectionRequest('不要新增下一段'),null);});
+
+test('common next-section phrases never mean re-record current section',()=>{for(const text of ['新建一段','再录一段，四小节','录下一段，八小节','创建新段落'])assert.equal(sectionRequest(text)?.action,'add');assert.equal(sectionRequest('重录这一段'),null);});

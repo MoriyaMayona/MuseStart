@@ -1,0 +1,1 @@
+export function spokenMeter(text){const number={1:'一',2:'二',3:'三',4:'四',5:'五',6:'六',7:'七',8:'八',9:'九',10:'十',11:'十一',12:'十二',16:'十六',32:'三十二'};return text.replace(/\b(\d{1,2})\/(\d{1,2})\b(?:拍)?/g,(whole,top,bottom)=>number[top]&&number[bottom]?number[top]+number[bottom]+'拍':whole);}

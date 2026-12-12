@@ -1,0 +1,8 @@
+import assert from 'node:assert/strict';import {Engine,create,keyPitch,grid,timing,chord,scales,validate}from '../static/core.mjs';
+assert.equal(grid(4,4,2),8);assert.throws(()=>grid(4,4,4));assert.equal(grid(6,8,2),12);assert.equal(timing({...create(),n:6,d:8,sub:2}).unit,'附点四分音符');
+for(const s of Object.keys(scales))assert.equal(keyPitch(8,60,s),60);
+assert.deepEqual(Array.from({length:14},(_,i)=>keyPitch(i+1,60,'pentMajor')),[43,45,48,50,52,55,57,60,62,64,67,69,72,74]);
+const e=new Engine();e.matrix(3,0,true);const old=structuredClone(e.p.bars[0].drums);e.chooseBar(1);assert.equal(e.phase,'reset');e.matrix(3,0,false);assert.equal(e.phase,'edit');assert.deepEqual(e.p.bars[0].drums,old);assert.equal(e.p.bars[1].drums.flat().some(Boolean),false);e.chooseBar(0);assert.equal(e.phase,'align');e.matrix(3,0,true);assert.equal(e.phase,'edit');assert.equal(e.p.bars[0].drums[3][0],true);
+assert.throws(()=>e.editSlot());e.slot=7;e.editSlot();e.draft.quality='halfDim';e.confirmSlot();assert.equal(e.p.slots[7].quality,'halfDim');assert.deepEqual(chord(e.p,{degree:0,root:60,quality:'dom7',octave:0,inversion:1}).notes,[64,67,70,72]);
+e.mutes.drums=true;e.solo('melody');e.endSolo();assert.equal(e.mutes.drums,true);assert.equal(e.mutes.chords,false);
+e.track='melody';e.pending={track:'melody',bar:1,events:[{midi:60,pos:0,duration:2}],overdub:false};assert.equal(e.p.bars[1].melody.length,0);e.commitTake();assert.equal(e.p.bars[1].melody.length,1);e.undo();assert.equal(e.p.bars[1].melody.length,0);assert.equal(validate(create()),true);console.log('PASS capacity, timing, ten scale anchors, pentatonic mapping, frozen alignment, slot permissions, inversions, solo restoration, transactional recording and undo');

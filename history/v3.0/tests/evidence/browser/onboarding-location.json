@@ -1,0 +1,10 @@
+{
+  "locationAnswerOffersG02WithPhysicalConfirmation": true,
+  "earlyRecordDoesNotCapture": true,
+  "locationDuringG02GivesCurrentAction": true,
+  "G02CompletionCanRecommendG03": true,
+  "chapterEntryDoesNotAutoRecord": true,
+  "G03RecordWorksAndCountInCanCancel": true,
+  "errors": [],
+  "voice": "AI answer and short WAV mocked; real browser and music engine; human listening pending"
+}

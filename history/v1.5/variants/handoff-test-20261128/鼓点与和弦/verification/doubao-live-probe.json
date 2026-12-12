@@ -1,0 +1,13 @@
+{
+  "provider": "doubao",
+  "model": "1.2.6.1",
+  "configured": true,
+  "textConfigured": false,
+  "configurationReadError": null,
+  "legacyMigrated": false,
+  "microphoneAccessed": false,
+  "audioSaved": false,
+  "attempted": true,
+  "eventType": "session.created",
+  "handshakePassed": true
+}

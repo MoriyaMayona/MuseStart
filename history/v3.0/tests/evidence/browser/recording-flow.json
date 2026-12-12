@@ -1,0 +1,17 @@
+{
+  "entryPromptEnqueued": true,
+  "firstRReviewsOnly": true,
+  "changedParametersRequireNewConfirmation": true,
+  "secondRStartsCountIn": true,
+  "countInCancelNoTake": true,
+  "playCannotInterruptCountIn": true,
+  "continuousMetronomeActualPeak": 0.4873742163181305,
+  "scheduledRecordingClicks": true,
+  "clicksStopOnFinish": true,
+  "savedPromptAndNextTrack": true,
+  "referenceAnnounced": true,
+  "AIPlanWaitsForR": true,
+  "assistantCancelsCountInWithoutDraft": true,
+  "errors": [],
+  "speech": "system speech mocked; human listening pending"
+}

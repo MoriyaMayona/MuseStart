@@ -1,0 +1,4944 @@
+{
+  "version": "ten-courses-middle-first-20261210",
+  "note": "保留历史文件名，内容现为十课105组；P14六组默认，两组可选复习。",
+  "courses": [
+    {
+      "id": "P11",
+      "title": "节拍与时值",
+      "goal": "认识拍、休止、细分、附点，稳定开始和结束声音",
+      "sections": [
+        {
+          "title": "四四拍基础",
+          "start": 0,
+          "end": 11
+        },
+        {
+          "title": "三四拍基础",
+          "start": 12,
+          "end": 19
+        },
+        {
+          "title": "附点独立讲解",
+          "start": 20,
+          "end": 21
+        },
+        {
+          "title": "附点简单模仿",
+          "start": 22,
+          "end": 27
+        },
+        {
+          "title": "四四拍附点变化",
+          "start": 28,
+          "end": 34
+        },
+        {
+          "title": "三四拍附点变化",
+          "start": 35,
+          "end": 40
+        }
+      ],
+      "groups": [
+        {
+          "number": 1,
+          "title": "四个一拍音",
+          "meter": "4/4",
+          "totalBeats": 4,
+          "notes": [
+            {
+              "beat": 0,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            },
+            {
+              "beat": 1,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            },
+            {
+              "beat": 2,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            },
+            {
+              "beat": 3,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            }
+          ],
+          "phase": "四四拍基础",
+          "teaching": ""
+        },
+        {
+          "number": 2,
+          "title": "两个两拍音",
+          "meter": "4/4",
+          "totalBeats": 4,
+          "notes": [
+            {
+              "beat": 0,
+              "beats": 2,
+              "duration": 1.88,
+              "key": 7
+            },
+            {
+              "beat": 2,
+              "beats": 2,
+              "duration": 1.88,
+              "key": 7
+            }
+          ],
+          "phase": "四四拍基础",
+          "teaching": ""
+        },
+        {
+          "number": 3,
+          "title": "三拍接一拍",
+          "meter": "4/4",
+          "totalBeats": 4,
+          "notes": [
+            {
+              "beat": 0,
+              "beats": 3,
+              "duration": 2.88,
+              "key": 7
+            },
+            {
+              "beat": 3,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            }
+          ],
+          "phase": "四四拍基础",
+          "teaching": ""
+        },
+        {
+          "number": 4,
+          "title": "一拍接三拍",
+          "meter": "4/4",
+          "totalBeats": 4,
+          "notes": [
+            {
+              "beat": 0,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            },
+            {
+              "beat": 1,
+              "beats": 3,
+              "duration": 2.88,
+              "key": 7
+            }
+          ],
+          "phase": "四四拍基础",
+          "teaching": ""
+        },
+        {
+          "number": 5,
+          "title": "一拍、两拍、一拍",
+          "meter": "4/4",
+          "totalBeats": 4,
+          "notes": [
+            {
+              "beat": 0,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            },
+            {
+              "beat": 1,
+              "beats": 2,
+              "duration": 1.88,
+              "key": 7
+            },
+            {
+              "beat": 3,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            }
+          ],
+          "phase": "四四拍基础",
+          "teaching": ""
+        },
+        {
+          "number": 6,
+          "title": "两拍、一拍、一拍",
+          "meter": "4/4",
+          "totalBeats": 4,
+          "notes": [
+            {
+              "beat": 0,
+              "beats": 2,
+              "duration": 1.88,
+              "key": 7
+            },
+            {
+              "beat": 2,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            },
+            {
+              "beat": 3,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            }
+          ],
+          "phase": "四四拍基础",
+          "teaching": ""
+        },
+        {
+          "number": 7,
+          "title": "一拍、一拍、两拍",
+          "meter": "4/4",
+          "totalBeats": 4,
+          "notes": [
+            {
+              "beat": 0,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            },
+            {
+              "beat": 1,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            },
+            {
+              "beat": 2,
+              "beats": 2,
+              "duration": 1.88,
+              "key": 7
+            }
+          ],
+          "phase": "四四拍基础",
+          "teaching": ""
+        },
+        {
+          "number": 8,
+          "title": "保持四拍",
+          "meter": "4/4",
+          "totalBeats": 4,
+          "notes": [
+            {
+              "beat": 0,
+              "beats": 4,
+              "duration": 3.88,
+              "key": 7
+            }
+          ],
+          "phase": "四四拍基础",
+          "teaching": ""
+        },
+        {
+          "number": 9,
+          "title": "两小节不同组合",
+          "meter": "4/4",
+          "totalBeats": 8,
+          "notes": [
+            {
+              "beat": 0,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            },
+            {
+              "beat": 1,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            },
+            {
+              "beat": 2,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            },
+            {
+              "beat": 3,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            },
+            {
+              "beat": 4,
+              "beats": 2,
+              "duration": 1.88,
+              "key": 7
+            },
+            {
+              "beat": 6,
+              "beats": 2,
+              "duration": 1.88,
+              "key": 7
+            }
+          ],
+          "phase": "四四拍基础",
+          "teaching": ""
+        },
+        {
+          "number": 10,
+          "title": "句子连接与时长变化",
+          "meter": "4/4",
+          "totalBeats": 8,
+          "notes": [
+            {
+              "beat": 0,
+              "beats": 3,
+              "duration": 2.88,
+              "key": 7
+            },
+            {
+              "beat": 3,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            },
+            {
+              "beat": 4,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            },
+            {
+              "beat": 5,
+              "beats": 2,
+              "duration": 1.88,
+              "key": 7
+            },
+            {
+              "beat": 7,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            }
+          ],
+          "phase": "四四拍基础",
+          "teaching": ""
+        },
+        {
+          "number": 11,
+          "title": "先认识半拍",
+          "meter": "4/4",
+          "totalBeats": 4,
+          "notes": [
+            {
+              "beat": 0,
+              "beats": 0.5,
+              "duration": 0.38,
+              "key": 7
+            },
+            {
+              "beat": 0.5,
+              "beats": 0.5,
+              "duration": 0.38,
+              "key": 7
+            },
+            {
+              "beat": 1,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            },
+            {
+              "beat": 2,
+              "beats": 2,
+              "duration": 1.88,
+              "key": 7
+            }
+          ],
+          "phase": "四四拍基础",
+          "teaching": ""
+        },
+        {
+          "number": 12,
+          "title": "半拍与整拍连接",
+          "meter": "4/4",
+          "totalBeats": 8,
+          "notes": [
+            {
+              "beat": 0,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            },
+            {
+              "beat": 1,
+              "beats": 0.5,
+              "duration": 0.38,
+              "key": 7
+            },
+            {
+              "beat": 1.5,
+              "beats": 0.5,
+              "duration": 0.38,
+              "key": 7
+            },
+            {
+              "beat": 2,
+              "beats": 2,
+              "duration": 1.88,
+              "key": 7
+            },
+            {
+              "beat": 4,
+              "beats": 2,
+              "duration": 1.88,
+              "key": 7
+            },
+            {
+              "beat": 6,
+              "beats": 0.5,
+              "duration": 0.38,
+              "key": 7
+            },
+            {
+              "beat": 6.5,
+              "beats": 0.5,
+              "duration": 0.38,
+              "key": 7
+            },
+            {
+              "beat": 7,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            }
+          ],
+          "phase": "四四拍基础",
+          "teaching": ""
+        },
+        {
+          "number": 13,
+          "title": "三个一拍音",
+          "meter": "3/4",
+          "totalBeats": 3,
+          "notes": [
+            {
+              "beat": 0,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            },
+            {
+              "beat": 1,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            },
+            {
+              "beat": 2,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            }
+          ],
+          "phase": "三四拍基础",
+          "teaching": ""
+        },
+        {
+          "number": 14,
+          "title": "两拍接一拍",
+          "meter": "3/4",
+          "totalBeats": 3,
+          "notes": [
+            {
+              "beat": 0,
+              "beats": 2,
+              "duration": 1.88,
+              "key": 7
+            },
+            {
+              "beat": 2,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            }
+          ],
+          "phase": "三四拍基础",
+          "teaching": ""
+        },
+        {
+          "number": 15,
+          "title": "一拍接两拍",
+          "meter": "3/4",
+          "totalBeats": 3,
+          "notes": [
+            {
+              "beat": 0,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            },
+            {
+              "beat": 1,
+              "beats": 2,
+              "duration": 1.88,
+              "key": 7
+            }
+          ],
+          "phase": "三四拍基础",
+          "teaching": ""
+        },
+        {
+          "number": 16,
+          "title": "保持三拍",
+          "meter": "3/4",
+          "totalBeats": 3,
+          "notes": [
+            {
+              "beat": 0,
+              "beats": 3,
+              "duration": 2.88,
+              "key": 7
+            }
+          ],
+          "phase": "三四拍基础",
+          "teaching": ""
+        },
+        {
+          "number": 17,
+          "title": "三拍句子连接",
+          "meter": "3/4",
+          "totalBeats": 6,
+          "notes": [
+            {
+              "beat": 0,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            },
+            {
+              "beat": 1,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            },
+            {
+              "beat": 2,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            },
+            {
+              "beat": 3,
+              "beats": 2,
+              "duration": 1.88,
+              "key": 7
+            },
+            {
+              "beat": 5,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            }
+          ],
+          "phase": "三四拍基础",
+          "teaching": ""
+        },
+        {
+          "number": 18,
+          "title": "长短换位置",
+          "meter": "3/4",
+          "totalBeats": 6,
+          "notes": [
+            {
+              "beat": 0,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            },
+            {
+              "beat": 1,
+              "beats": 2,
+              "duration": 1.88,
+              "key": 7
+            },
+            {
+              "beat": 3,
+              "beats": 2,
+              "duration": 1.88,
+              "key": 7
+            },
+            {
+              "beat": 5,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            }
+          ],
+          "phase": "三四拍基础",
+          "teaching": ""
+        },
+        {
+          "number": 19,
+          "title": "三拍中的半拍",
+          "meter": "3/4",
+          "totalBeats": 3,
+          "notes": [
+            {
+              "beat": 0,
+              "beats": 0.5,
+              "duration": 0.38,
+              "key": 7
+            },
+            {
+              "beat": 0.5,
+              "beats": 0.5,
+              "duration": 0.38,
+              "key": 7
+            },
+            {
+              "beat": 1,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            },
+            {
+              "beat": 2,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            }
+          ],
+          "phase": "三四拍基础",
+          "teaching": ""
+        },
+        {
+          "number": 20,
+          "title": "三拍中的细分连接",
+          "meter": "3/4",
+          "totalBeats": 6,
+          "notes": [
+            {
+              "beat": 0,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            },
+            {
+              "beat": 1,
+              "beats": 0.5,
+              "duration": 0.38,
+              "key": 7
+            },
+            {
+              "beat": 1.5,
+              "beats": 0.5,
+              "duration": 0.38,
+              "key": 7
+            },
+            {
+              "beat": 2,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            },
+            {
+              "beat": 3,
+              "beats": 2,
+              "duration": 1.88,
+              "key": 7
+            },
+            {
+              "beat": 5,
+              "beats": 0.5,
+              "duration": 0.38,
+              "key": 7
+            },
+            {
+              "beat": 5.5,
+              "beats": 0.5,
+              "duration": 0.38,
+              "key": 7
+            }
+          ],
+          "phase": "三四拍基础",
+          "teaching": ""
+        },
+        {
+          "number": 21,
+          "title": "停下来认识附点：一拍变一拍半",
+          "meter": "4/4",
+          "totalBeats": 8,
+          "notes": [
+            {
+              "beat": 0,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            },
+            {
+              "beat": 1,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            },
+            {
+              "beat": 2,
+              "beats": 2,
+              "duration": 1.88,
+              "key": 7
+            },
+            {
+              "beat": 4,
+              "beats": 1.5,
+              "duration": 1.38,
+              "key": 7
+            },
+            {
+              "beat": 5.5,
+              "beats": 0.5,
+              "duration": 0.38,
+              "key": 7
+            },
+            {
+              "beat": 6,
+              "beats": 2,
+              "duration": 1.88,
+              "key": 7
+            }
+          ],
+          "phase": "附点独立讲解",
+          "teaching": "先不用录制。附点加在音符后面，让它增加自己原时值的一半，不是固定增加一拍。四分音符原来一拍，加半拍后变一点五拍，也叫一拍半。后面若接半拍音，两个音仍合计两拍。按播放键听两小节对比：先是一拍、一拍、两拍；再是一拍半、半拍、两拍。注意第二个音晚半拍才开始，但每小节总共仍是四拍。听懂后说下一组，不必现在录制。",
+          "lessonOnly": true
+        },
+        {
+          "number": 22,
+          "title": "附点二分音符：两拍变三拍",
+          "meter": "3/4",
+          "totalBeats": 6,
+          "notes": [
+            {
+              "beat": 0,
+              "beats": 2,
+              "duration": 1.88,
+              "key": 7
+            },
+            {
+              "beat": 2,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            },
+            {
+              "beat": 3,
+              "beats": 3,
+              "duration": 2.88,
+              "key": 7
+            }
+          ],
+          "phase": "附点独立讲解",
+          "teaching": "再听另一种附点。二分音符原来两拍，附点增加它的一半，也就是一拍，所以变三拍。先听两拍加一拍两个声音，再听持续三拍的一个声音。持续三拍与之前保持三拍的听感相同；附点解释这个三拍时值怎样由两拍音符增加一半得到，不是一种新的拍号。请按播放键听，听懂后说下一组。",
+          "lessonOnly": true
+        },
+        {
+          "number": 23,
+          "title": "一拍半、半拍、两拍",
+          "meter": "4/4",
+          "totalBeats": 4,
+          "notes": [
+            {
+              "beat": 0,
+              "beats": 1.5,
+              "duration": 1.38,
+              "key": 7
+            },
+            {
+              "beat": 1.5,
+              "beats": 0.5,
+              "duration": 0.38,
+              "key": 7
+            },
+            {
+              "beat": 2,
+              "beats": 2,
+              "duration": 1.88,
+              "key": 7
+            }
+          ],
+          "phase": "附点简单模仿",
+          "teaching": ""
+        },
+        {
+          "number": 24,
+          "title": "两组长短：一拍半接半拍",
+          "meter": "4/4",
+          "totalBeats": 4,
+          "notes": [
+            {
+              "beat": 0,
+              "beats": 1.5,
+              "duration": 1.38,
+              "key": 7
+            },
+            {
+              "beat": 1.5,
+              "beats": 0.5,
+              "duration": 0.38,
+              "key": 7
+            },
+            {
+              "beat": 2,
+              "beats": 1.5,
+              "duration": 1.38,
+              "key": 7
+            },
+            {
+              "beat": 3.5,
+              "beats": 0.5,
+              "duration": 0.38,
+              "key": 7
+            }
+          ],
+          "phase": "附点简单模仿",
+          "teaching": ""
+        },
+        {
+          "number": 25,
+          "title": "先两拍，再一拍半和半拍",
+          "meter": "4/4",
+          "totalBeats": 4,
+          "notes": [
+            {
+              "beat": 0,
+              "beats": 2,
+              "duration": 1.88,
+              "key": 7
+            },
+            {
+              "beat": 2,
+              "beats": 1.5,
+              "duration": 1.38,
+              "key": 7
+            },
+            {
+              "beat": 3.5,
+              "beats": 0.5,
+              "duration": 0.38,
+              "key": 7
+            }
+          ],
+          "phase": "附点简单模仿",
+          "teaching": ""
+        },
+        {
+          "number": 26,
+          "title": "一拍半、半拍、一拍",
+          "meter": "3/4",
+          "totalBeats": 3,
+          "notes": [
+            {
+              "beat": 0,
+              "beats": 1.5,
+              "duration": 1.38,
+              "key": 7
+            },
+            {
+              "beat": 1.5,
+              "beats": 0.5,
+              "duration": 0.38,
+              "key": 7
+            },
+            {
+              "beat": 2,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            }
+          ],
+          "phase": "附点简单模仿",
+          "teaching": ""
+        },
+        {
+          "number": 27,
+          "title": "一拍、一拍半、半拍",
+          "meter": "3/4",
+          "totalBeats": 3,
+          "notes": [
+            {
+              "beat": 0,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            },
+            {
+              "beat": 1,
+              "beats": 1.5,
+              "duration": 1.38,
+              "key": 7
+            },
+            {
+              "beat": 2.5,
+              "beats": 0.5,
+              "duration": 0.38,
+              "key": 7
+            }
+          ],
+          "phase": "附点简单模仿",
+          "teaching": ""
+        },
+        {
+          "number": 28,
+          "title": "一个附点二分音符",
+          "meter": "3/4",
+          "totalBeats": 3,
+          "notes": [
+            {
+              "beat": 0,
+              "beats": 3,
+              "duration": 2.88,
+              "key": 7
+            }
+          ],
+          "phase": "附点简单模仿",
+          "teaching": ""
+        },
+        {
+          "number": 29,
+          "title": "附点放在句头",
+          "meter": "4/4",
+          "totalBeats": 4,
+          "notes": [
+            {
+              "beat": 0,
+              "beats": 1.5,
+              "duration": 1.38,
+              "key": 7
+            },
+            {
+              "beat": 1.5,
+              "beats": 0.5,
+              "duration": 0.38,
+              "key": 7
+            },
+            {
+              "beat": 2,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            },
+            {
+              "beat": 3,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            }
+          ],
+          "phase": "四四拍附点变化",
+          "teaching": ""
+        },
+        {
+          "number": 30,
+          "title": "附点放在句中",
+          "meter": "4/4",
+          "totalBeats": 4,
+          "notes": [
+            {
+              "beat": 0,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            },
+            {
+              "beat": 1,
+              "beats": 1.5,
+              "duration": 1.38,
+              "key": 7
+            },
+            {
+              "beat": 2.5,
+              "beats": 0.5,
+              "duration": 0.38,
+              "key": 7
+            },
+            {
+              "beat": 3,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            }
+          ],
+          "phase": "四四拍附点变化",
+          "teaching": ""
+        },
+        {
+          "number": 31,
+          "title": "附点放在句尾",
+          "meter": "4/4",
+          "totalBeats": 4,
+          "notes": [
+            {
+              "beat": 0,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            },
+            {
+              "beat": 1,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            },
+            {
+              "beat": 2,
+              "beats": 1.5,
+              "duration": 1.38,
+              "key": 7
+            },
+            {
+              "beat": 3.5,
+              "beats": 0.5,
+              "duration": 0.38,
+              "key": 7
+            }
+          ],
+          "phase": "四四拍附点变化",
+          "teaching": ""
+        },
+        {
+          "number": 32,
+          "title": "长短和等长对照",
+          "meter": "4/4",
+          "totalBeats": 8,
+          "notes": [
+            {
+              "beat": 0,
+              "beats": 1.5,
+              "duration": 1.38,
+              "key": 7
+            },
+            {
+              "beat": 1.5,
+              "beats": 0.5,
+              "duration": 0.38,
+              "key": 7
+            },
+            {
+              "beat": 2,
+              "beats": 2,
+              "duration": 1.88,
+              "key": 7
+            },
+            {
+              "beat": 4,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            },
+            {
+              "beat": 5,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            },
+            {
+              "beat": 6,
+              "beats": 2,
+              "duration": 1.88,
+              "key": 7
+            }
+          ],
+          "phase": "四四拍附点变化",
+          "teaching": ""
+        },
+        {
+          "number": 33,
+          "title": "附点与两拍音换位",
+          "meter": "4/4",
+          "totalBeats": 8,
+          "notes": [
+            {
+              "beat": 0,
+              "beats": 2,
+              "duration": 1.88,
+              "key": 7
+            },
+            {
+              "beat": 2,
+              "beats": 1.5,
+              "duration": 1.38,
+              "key": 7
+            },
+            {
+              "beat": 3.5,
+              "beats": 0.5,
+              "duration": 0.38,
+              "key": 7
+            },
+            {
+              "beat": 4,
+              "beats": 1.5,
+              "duration": 1.38,
+              "key": 7
+            },
+            {
+              "beat": 5.5,
+              "beats": 0.5,
+              "duration": 0.38,
+              "key": 7
+            },
+            {
+              "beat": 6,
+              "beats": 2,
+              "duration": 1.88,
+              "key": 7
+            }
+          ],
+          "phase": "四四拍附点变化",
+          "teaching": ""
+        },
+        {
+          "number": 34,
+          "title": "附点二分加一拍与两拍加两拍",
+          "meter": "4/4",
+          "totalBeats": 8,
+          "notes": [
+            {
+              "beat": 0,
+              "beats": 3,
+              "duration": 2.88,
+              "key": 7
+            },
+            {
+              "beat": 3,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            },
+            {
+              "beat": 4,
+              "beats": 2,
+              "duration": 1.88,
+              "key": 7
+            },
+            {
+              "beat": 6,
+              "beats": 2,
+              "duration": 1.88,
+              "key": 7
+            }
+          ],
+          "phase": "四四拍附点变化",
+          "teaching": ""
+        },
+        {
+          "number": 35,
+          "title": "四小节组合句",
+          "meter": "4/4",
+          "totalBeats": 16,
+          "notes": [
+            {
+              "beat": 0,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            },
+            {
+              "beat": 1,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            },
+            {
+              "beat": 2,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            },
+            {
+              "beat": 3,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            },
+            {
+              "beat": 4,
+              "beats": 1.5,
+              "duration": 1.38,
+              "key": 7
+            },
+            {
+              "beat": 5.5,
+              "beats": 0.5,
+              "duration": 0.38,
+              "key": 7
+            },
+            {
+              "beat": 6,
+              "beats": 2,
+              "duration": 1.88,
+              "key": 7
+            },
+            {
+              "beat": 8,
+              "beats": 2,
+              "duration": 1.88,
+              "key": 7
+            },
+            {
+              "beat": 10,
+              "beats": 1.5,
+              "duration": 1.38,
+              "key": 7
+            },
+            {
+              "beat": 11.5,
+              "beats": 0.5,
+              "duration": 0.38,
+              "key": 7
+            },
+            {
+              "beat": 12,
+              "beats": 3,
+              "duration": 2.88,
+              "key": 7
+            },
+            {
+              "beat": 15,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            }
+          ],
+          "phase": "四四拍附点变化",
+          "teaching": ""
+        },
+        {
+          "number": 36,
+          "title": "句头的附点组合",
+          "meter": "3/4",
+          "totalBeats": 3,
+          "notes": [
+            {
+              "beat": 0,
+              "beats": 1.5,
+              "duration": 1.38,
+              "key": 7
+            },
+            {
+              "beat": 1.5,
+              "beats": 0.5,
+              "duration": 0.38,
+              "key": 7
+            },
+            {
+              "beat": 2,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            }
+          ],
+          "phase": "三四拍附点变化",
+          "teaching": ""
+        },
+        {
+          "number": 37,
+          "title": "句尾的附点组合",
+          "meter": "3/4",
+          "totalBeats": 3,
+          "notes": [
+            {
+              "beat": 0,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            },
+            {
+              "beat": 1,
+              "beats": 1.5,
+              "duration": 1.38,
+              "key": 7
+            },
+            {
+              "beat": 2.5,
+              "beats": 0.5,
+              "duration": 0.38,
+              "key": 7
+            }
+          ],
+          "phase": "三四拍附点变化",
+          "teaching": ""
+        },
+        {
+          "number": 38,
+          "title": "两个一拍半音",
+          "meter": "3/4",
+          "totalBeats": 3,
+          "notes": [
+            {
+              "beat": 0,
+              "beats": 1.5,
+              "duration": 1.38,
+              "key": 7
+            },
+            {
+              "beat": 1.5,
+              "beats": 1.5,
+              "duration": 1.38,
+              "key": 7
+            }
+          ],
+          "phase": "三四拍附点变化",
+          "teaching": ""
+        },
+        {
+          "number": 39,
+          "title": "附点与普通时值交替",
+          "meter": "3/4",
+          "totalBeats": 6,
+          "notes": [
+            {
+              "beat": 0,
+              "beats": 1.5,
+              "duration": 1.38,
+              "key": 7
+            },
+            {
+              "beat": 1.5,
+              "beats": 0.5,
+              "duration": 0.38,
+              "key": 7
+            },
+            {
+              "beat": 2,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            },
+            {
+              "beat": 3,
+              "beats": 2,
+              "duration": 1.88,
+              "key": 7
+            },
+            {
+              "beat": 5,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            }
+          ],
+          "phase": "三四拍附点变化",
+          "teaching": ""
+        },
+        {
+          "number": 40,
+          "title": "持续三拍后改变起音位置",
+          "meter": "3/4",
+          "totalBeats": 6,
+          "notes": [
+            {
+              "beat": 0,
+              "beats": 3,
+              "duration": 2.88,
+              "key": 7
+            },
+            {
+              "beat": 3,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            },
+            {
+              "beat": 4,
+              "beats": 1.5,
+              "duration": 1.38,
+              "key": 7
+            },
+            {
+              "beat": 5.5,
+              "beats": 0.5,
+              "duration": 0.38,
+              "key": 7
+            }
+          ],
+          "phase": "三四拍附点变化",
+          "teaching": ""
+        },
+        {
+          "number": 41,
+          "title": "四小节三拍组合句",
+          "meter": "3/4",
+          "totalBeats": 12,
+          "notes": [
+            {
+              "beat": 0,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            },
+            {
+              "beat": 1,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            },
+            {
+              "beat": 2,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            },
+            {
+              "beat": 3,
+              "beats": 1.5,
+              "duration": 1.38,
+              "key": 7
+            },
+            {
+              "beat": 4.5,
+              "beats": 0.5,
+              "duration": 0.38,
+              "key": 7
+            },
+            {
+              "beat": 5,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            },
+            {
+              "beat": 6,
+              "beats": 1,
+              "duration": 0.88,
+              "key": 7
+            },
+            {
+              "beat": 7,
+              "beats": 1.5,
+              "duration": 1.38,
+              "key": 7
+            },
+            {
+              "beat": 8.5,
+              "beats": 0.5,
+              "duration": 0.38,
+              "key": 7
+            },
+            {
+              "beat": 9,
+              "beats": 3,
+              "duration": 2.88,
+              "key": 7
+            }
+          ],
+          "phase": "三四拍附点变化",
+          "teaching": ""
+        }
+      ]
+    },
+    {
+      "id": "P12",
+      "title": "三音旋律",
+      "goal": "用玛丽三音简化版练相邻音高与回到起点",
+      "sections": [
+        {
+          "title": "相邻音高与键位",
+          "start": 0,
+          "end": 2
+        },
+        {
+          "title": "玛丽短句模仿",
+          "start": 3,
+          "end": 6
+        },
+        {
+          "title": "四句连接",
+          "start": 7,
+          "end": 7
+        }
+      ],
+      "groups": [
+        {
+          "number": 1,
+          "title": "同音定位",
+          "totalBeats": 4,
+          "notes": [
+            {
+              "key": 9,
+              "beat": 0,
+              "duration": 0.85,
+              "beats": 1
+            },
+            {
+              "key": 9,
+              "beat": 1,
+              "duration": 0.85,
+              "beats": 1
+            },
+            {
+              "key": 9,
+              "beat": 2,
+              "duration": 1.85,
+              "beats": 2
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "向下走：咪来哆",
+          "totalBeats": 4,
+          "notes": [
+            {
+              "key": 9,
+              "beat": 0,
+              "duration": 0.85,
+              "beats": 1
+            },
+            {
+              "key": 8,
+              "beat": 1,
+              "duration": 0.85,
+              "beats": 1
+            },
+            {
+              "key": 7,
+              "beat": 2,
+              "duration": 1.85,
+              "beats": 2
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "向上走：哆来咪",
+          "totalBeats": 4,
+          "notes": [
+            {
+              "key": 7,
+              "beat": 0,
+              "duration": 0.85,
+              "beats": 1
+            },
+            {
+              "key": 8,
+              "beat": 1,
+              "duration": 0.85,
+              "beats": 1
+            },
+            {
+              "key": 9,
+              "beat": 2,
+              "duration": 1.85,
+              "beats": 2
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "玛丽第一句",
+          "totalBeats": 8,
+          "notes": [
+            {
+              "key": 9,
+              "beat": 0,
+              "duration": 0.85,
+              "beats": 1
+            },
+            {
+              "key": 8,
+              "beat": 1,
+              "duration": 0.85,
+              "beats": 1
+            },
+            {
+              "key": 7,
+              "beat": 2,
+              "duration": 0.85,
+              "beats": 1
+            },
+            {
+              "key": 8,
+              "beat": 3,
+              "duration": 0.85,
+              "beats": 1
+            },
+            {
+              "key": 9,
+              "beat": 4,
+              "duration": 0.85,
+              "beats": 1
+            },
+            {
+              "key": 9,
+              "beat": 5,
+              "duration": 0.85,
+              "beats": 1
+            },
+            {
+              "key": 9,
+              "beat": 6,
+              "duration": 1.85,
+              "beats": 2
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "title": "玛丽第二句",
+          "totalBeats": 8,
+          "notes": [
+            {
+              "key": 8,
+              "beat": 0,
+              "duration": 0.85,
+              "beats": 1
+            },
+            {
+              "key": 8,
+              "beat": 1,
+              "duration": 0.85,
+              "beats": 1
+            },
+            {
+              "key": 8,
+              "beat": 2,
+              "duration": 1.85,
+              "beats": 2
+            },
+            {
+              "key": 9,
+              "beat": 4,
+              "duration": 0.85,
+              "beats": 1
+            },
+            {
+              "key": 9,
+              "beat": 5,
+              "duration": 0.85,
+              "beats": 1
+            },
+            {
+              "key": 9,
+              "beat": 6,
+              "duration": 1.85,
+              "beats": 2
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "title": "玛丽第三句",
+          "totalBeats": 8,
+          "notes": [
+            {
+              "key": 9,
+              "beat": 0,
+              "duration": 0.85,
+              "beats": 1
+            },
+            {
+              "key": 8,
+              "beat": 1,
+              "duration": 0.85,
+              "beats": 1
+            },
+            {
+              "key": 7,
+              "beat": 2,
+              "duration": 0.85,
+              "beats": 1
+            },
+            {
+              "key": 8,
+              "beat": 3,
+              "duration": 0.85,
+              "beats": 1
+            },
+            {
+              "key": 9,
+              "beat": 4,
+              "duration": 0.85,
+              "beats": 1
+            },
+            {
+              "key": 9,
+              "beat": 5,
+              "duration": 0.85,
+              "beats": 1
+            },
+            {
+              "key": 9,
+              "beat": 6,
+              "duration": 0.85,
+              "beats": 1
+            },
+            {
+              "key": 9,
+              "beat": 7,
+              "duration": 0.85,
+              "beats": 1
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "title": "玛丽结束句",
+          "totalBeats": 8,
+          "notes": [
+            {
+              "key": 8,
+              "beat": 0,
+              "duration": 0.85,
+              "beats": 1
+            },
+            {
+              "key": 8,
+              "beat": 1,
+              "duration": 0.85,
+              "beats": 1
+            },
+            {
+              "key": 9,
+              "beat": 2,
+              "duration": 0.85,
+              "beats": 1
+            },
+            {
+              "key": 8,
+              "beat": 3,
+              "duration": 0.85,
+              "beats": 1
+            },
+            {
+              "key": 7,
+              "beat": 4,
+              "duration": 3.85,
+              "beats": 4
+            }
+          ]
+        },
+        {
+          "number": 8,
+          "title": "玛丽四句连接",
+          "totalBeats": 32,
+          "notes": [
+            {
+              "key": 9,
+              "beat": 0,
+              "duration": 0.85,
+              "beats": 1
+            },
+            {
+              "key": 8,
+              "beat": 1,
+              "duration": 0.85,
+              "beats": 1
+            },
+            {
+              "key": 7,
+              "beat": 2,
+              "duration": 0.85,
+              "beats": 1
+            },
+            {
+              "key": 8,
+              "beat": 3,
+              "duration": 0.85,
+              "beats": 1
+            },
+            {
+              "key": 9,
+              "beat": 4,
+              "duration": 0.85,
+              "beats": 1
+            },
+            {
+              "key": 9,
+              "beat": 5,
+              "duration": 0.85,
+              "beats": 1
+            },
+            {
+              "key": 9,
+              "beat": 6,
+              "duration": 1.85,
+              "beats": 2
+            },
+            {
+              "key": 8,
+              "beat": 8,
+              "duration": 0.85,
+              "beats": 1
+            },
+            {
+              "key": 8,
+              "beat": 9,
+              "duration": 0.85,
+              "beats": 1
+            },
+            {
+              "key": 8,
+              "beat": 10,
+              "duration": 1.85,
+              "beats": 2
+            },
+            {
+              "key": 9,
+              "beat": 12,
+              "duration": 0.85,
+              "beats": 1
+            },
+            {
+              "key": 9,
+              "beat": 13,
+              "duration": 0.85,
+              "beats": 1
+            },
+            {
+              "key": 9,
+              "beat": 14,
+              "duration": 1.85,
+              "beats": 2
+            },
+            {
+              "key": 9,
+              "beat": 16,
+              "duration": 0.85,
+              "beats": 1
+            },
+            {
+              "key": 8,
+              "beat": 17,
+              "duration": 0.85,
+              "beats": 1
+            },
+            {
+              "key": 7,
+              "beat": 18,
+              "duration": 0.85,
+              "beats": 1
+            },
+            {
+              "key": 8,
+              "beat": 19,
+              "duration": 0.85,
+              "beats": 1
+            },
+            {
+              "key": 9,
+              "beat": 20,
+              "duration": 0.85,
+              "beats": 1
+            },
+            {
+              "key": 9,
+              "beat": 21,
+              "duration": 0.85,
+              "beats": 1
+            },
+            {
+              "key": 9,
+              "beat": 22,
+              "duration": 0.85,
+              "beats": 1
+            },
+            {
+              "key": 9,
+              "beat": 23,
+              "duration": 0.85,
+              "beats": 1
+            },
+            {
+              "key": 8,
+              "beat": 24,
+              "duration": 0.85,
+              "beats": 1
+            },
+            {
+              "key": 8,
+              "beat": 25,
+              "duration": 0.85,
+              "beats": 1
+            },
+            {
+              "key": 9,
+              "beat": 26,
+              "duration": 0.85,
+              "beats": 1
+            },
+            {
+              "key": 8,
+              "beat": 27,
+              "duration": 0.85,
+              "beats": 1
+            },
+            {
+              "key": 7,
+              "beat": 28,
+              "duration": 3.85,
+              "beats": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P13",
+      "title": "乐句与连接",
+      "goal": "练习句尾、停顿、两句连接和四句连续演奏",
+      "sections": [
+        {
+          "title": "第1至4小节：短句到连接",
+          "start": 0,
+          "end": 2
+        },
+        {
+          "title": "第5至8小节：回应句连接",
+          "start": 3,
+          "end": 5
+        },
+        {
+          "title": "前八小节连续演奏",
+          "start": 6,
+          "end": 7
+        }
+      ],
+      "groups": [
+        {
+          "number": 1,
+          "title": "欢乐颂第1至2小节",
+          "totalBeats": 8,
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 1,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 2,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 10
+            },
+            {
+              "beat": 3,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 11
+            },
+            {
+              "beat": 4,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 11
+            },
+            {
+              "beat": 5,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 10
+            },
+            {
+              "beat": 6,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 7,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 8
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "欢乐颂第3至4小节",
+          "totalBeats": 8,
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 7
+            },
+            {
+              "beat": 1,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 7
+            },
+            {
+              "beat": 2,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 8
+            },
+            {
+              "beat": 3,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 4,
+              "duration": 1.2,
+              "beats": 1.5,
+              "key": 9
+            },
+            {
+              "beat": 5.5,
+              "duration": 0.3,
+              "beats": 0.5,
+              "key": 8
+            },
+            {
+              "beat": 6,
+              "duration": 1.7,
+              "beats": 2,
+              "key": 8
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "连接第1至4小节，不额外停顿",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 1,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 2,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 10
+            },
+            {
+              "beat": 3,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 11
+            },
+            {
+              "beat": 4,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 11
+            },
+            {
+              "beat": 5,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 10
+            },
+            {
+              "beat": 6,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 7,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 8
+            },
+            {
+              "beat": 8,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 7
+            },
+            {
+              "beat": 9,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 7
+            },
+            {
+              "beat": 10,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 8
+            },
+            {
+              "beat": 11,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 12,
+              "duration": 1.2,
+              "beats": 1.5,
+              "key": 9
+            },
+            {
+              "beat": 13.5,
+              "duration": 0.3,
+              "beats": 0.5,
+              "key": 8
+            },
+            {
+              "beat": 14,
+              "duration": 1.7,
+              "beats": 2,
+              "key": 8
+            }
+          ],
+          "totalBeats": 16
+        },
+        {
+          "number": 4,
+          "title": "欢乐颂第5至6小节",
+          "totalBeats": 8,
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 1,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 2,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 10
+            },
+            {
+              "beat": 3,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 11
+            },
+            {
+              "beat": 4,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 11
+            },
+            {
+              "beat": 5,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 10
+            },
+            {
+              "beat": 6,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 7,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 8
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "title": "欢乐颂第7至8小节",
+          "totalBeats": 8,
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 7
+            },
+            {
+              "beat": 1,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 7
+            },
+            {
+              "beat": 2,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 8
+            },
+            {
+              "beat": 3,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 4,
+              "duration": 1.2,
+              "beats": 1.5,
+              "key": 8
+            },
+            {
+              "beat": 5.5,
+              "duration": 0.3,
+              "beats": 0.5,
+              "key": 7
+            },
+            {
+              "beat": 6,
+              "duration": 1.7,
+              "beats": 2,
+              "key": 7
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "title": "连接第5至8小节，不额外停顿",
+          "totalBeats": 16,
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 1,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 2,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 10
+            },
+            {
+              "beat": 3,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 11
+            },
+            {
+              "beat": 4,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 11
+            },
+            {
+              "beat": 5,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 10
+            },
+            {
+              "beat": 6,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 7,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 8
+            },
+            {
+              "beat": 8,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 7
+            },
+            {
+              "beat": 9,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 7
+            },
+            {
+              "beat": 10,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 8
+            },
+            {
+              "beat": 11,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 12,
+              "duration": 1.2,
+              "beats": 1.5,
+              "key": 8
+            },
+            {
+              "beat": 13.5,
+              "duration": 0.3,
+              "beats": 0.5,
+              "key": 7
+            },
+            {
+              "beat": 14,
+              "duration": 1.7,
+              "beats": 2,
+              "key": 7
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "title": "连接第1至8小节",
+          "totalBeats": 32,
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 1,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 2,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 10
+            },
+            {
+              "beat": 3,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 11
+            },
+            {
+              "beat": 4,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 11
+            },
+            {
+              "beat": 5,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 10
+            },
+            {
+              "beat": 6,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 7,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 8
+            },
+            {
+              "beat": 8,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 7
+            },
+            {
+              "beat": 9,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 7
+            },
+            {
+              "beat": 10,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 8
+            },
+            {
+              "beat": 11,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 12,
+              "duration": 1.2,
+              "beats": 1.5,
+              "key": 9
+            },
+            {
+              "beat": 13.5,
+              "duration": 0.3,
+              "beats": 0.5,
+              "key": 8
+            },
+            {
+              "beat": 14,
+              "duration": 1.7,
+              "beats": 2,
+              "key": 8
+            },
+            {
+              "beat": 16,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 17,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 18,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 10
+            },
+            {
+              "beat": 19,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 11
+            },
+            {
+              "beat": 20,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 11
+            },
+            {
+              "beat": 21,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 10
+            },
+            {
+              "beat": 22,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 23,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 8
+            },
+            {
+              "beat": 24,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 7
+            },
+            {
+              "beat": 25,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 7
+            },
+            {
+              "beat": 26,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 8
+            },
+            {
+              "beat": 27,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 28,
+              "duration": 1.2,
+              "beats": 1.5,
+              "key": 8
+            },
+            {
+              "beat": 29.5,
+              "duration": 0.3,
+              "beats": 0.5,
+              "key": 7
+            },
+            {
+              "beat": 30,
+              "duration": 1.7,
+              "beats": 2,
+              "key": 7
+            }
+          ]
+        },
+        {
+          "number": 8,
+          "title": "前八小节连续复现",
+          "totalBeats": 32,
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 1,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 2,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 10
+            },
+            {
+              "beat": 3,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 11
+            },
+            {
+              "beat": 4,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 11
+            },
+            {
+              "beat": 5,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 10
+            },
+            {
+              "beat": 6,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 7,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 8
+            },
+            {
+              "beat": 8,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 7
+            },
+            {
+              "beat": 9,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 7
+            },
+            {
+              "beat": 10,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 8
+            },
+            {
+              "beat": 11,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 12,
+              "duration": 1.2,
+              "beats": 1.5,
+              "key": 9
+            },
+            {
+              "beat": 13.5,
+              "duration": 0.3,
+              "beats": 0.5,
+              "key": 8
+            },
+            {
+              "beat": 14,
+              "duration": 1.7,
+              "beats": 2,
+              "key": 8
+            },
+            {
+              "beat": 16,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 17,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 18,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 10
+            },
+            {
+              "beat": 19,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 11
+            },
+            {
+              "beat": 20,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 11
+            },
+            {
+              "beat": 21,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 10
+            },
+            {
+              "beat": 22,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 23,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 8
+            },
+            {
+              "beat": 24,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 7
+            },
+            {
+              "beat": 25,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 7
+            },
+            {
+              "beat": 26,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 8
+            },
+            {
+              "beat": 27,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 28,
+              "duration": 1.2,
+              "beats": 1.5,
+              "key": 8
+            },
+            {
+              "beat": 29.5,
+              "duration": 0.3,
+              "beats": 0.5,
+              "key": 7
+            },
+            {
+              "beat": 30,
+              "duration": 1.7,
+              "beats": 2,
+              "key": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P14",
+      "title": "完整旋律",
+      "goal": "从第九小节新材料出发，连接回归句并连续演奏欢乐颂十六小节主题",
+      "sections": [
+        {
+          "title": "中段新材料：第9至12小节",
+          "start": 0,
+          "end": 2
+        },
+        {
+          "title": "回归与整曲连续演奏",
+          "start": 3,
+          "end": 5
+        },
+        {
+          "title": "可选复习：前八小节",
+          "start": 6,
+          "end": 7
+        }
+      ],
+      "groups": [
+        {
+          "number": 1,
+          "title": "欢乐颂中段第9至10小节",
+          "totalBeats": 8,
+          "notes": [
+            {
+              "key": 8,
+              "beats": 1,
+              "beat": 0,
+              "duration": 0.85
+            },
+            {
+              "key": 8,
+              "beats": 1,
+              "beat": 1,
+              "duration": 0.85
+            },
+            {
+              "key": 9,
+              "beats": 1,
+              "beat": 2,
+              "duration": 0.85
+            },
+            {
+              "key": 7,
+              "beats": 1,
+              "beat": 3,
+              "duration": 0.85
+            },
+            {
+              "key": 8,
+              "beats": 1,
+              "beat": 4,
+              "duration": 0.85
+            },
+            {
+              "key": 9,
+              "beats": 0.5,
+              "beat": 5,
+              "duration": 0.35
+            },
+            {
+              "key": 10,
+              "beats": 0.5,
+              "beat": 5.5,
+              "duration": 0.35
+            },
+            {
+              "key": 9,
+              "beats": 1,
+              "beat": 6,
+              "duration": 0.85
+            },
+            {
+              "key": 7,
+              "beats": 1,
+              "beat": 7,
+              "duration": 0.85
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "欢乐颂中段第11至12小节",
+          "totalBeats": 8,
+          "notes": [
+            {
+              "key": 8,
+              "beats": 1,
+              "beat": 0,
+              "duration": 0.85
+            },
+            {
+              "key": 9,
+              "beats": 0.5,
+              "beat": 1,
+              "duration": 0.35
+            },
+            {
+              "key": 10,
+              "beats": 0.5,
+              "beat": 1.5,
+              "duration": 0.35
+            },
+            {
+              "key": 9,
+              "beats": 1,
+              "beat": 2,
+              "duration": 0.85
+            },
+            {
+              "key": 8,
+              "beats": 1,
+              "beat": 3,
+              "duration": 0.85
+            },
+            {
+              "key": 7,
+              "beats": 1,
+              "beat": 4,
+              "duration": 0.85
+            },
+            {
+              "key": 8,
+              "beats": 1,
+              "beat": 5,
+              "duration": 0.85
+            },
+            {
+              "key": 4,
+              "beats": 2,
+              "beat": 6,
+              "duration": 1.85
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "欢乐颂第9至12小节",
+          "totalBeats": 16,
+          "notes": [
+            {
+              "key": 8,
+              "beats": 1,
+              "beat": 0,
+              "duration": 0.85
+            },
+            {
+              "key": 8,
+              "beats": 1,
+              "beat": 1,
+              "duration": 0.85
+            },
+            {
+              "key": 9,
+              "beats": 1,
+              "beat": 2,
+              "duration": 0.85
+            },
+            {
+              "key": 7,
+              "beats": 1,
+              "beat": 3,
+              "duration": 0.85
+            },
+            {
+              "key": 8,
+              "beats": 1,
+              "beat": 4,
+              "duration": 0.85
+            },
+            {
+              "key": 9,
+              "beats": 0.5,
+              "beat": 5,
+              "duration": 0.35
+            },
+            {
+              "key": 10,
+              "beats": 0.5,
+              "beat": 5.5,
+              "duration": 0.35
+            },
+            {
+              "key": 9,
+              "beats": 1,
+              "beat": 6,
+              "duration": 0.85
+            },
+            {
+              "key": 7,
+              "beats": 1,
+              "beat": 7,
+              "duration": 0.85
+            },
+            {
+              "key": 8,
+              "beats": 1,
+              "beat": 8,
+              "duration": 0.85
+            },
+            {
+              "key": 9,
+              "beats": 0.5,
+              "beat": 9,
+              "duration": 0.35
+            },
+            {
+              "key": 10,
+              "beats": 0.5,
+              "beat": 9.5,
+              "duration": 0.35
+            },
+            {
+              "key": 9,
+              "beats": 1,
+              "beat": 10,
+              "duration": 0.85
+            },
+            {
+              "key": 8,
+              "beats": 1,
+              "beat": 11,
+              "duration": 0.85
+            },
+            {
+              "key": 7,
+              "beats": 1,
+              "beat": 12,
+              "duration": 0.85
+            },
+            {
+              "key": 8,
+              "beats": 1,
+              "beat": 13,
+              "duration": 0.85
+            },
+            {
+              "key": 4,
+              "beats": 2,
+              "beat": 14,
+              "duration": 1.85
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "欢乐颂回归第13至16小节",
+          "totalBeats": 16,
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 1,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 2,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 10
+            },
+            {
+              "beat": 3,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 11
+            },
+            {
+              "beat": 4,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 11
+            },
+            {
+              "beat": 5,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 10
+            },
+            {
+              "beat": 6,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 7,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 8
+            },
+            {
+              "beat": 8,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 7
+            },
+            {
+              "beat": 9,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 7
+            },
+            {
+              "beat": 10,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 8
+            },
+            {
+              "beat": 11,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 12,
+              "duration": 1.2,
+              "beats": 1.5,
+              "key": 8
+            },
+            {
+              "beat": 13.5,
+              "duration": 0.3,
+              "beats": 0.5,
+              "key": 7
+            },
+            {
+              "beat": 14,
+              "duration": 1.7,
+              "beats": 2,
+              "key": 7
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "title": "连接中段与回归，第9至16小节",
+          "totalBeats": 32,
+          "notes": [
+            {
+              "key": 8,
+              "beats": 1,
+              "beat": 0,
+              "duration": 0.85
+            },
+            {
+              "key": 8,
+              "beats": 1,
+              "beat": 1,
+              "duration": 0.85
+            },
+            {
+              "key": 9,
+              "beats": 1,
+              "beat": 2,
+              "duration": 0.85
+            },
+            {
+              "key": 7,
+              "beats": 1,
+              "beat": 3,
+              "duration": 0.85
+            },
+            {
+              "key": 8,
+              "beats": 1,
+              "beat": 4,
+              "duration": 0.85
+            },
+            {
+              "key": 9,
+              "beats": 0.5,
+              "beat": 5,
+              "duration": 0.35
+            },
+            {
+              "key": 10,
+              "beats": 0.5,
+              "beat": 5.5,
+              "duration": 0.35
+            },
+            {
+              "key": 9,
+              "beats": 1,
+              "beat": 6,
+              "duration": 0.85
+            },
+            {
+              "key": 7,
+              "beats": 1,
+              "beat": 7,
+              "duration": 0.85
+            },
+            {
+              "key": 8,
+              "beats": 1,
+              "beat": 8,
+              "duration": 0.85
+            },
+            {
+              "key": 9,
+              "beats": 0.5,
+              "beat": 9,
+              "duration": 0.35
+            },
+            {
+              "key": 10,
+              "beats": 0.5,
+              "beat": 9.5,
+              "duration": 0.35
+            },
+            {
+              "key": 9,
+              "beats": 1,
+              "beat": 10,
+              "duration": 0.85
+            },
+            {
+              "key": 8,
+              "beats": 1,
+              "beat": 11,
+              "duration": 0.85
+            },
+            {
+              "key": 7,
+              "beats": 1,
+              "beat": 12,
+              "duration": 0.85
+            },
+            {
+              "key": 8,
+              "beats": 1,
+              "beat": 13,
+              "duration": 0.85
+            },
+            {
+              "key": 4,
+              "beats": 2,
+              "beat": 14,
+              "duration": 1.85
+            },
+            {
+              "beat": 16,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 17,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 18,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 10
+            },
+            {
+              "beat": 19,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 11
+            },
+            {
+              "beat": 20,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 11
+            },
+            {
+              "beat": 21,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 10
+            },
+            {
+              "beat": 22,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 23,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 8
+            },
+            {
+              "beat": 24,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 7
+            },
+            {
+              "beat": 25,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 7
+            },
+            {
+              "beat": 26,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 8
+            },
+            {
+              "beat": 27,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 28,
+              "duration": 1.2,
+              "beats": 1.5,
+              "key": 8
+            },
+            {
+              "beat": 29.5,
+              "duration": 0.3,
+              "beats": 0.5,
+              "key": 7
+            },
+            {
+              "beat": 30,
+              "duration": 1.7,
+              "beats": 2,
+              "key": 7
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "title": "欢乐颂完整十六小节主题",
+          "totalBeats": 64,
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 1,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 2,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 10
+            },
+            {
+              "beat": 3,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 11
+            },
+            {
+              "beat": 4,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 11
+            },
+            {
+              "beat": 5,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 10
+            },
+            {
+              "beat": 6,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 7,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 8
+            },
+            {
+              "beat": 8,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 7
+            },
+            {
+              "beat": 9,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 7
+            },
+            {
+              "beat": 10,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 8
+            },
+            {
+              "beat": 11,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 12,
+              "duration": 1.2,
+              "beats": 1.5,
+              "key": 9
+            },
+            {
+              "beat": 13.5,
+              "duration": 0.3,
+              "beats": 0.5,
+              "key": 8
+            },
+            {
+              "beat": 14,
+              "duration": 1.7,
+              "beats": 2,
+              "key": 8
+            },
+            {
+              "beat": 16,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 17,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 18,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 10
+            },
+            {
+              "beat": 19,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 11
+            },
+            {
+              "beat": 20,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 11
+            },
+            {
+              "beat": 21,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 10
+            },
+            {
+              "beat": 22,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 23,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 8
+            },
+            {
+              "beat": 24,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 7
+            },
+            {
+              "beat": 25,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 7
+            },
+            {
+              "beat": 26,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 8
+            },
+            {
+              "beat": 27,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 28,
+              "duration": 1.2,
+              "beats": 1.5,
+              "key": 8
+            },
+            {
+              "beat": 29.5,
+              "duration": 0.3,
+              "beats": 0.5,
+              "key": 7
+            },
+            {
+              "beat": 30,
+              "duration": 1.7,
+              "beats": 2,
+              "key": 7
+            },
+            {
+              "key": 8,
+              "beats": 1,
+              "beat": 32,
+              "duration": 0.85
+            },
+            {
+              "key": 8,
+              "beats": 1,
+              "beat": 33,
+              "duration": 0.85
+            },
+            {
+              "key": 9,
+              "beats": 1,
+              "beat": 34,
+              "duration": 0.85
+            },
+            {
+              "key": 7,
+              "beats": 1,
+              "beat": 35,
+              "duration": 0.85
+            },
+            {
+              "key": 8,
+              "beats": 1,
+              "beat": 36,
+              "duration": 0.85
+            },
+            {
+              "key": 9,
+              "beats": 0.5,
+              "beat": 37,
+              "duration": 0.35
+            },
+            {
+              "key": 10,
+              "beats": 0.5,
+              "beat": 37.5,
+              "duration": 0.35
+            },
+            {
+              "key": 9,
+              "beats": 1,
+              "beat": 38,
+              "duration": 0.85
+            },
+            {
+              "key": 7,
+              "beats": 1,
+              "beat": 39,
+              "duration": 0.85
+            },
+            {
+              "key": 8,
+              "beats": 1,
+              "beat": 40,
+              "duration": 0.85
+            },
+            {
+              "key": 9,
+              "beats": 0.5,
+              "beat": 41,
+              "duration": 0.35
+            },
+            {
+              "key": 10,
+              "beats": 0.5,
+              "beat": 41.5,
+              "duration": 0.35
+            },
+            {
+              "key": 9,
+              "beats": 1,
+              "beat": 42,
+              "duration": 0.85
+            },
+            {
+              "key": 8,
+              "beats": 1,
+              "beat": 43,
+              "duration": 0.85
+            },
+            {
+              "key": 7,
+              "beats": 1,
+              "beat": 44,
+              "duration": 0.85
+            },
+            {
+              "key": 8,
+              "beats": 1,
+              "beat": 45,
+              "duration": 0.85
+            },
+            {
+              "key": 4,
+              "beats": 2,
+              "beat": 46,
+              "duration": 1.85
+            },
+            {
+              "beat": 48,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 49,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 50,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 10
+            },
+            {
+              "beat": 51,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 11
+            },
+            {
+              "beat": 52,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 11
+            },
+            {
+              "beat": 53,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 10
+            },
+            {
+              "beat": 54,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 55,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 8
+            },
+            {
+              "beat": 56,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 7
+            },
+            {
+              "beat": 57,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 7
+            },
+            {
+              "beat": 58,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 8
+            },
+            {
+              "beat": 59,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 60,
+              "duration": 1.2,
+              "beats": 1.5,
+              "key": 8
+            },
+            {
+              "beat": 61.5,
+              "duration": 0.3,
+              "beats": 0.5,
+              "key": 7
+            },
+            {
+              "beat": 62,
+              "duration": 1.7,
+              "beats": 2,
+              "key": 7
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "title": "可选复习：第1至4小节",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 1,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 2,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 10
+            },
+            {
+              "beat": 3,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 11
+            },
+            {
+              "beat": 4,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 11
+            },
+            {
+              "beat": 5,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 10
+            },
+            {
+              "beat": 6,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 7,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 8
+            },
+            {
+              "beat": 8,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 7
+            },
+            {
+              "beat": 9,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 7
+            },
+            {
+              "beat": 10,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 8
+            },
+            {
+              "beat": 11,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 12,
+              "duration": 1.2,
+              "beats": 1.5,
+              "key": 9
+            },
+            {
+              "beat": 13.5,
+              "duration": 0.3,
+              "beats": 0.5,
+              "key": 8
+            },
+            {
+              "beat": 14,
+              "duration": 1.7,
+              "beats": 2,
+              "key": 8
+            }
+          ],
+          "totalBeats": 16,
+          "optional": true
+        },
+        {
+          "number": 8,
+          "title": "可选复习：第5至8小节",
+          "totalBeats": 16,
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 1,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 2,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 10
+            },
+            {
+              "beat": 3,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 11
+            },
+            {
+              "beat": 4,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 11
+            },
+            {
+              "beat": 5,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 10
+            },
+            {
+              "beat": 6,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 7,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 8
+            },
+            {
+              "beat": 8,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 7
+            },
+            {
+              "beat": 9,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 7
+            },
+            {
+              "beat": 10,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 8
+            },
+            {
+              "beat": 11,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 12,
+              "duration": 1.2,
+              "beats": 1.5,
+              "key": 8
+            },
+            {
+              "beat": 13.5,
+              "duration": 0.3,
+              "beats": 0.5,
+              "key": 7
+            },
+            {
+              "beat": 14,
+              "duration": 1.7,
+              "beats": 2,
+              "key": 7
+            }
+          ],
+          "optional": true
+        }
+      ]
+    },
+    {
+      "id": "P15",
+      "title": "预设鼓点",
+      "goal": "按给定格位复现伴奏，不要求自行设计编曲",
+      "sections": [
+        {
+          "title": "单鼓与拍位",
+          "start": 0,
+          "end": 2
+        },
+        {
+          "title": "双鼓组合",
+          "start": 3,
+          "end": 4
+        },
+        {
+          "title": "指定完整图案",
+          "start": 5,
+          "end": 7
+        }
+      ],
+      "groups": [
+        {
+          "number": 1,
+          "title": "底鼓正拍",
+          "notes": [],
+          "bits": "00000000000000000000000010101010"
+        },
+        {
+          "number": 2,
+          "title": "拍手反拍",
+          "notes": [],
+          "bits": "00000000000000000010001000000000"
+        },
+        {
+          "number": 3,
+          "title": "闭镲均匀八分",
+          "notes": [],
+          "bits": "00000000111111110000000000000000"
+        },
+        {
+          "number": 4,
+          "title": "底鼓与拍手",
+          "notes": [],
+          "bits": "00000000000000000010001010001000"
+        },
+        {
+          "number": 5,
+          "title": "底鼓与闭镲",
+          "notes": [],
+          "bits": "00000000101010100000000010001000"
+        },
+        {
+          "number": 6,
+          "title": "三排组合",
+          "notes": [],
+          "bits": "00000000101010100010001010001000"
+        },
+        {
+          "number": 7,
+          "title": "加入开镲",
+          "notes": [],
+          "bits": "00000010101010000010001010001000"
+        },
+        {
+          "number": 8,
+          "title": "完整节奏复习",
+          "notes": [],
+          "bits": "00000000111111110010001010001000"
+        }
+      ]
+    },
+    {
+      "id": "P16",
+      "title": "预设和弦",
+      "goal": "按给定键号和小节线换和弦，不考和声选择",
+      "sections": [
+        {
+          "title": "单和弦定点",
+          "start": 0,
+          "end": 3
+        },
+        {
+          "title": "两和弦连接",
+          "start": 4,
+          "end": 5
+        },
+        {
+          "title": "给定进行与收束",
+          "start": 6,
+          "end": 7
+        }
+      ],
+      "groups": [
+        {
+          "number": 1,
+          "title": "主和弦定点",
+          "notes": [],
+          "chords": [
+            {
+              "beat": 0,
+              "slot": 0
+            },
+            {
+              "beat": 4,
+              "slot": 0
+            },
+            {
+              "beat": 8,
+              "slot": 0
+            },
+            {
+              "beat": 12,
+              "slot": 0
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "六级和弦定点",
+          "notes": [],
+          "chords": [
+            {
+              "beat": 0,
+              "slot": 5
+            },
+            {
+              "beat": 4,
+              "slot": 5
+            },
+            {
+              "beat": 8,
+              "slot": 5
+            },
+            {
+              "beat": 12,
+              "slot": 5
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "四级和弦定点",
+          "notes": [],
+          "chords": [
+            {
+              "beat": 0,
+              "slot": 3
+            },
+            {
+              "beat": 4,
+              "slot": 3
+            },
+            {
+              "beat": 8,
+              "slot": 3
+            },
+            {
+              "beat": 12,
+              "slot": 3
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "五级和弦定点",
+          "notes": [],
+          "chords": [
+            {
+              "beat": 0,
+              "slot": 4
+            },
+            {
+              "beat": 4,
+              "slot": 4
+            },
+            {
+              "beat": 8,
+              "slot": 4
+            },
+            {
+              "beat": 12,
+              "slot": 4
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "title": "一六连接",
+          "notes": [],
+          "chords": [
+            {
+              "beat": 0,
+              "slot": 0
+            },
+            {
+              "beat": 4,
+              "slot": 5
+            },
+            {
+              "beat": 8,
+              "slot": 0
+            },
+            {
+              "beat": 12,
+              "slot": 5
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "title": "四五连接",
+          "notes": [],
+          "chords": [
+            {
+              "beat": 0,
+              "slot": 3
+            },
+            {
+              "beat": 4,
+              "slot": 4
+            },
+            {
+              "beat": 8,
+              "slot": 3
+            },
+            {
+              "beat": 12,
+              "slot": 4
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "title": "一六四五连接",
+          "notes": [],
+          "chords": [
+            {
+              "beat": 0,
+              "slot": 0
+            },
+            {
+              "beat": 4,
+              "slot": 5
+            },
+            {
+              "beat": 8,
+              "slot": 3
+            },
+            {
+              "beat": 12,
+              "slot": 4
+            }
+          ]
+        },
+        {
+          "number": 8,
+          "title": "一句结束的和弦复习",
+          "notes": [],
+          "chords": [
+            {
+              "beat": 0,
+              "slot": 0
+            },
+            {
+              "beat": 4,
+              "slot": 3
+            },
+            {
+              "beat": 8,
+              "slot": 4
+            },
+            {
+              "beat": 12,
+              "slot": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P17",
+      "title": "声部配合",
+      "goal": "听预设鼓点参照加入旋律，控制进入和结束",
+      "sections": [
+        {
+          "title": "听参照进入短句",
+          "start": 0,
+          "end": 3
+        },
+        {
+          "title": "连接两小节",
+          "start": 4,
+          "end": 5
+        },
+        {
+          "title": "四小节配合",
+          "start": 6,
+          "end": 7
+        }
+      ],
+      "groups": [
+        {
+          "number": 1,
+          "title": "合奏1：欢乐颂第一小节：咪咪发嗦",
+          "totalBeats": 4,
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 1,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 2,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 10
+            },
+            {
+              "beat": 3,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 11
+            }
+          ],
+          "reference": true,
+          "bits": "00000000000000000000000010101010"
+        },
+        {
+          "number": 2,
+          "title": "合奏2：第二小节：嗦发咪来",
+          "totalBeats": 4,
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 11
+            },
+            {
+              "beat": 1,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 10
+            },
+            {
+              "beat": 2,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 3,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 8
+            }
+          ],
+          "reference": true,
+          "bits": "00000000000000000010001000000000"
+        },
+        {
+          "number": 3,
+          "title": "合奏3：第三小节：哆哆来咪",
+          "totalBeats": 4,
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 7
+            },
+            {
+              "beat": 1,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 7
+            },
+            {
+              "beat": 2,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 8
+            },
+            {
+              "beat": 3,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            }
+          ],
+          "reference": true,
+          "bits": "00000000111111110000000000000000"
+        },
+        {
+          "number": 4,
+          "title": "合奏4：收尾音型：咪来来",
+          "totalBeats": 4,
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 1,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 8
+            },
+            {
+              "beat": 2,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 8
+            },
+            {
+              "beat": 3,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 8
+            }
+          ],
+          "reference": true,
+          "bits": "00000000000000000010001010001000"
+        },
+        {
+          "number": 5,
+          "title": "合奏5：前两小节连起来",
+          "totalBeats": 8,
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 1,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 2,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 10
+            },
+            {
+              "beat": 3,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 11
+            },
+            {
+              "beat": 4,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 11
+            },
+            {
+              "beat": 5,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 10
+            },
+            {
+              "beat": 6,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 7,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 8
+            }
+          ],
+          "reference": true,
+          "bits": "00000000101010100000000010001000"
+        },
+        {
+          "number": 6,
+          "title": "合奏6：后两小节过渡",
+          "totalBeats": 8,
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 7
+            },
+            {
+              "beat": 1,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 7
+            },
+            {
+              "beat": 2,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 8
+            },
+            {
+              "beat": 3,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 4,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 5,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 8
+            },
+            {
+              "beat": 6,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 8
+            },
+            {
+              "beat": 7,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 8
+            }
+          ],
+          "reference": true,
+          "bits": "00000000101010100010001010001000"
+        },
+        {
+          "number": 7,
+          "title": "合奏7：欢乐颂前四小节",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 1,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 2,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 10
+            },
+            {
+              "beat": 3,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 11
+            },
+            {
+              "beat": 4,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 11
+            },
+            {
+              "beat": 5,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 10
+            },
+            {
+              "beat": 6,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 7,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 8
+            },
+            {
+              "beat": 8,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 7
+            },
+            {
+              "beat": 9,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 7
+            },
+            {
+              "beat": 10,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 8
+            },
+            {
+              "beat": 11,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 12,
+              "duration": 1.2,
+              "beats": 1.5,
+              "key": 9
+            },
+            {
+              "beat": 13.5,
+              "duration": 0.3,
+              "beats": 0.5,
+              "key": 8
+            },
+            {
+              "beat": 14,
+              "duration": 1.7,
+              "beats": 2,
+              "key": 8
+            }
+          ],
+          "reference": true,
+          "bits": "00000010101010000010001010001000"
+        },
+        {
+          "number": 8,
+          "title": "合奏8：欢乐颂前四小节复习",
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 1,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 2,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 10
+            },
+            {
+              "beat": 3,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 11
+            },
+            {
+              "beat": 4,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 11
+            },
+            {
+              "beat": 5,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 10
+            },
+            {
+              "beat": 6,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 7,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 8
+            },
+            {
+              "beat": 8,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 7
+            },
+            {
+              "beat": 9,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 7
+            },
+            {
+              "beat": 10,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 8
+            },
+            {
+              "beat": 11,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 12,
+              "duration": 1.2,
+              "beats": 1.5,
+              "key": 9
+            },
+            {
+              "beat": 13.5,
+              "duration": 0.3,
+              "beats": 0.5,
+              "key": 8
+            },
+            {
+              "beat": 14,
+              "duration": 1.7,
+              "beats": 2,
+              "key": 8
+            }
+          ],
+          "reference": true,
+          "bits": "00000000111111110010001010001000"
+        }
+      ]
+    },
+    {
+      "id": "P18",
+      "title": "完整作品",
+      "goal": "同一工程录旋律、鼓点和和弦，回听并命名保存",
+      "sections": [
+        {
+          "title": "三声部录制",
+          "start": 0,
+          "end": 2
+        },
+        {
+          "title": "作品回听检查",
+          "start": 3,
+          "end": 3
+        },
+        {
+          "title": "命名与交付",
+          "start": 4,
+          "end": 4
+        }
+      ],
+      "groups": [
+        {
+          "number": 1,
+          "title": "第一步：录完整旋律",
+          "totalBeats": 32,
+          "notes": [
+            {
+              "beat": 0,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 1,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 2,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 10
+            },
+            {
+              "beat": 3,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 11
+            },
+            {
+              "beat": 4,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 11
+            },
+            {
+              "beat": 5,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 10
+            },
+            {
+              "beat": 6,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 7,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 8
+            },
+            {
+              "beat": 8,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 7
+            },
+            {
+              "beat": 9,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 7
+            },
+            {
+              "beat": 10,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 8
+            },
+            {
+              "beat": 11,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 12,
+              "duration": 1.2,
+              "beats": 1.5,
+              "key": 9
+            },
+            {
+              "beat": 13.5,
+              "duration": 0.3,
+              "beats": 0.5,
+              "key": 8
+            },
+            {
+              "beat": 14,
+              "duration": 1.7,
+              "beats": 2,
+              "key": 8
+            },
+            {
+              "beat": 16,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 17,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 18,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 10
+            },
+            {
+              "beat": 19,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 11
+            },
+            {
+              "beat": 20,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 11
+            },
+            {
+              "beat": 21,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 10
+            },
+            {
+              "beat": 22,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 23,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 8
+            },
+            {
+              "beat": 24,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 7
+            },
+            {
+              "beat": 25,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 7
+            },
+            {
+              "beat": 26,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 8
+            },
+            {
+              "beat": 27,
+              "duration": 0.7,
+              "beats": 1,
+              "key": 9
+            },
+            {
+              "beat": 28,
+              "duration": 1.2,
+              "beats": 1.5,
+              "key": 8
+            },
+            {
+              "beat": 29.5,
+              "duration": 0.3,
+              "beats": 0.5,
+              "key": 7
+            },
+            {
+              "beat": 30,
+              "duration": 1.7,
+              "beats": 2,
+              "key": 7
+            }
+          ],
+          "track": "melody",
+          "bits": "00000000101010100010001010001000"
+        },
+        {
+          "number": 2,
+          "title": "第二步：听旋律录给定鼓点",
+          "notes": [],
+          "bits": "00000000101010100010001010001000",
+          "totalBeats": 32,
+          "track": "drums"
+        },
+        {
+          "number": 3,
+          "title": "第三步：听双轨录给定和弦",
+          "notes": [],
+          "chords": [
+            {
+              "beat": 0,
+              "slot": 0
+            },
+            {
+              "beat": 4,
+              "slot": 4
+            },
+            {
+              "beat": 8,
+              "slot": 0
+            },
+            {
+              "beat": 12,
+              "slot": 4
+            },
+            {
+              "beat": 16,
+              "slot": 0
+            },
+            {
+              "beat": 20,
+              "slot": 4
+            },
+            {
+              "beat": 24,
+              "slot": 4
+            },
+            {
+              "beat": 28,
+              "slot": 0
+            }
+          ],
+          "totalBeats": 32,
+          "track": "chords"
+        },
+        {
+          "number": 4,
+          "title": "第四步：三轨合奏检查与重录",
+          "notes": [],
+          "totalBeats": 32,
+          "review": true
+        },
+        {
+          "number": 5,
+          "title": "第五步：命名保存与作品交接",
+          "notes": [],
+          "totalBeats": 32,
+          "review": true
+        }
+      ]
+    },
+    {
+      "id": "P19",
+      "title": "分轨录制入门",
+      "goal": "了解逐段录制、重录、合奏与保存，准备进入分轨模式",
+      "sections": [
+        {
+          "title": "认识分轨与录制",
+          "start": 0,
+          "end": 2
+        },
+        {
+          "title": "编辑、交付与去向",
+          "start": 3,
+          "end": 5
+        }
+      ],
+      "groups": [
+        {
+          "number": 1,
+          "title": "分轨与段落是什么",
+          "notes": [],
+          "lessonOnly": true,
+          "teaching": "一首作品可以由多个段落组成。每段分旋律、鼓点、和弦三轨；先录一轨，再听着已有声部加入下一轨。本课先讲操作，不会直接录制或改动作品。单击播放键重听，双击进入下一组。"
+        },
+        {
+          "number": 2,
+          "title": "进入与确认曲子设置",
+          "notes": [],
+          "lessonOnly": true,
+          "teaching": "进入分轨模式后，助手逐步询问新建还是继续作品、名称、拍号、速度和每段小节数。可以按住助手修改参数。录制键先读回准备摘要，再次按录制键开始；听完一小节预备拍再演奏。"
+        },
+        {
+          "number": 3,
+          "title": "依次录三轨",
+          "notes": [],
+          "lessonOnly": true,
+          "teaching": "先录旋律，到设定小节数自动结束。也能按录制键提前结束，已录部分采用，剩余留空。确认继续后，听着旋律录鼓点，再听两轨录和弦。节拍器和语音提示不进入作品。"
+        },
+        {
+          "number": 4,
+          "title": "重录与中断补救",
+          "notes": [],
+          "lessonOnly": true,
+          "teaching": "想换一轨，按住助手说重录旋律、鼓点或和弦，并说明段落与范围。默认替换，可撤销；明确说叠加才新增一层。按助手键会先结束本次录制并保留草稿，再收音；草稿不会直接覆盖正式版。续写是您接着演奏，先向助手说明新段落和要录的声部。"
+        },
+        {
+          "number": 5,
+          "title": "合奏回听与交付",
+          "notes": [],
+          "lessonOnly": true,
+          "teaching": "录完可请助手只播放指定声部、当前小段或全曲，单击播放键回听。工程自动保存，命名后可再次调用、播放和编辑；需要时另行导出工程文件或WAV。导出失败仍保留工程。"
+        },
+        {
+          "number": 6,
+          "title": "选择下一步",
+          "notes": [],
+          "lessonOnly": true,
+          "teaching": "分轨录制操作介绍结束。可以按住助手说进入分轨录制，听完提示双击播放键进入；也可以说下一章，继续了解自由演奏与录制。当前不会自动开启录音。"
+        }
+      ]
+    },
+    {
+      "id": "P20",
+      "title": "自由演奏与录制入门",
+      "goal": "了解三部分同时操作的录制、结束、回听与保存",
+      "sections": [
+        {
+          "title": "自由演奏与同步录制",
+          "start": 0,
+          "end": 2
+        },
+        {
+          "title": "保留与学习去向",
+          "start": 3,
+          "end": 4
+        }
+      ],
+      "groups": [
+        {
+          "number": 1,
+          "title": "自由演奏的三个区域",
+          "notes": [],
+          "lessonOnly": true,
+          "teaching": "自由模式没有规定音符和固定结束时长。顶面的十四琴键演奏旋律，左侧八个和弦键选择和弦，顶面矩阵和预设键控制鼓点。可以自由组合，按住助手随时问当前状态。"
+        },
+        {
+          "number": 2,
+          "title": "录下三部分操作",
+          "notes": [],
+          "lessonOnly": true,
+          "teaching": "按录制键，听完一小节预备拍后开始。一次录制同时记录琴键、和弦选择，以及预设鼓组和手动矩阵的改变；不需要切轨。演奏音高保留，只校正节奏。声音采用原有音源和鼓组编曲。"
+        },
+        {
+          "number": 3,
+          "title": "结束与回听",
+          "notes": [],
+          "lessonOnly": true,
+          "teaching": "自由录制不会到固定小节自动结束；按录制键结束并保存。按助手键则先结束并保存草稿，再收音。想听刚录内容，请告诉助手回听当前段或全曲，再单击播放键；直接演奏与作品回听是不同的播放范围。"
+        },
+        {
+          "number": 4,
+          "title": "保留与继续编辑",
+          "notes": [],
+          "lessonOnly": true,
+          "teaching": "工程可以命名保存，之后继续调用，也能导出可编辑工程与WAV。下一次默认替换当前范围，旧版可撤销；想保留并新增一层要明确说叠加。要逐轨精修或接录新段落，可请助手进入分轨录制。"
+        },
+        {
+          "number": 5,
+          "title": "选择模式或继续乐理",
+          "notes": [],
+          "lessonOnly": true,
+          "teaching": "自由演奏操作介绍结束。按住助手说进入自由演奏，听完提示双击播放键进入；也可以说继续学习乐理，进入下一学习阶段。不会因课程结束自动开录或切换模式。"
+        }
+      ]
+    }
+  ]
+}

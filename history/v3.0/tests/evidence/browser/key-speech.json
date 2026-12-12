@@ -1,0 +1,18 @@
+{
+  "silentWavPeak": 0,
+  "ordinaryClicksKeepSpeech": true,
+  "downloadKeepsSpeech": true,
+  "blurWithoutMicrophoneKeepsSpeech": true,
+  "realLabelAudio": true,
+  "key": {
+    "text": "1，do",
+    "volume": 0.22,
+    "rate": 1.35
+  },
+  "latestKeyWins": true,
+  "disableStopsAudio": true,
+  "modeEntryDefaultsOn": true,
+  "lessonPromptUsesLocalWave": true,
+  "errors": [],
+  "humanListening": "pending"
+}

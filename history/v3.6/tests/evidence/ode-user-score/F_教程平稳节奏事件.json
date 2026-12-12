@@ -1,0 +1,93 @@
+{
+  "status": "局部试听；和弦种类沿用用户已确认E版，下一句改为正拍进入，尚未写入教学程序",
+  "bpm": 100,
+  "notes": [
+    {
+      "midi": 62,
+      "beat": 40,
+      "duration": 1
+    },
+    {
+      "midi": 64,
+      "beat": 41,
+      "duration": 0.5
+    },
+    {
+      "midi": 65,
+      "beat": 41.5,
+      "duration": 0.5
+    },
+    {
+      "midi": 64,
+      "beat": 42,
+      "duration": 1
+    },
+    {
+      "midi": 62,
+      "beat": 43,
+      "duration": 1
+    },
+    {
+      "midi": 60,
+      "beat": 44,
+      "duration": 1
+    },
+    {
+      "midi": 62,
+      "beat": 45,
+      "duration": 1
+    },
+    {
+      "midi": 55,
+      "beat": 46,
+      "duration": 2
+    },
+    {
+      "midi": 64,
+      "beat": 48,
+      "duration": 1
+    },
+    {
+      "midi": 64,
+      "beat": 49,
+      "duration": 1
+    },
+    {
+      "midi": 65,
+      "beat": 50,
+      "duration": 1
+    },
+    {
+      "midi": 67,
+      "beat": 51,
+      "duration": 1
+    }
+  ],
+  "chords": [
+    [
+      40,
+      "G"
+    ],
+    [
+      42,
+      "C"
+    ],
+    [
+      44,
+      "Am"
+    ],
+    [
+      45,
+      "D"
+    ],
+    [
+      46,
+      "G"
+    ],
+    [
+      48,
+      "C"
+    ]
+  ],
+  "humanListening": "pending"
+}

@@ -1,0 +1,18 @@
+{
+  "twoActualRecordedSections": true,
+  "tempoAndMeterPerSection": true,
+  "requiresRangeChoice": true,
+  "wholeSongSeconds": 2.833333333333333,
+  "peak": 0.38550299406051636,
+  "multiplePauseResume": true,
+  "emptyTrackNoPreset": true,
+  "currentSectionOnly": true,
+  "projectUnchangedByPlayback": true,
+  "exportedSongSeconds": 4.833333333333333,
+  "exportedSectionPeaks": [
+    0.138458251953125,
+    0.14117431640625
+  ],
+  "errors": [],
+  "humanListening": "pending"
+}

@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "harmonies": 1344,
+  "scaleKeys": 2688,
+  "styleMeterCombinations": 80,
+  "midiExactSourceMatch": true,
+  "level": "代码与音符事件对照；未涉及扬声器听感"
+}

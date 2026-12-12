@@ -1,0 +1,13 @@
+{
+  "actualDeepSeek": true,
+  "isolatedProjectStorage": true,
+  "partialAnswerAsksNext": true,
+  "multipleSettingsUnderstood": true,
+  "correctionBeforeConfirmation": true,
+  "noCreationOrRecordingBeforePhysicalR": true,
+  "calls": [
+    "recording_setup",
+    "recording_setup",
+    "recording_setup"
+  ]
+}

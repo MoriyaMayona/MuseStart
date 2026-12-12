@@ -1,0 +1,12 @@
+{
+  "actualBrowser": true,
+  "actualCloud": true,
+  "syntheticMicrophone": true,
+  "trackEndedBeforeReply": true,
+  "transcript": true,
+  "answer": true,
+  "pcmBase64Characters": 442920,
+  "errors": [],
+  "humanMicrophone": "pending",
+  "humanListening": "pending"
+}

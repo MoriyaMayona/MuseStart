@@ -1,0 +1,352 @@
+[
+  {
+    "type": "function",
+    "name": "query_state",
+    "description": "查询真实选择、方案目录、实际播放、待切换、教学及最近执行结果。",
+    "parameters": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    }
+  },
+  {
+    "type": "function",
+    "name": "set_style",
+    "description": "选择共同风格，默认选择各第一个有效方案。",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "style": {
+          "type": "string",
+          "enum": [
+            "pop",
+            "rock",
+            "blues",
+            "rnb",
+            "reggae",
+            "hiphop",
+            "classical",
+            "funk",
+            "jazz",
+            "bossa"
+          ]
+        }
+      },
+      "required": [
+        "style"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "type": "function",
+    "name": "select_drum_pattern",
+    "description": "选择鼓点1至3；非循环时试听，循环时下一小节切换。",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "option": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 3
+        }
+      },
+      "required": [
+        "option"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "type": "function",
+    "name": "select_chord_option",
+    "description": "选择七级调内和弦或第8自定义和弦",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "option": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 8
+        }
+      },
+      "required": [
+        "option"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "type": "function",
+    "name": "set_timbre",
+    "description": "仅改变指定部分音色，不改变音乐内容。",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "target": {
+          "type": "string",
+          "enum": [
+            "drums",
+            "chords"
+          ]
+        },
+        "timbre": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 50,
+          "enum": [
+            "acoustic",
+            "rock",
+            "jazz",
+            "electronic_808",
+            "vintage_linn",
+            "jazz_brush",
+            "original",
+            "soft",
+            "strings",
+            "acoustic_grand_piano",
+            "electric_piano_1",
+            "string_ensemble_1",
+            "violin",
+            "cello",
+            "flute",
+            "trumpet",
+            "harmonica",
+            "clarinet",
+            "alto_sax",
+            "acoustic_guitar_nylon",
+            "vibraphone"
+          ]
+        }
+      },
+      "required": [
+        "target",
+        "timbre"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "type": "function",
+    "name": "set_playback_mode",
+    "description": "设置仅鼓点、仅和弦或合奏。",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "mode": {
+          "type": "string",
+          "enum": [
+            "drums",
+            "chords",
+            "ensemble"
+          ]
+        }
+      },
+      "required": [
+        "mode"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "type": "function",
+    "name": "set_tempo",
+    "description": "设置共同BPM速度，两个声部同步。",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "bpm": {
+          "type": "integer",
+          "minimum": 40,
+          "maximum": 180
+        }
+      },
+      "required": [
+        "bpm"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "type": "function",
+    "name": "set_music_volume",
+    "description": "音乐总音量，共同影响鼓点及和弦；未说对象的音量请求默认这个工具。",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "operation": {
+          "type": "string",
+          "enum": [
+            "set",
+            "increase",
+            "decrease"
+          ]
+        },
+        "amount": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100
+        },
+        "level": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        }
+      },
+      "required": [
+        "operation"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "type": "function",
+    "name": "set_assistant_volume",
+    "description": "仅用户明确说助手、你的声音或播报音量时使用。",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "operation": {
+          "type": "string",
+          "enum": [
+            "set",
+            "increase",
+            "decrease"
+          ]
+        },
+        "amount": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100
+        },
+        "level": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        }
+      },
+      "required": [
+        "operation"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "type": "function",
+    "name": "play_once",
+    "description": "当前模式播放所选伴奏完整周期一次。",
+    "parameters": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    }
+  },
+  {
+    "type": "function",
+    "name": "start_loop",
+    "description": "当前模式开始持续循环，不重复叠加。",
+    "parameters": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    }
+  },
+  {
+    "type": "function",
+    "name": "stop",
+    "description": "立即停止所有音乐并取消待播放、待切换及旧工具任务。",
+    "parameters": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    }
+  },
+  {
+    "type": "function",
+    "name": "start_tutorial",
+    "description": "开始工作台六步教学，教学由真实操作推进，不是按键报音。",
+    "parameters": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    }
+  },
+  {
+    "type": "function",
+    "name": "repeat_step",
+    "description": "重复当前教学说明。",
+    "parameters": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    }
+  },
+  {
+    "type": "function",
+    "name": "skip_step",
+    "description": "用户明确要求时跳过当前步骤。",
+    "parameters": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    }
+  },
+  {
+    "type": "function",
+    "name": "exit_tutorial",
+    "description": "结束教学，不结束语音对话或正常循环。",
+    "parameters": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    }
+  },
+  {
+    "type": "function",
+    "name": "studio_action",
+    "description": "编辑矩阵、作品、录制和两首歌曲教学。action和value按产品知识执行。",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "action": {
+          "type": "string",
+          "enum": [
+            "setting",
+            "cell",
+            "song",
+            "play_song",
+            "course",
+            "check",
+            "next",
+            "record",
+            "save",
+            "load",
+            "list",
+            "undo",
+            "export",
+            "clear",
+            "preset",
+            "repeat"
+          ]
+        },
+        "value": {
+          "type": "string",
+          "maxLength": 200
+        }
+      },
+      "required": [
+        "action",
+        "value"
+      ],
+      "additionalProperties": false
+    }
+  }
+]

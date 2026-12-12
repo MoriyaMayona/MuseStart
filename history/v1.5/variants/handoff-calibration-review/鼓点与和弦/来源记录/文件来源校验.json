@@ -1,0 +1,34 @@
+{
+  "date": "2026-11-27",
+  "files": [
+    {
+      "source": "D:\\学习资料\\大二上\\交互设计\\鼓点\\鼓点-带语音功能\\js\\utils.js",
+      "output": "js/utils.js",
+      "sha256": "2016e7543cef2ad8f961585f7fd217579b352e6ae0a49581f1d517486621a664",
+      "unchanged_copy": true
+    },
+    {
+      "source": "D:\\学习资料\\大二上\\交互设计\\鼓点\\鼓点-带语音功能\\js\\synth-engine.js",
+      "output": "js/synth-engine.js",
+      "sha256": "945fa30dfb32bd795ae7b6a8677df1b7f35fbdbae25f0f186d28a2bed1b00807",
+      "unchanged_copy": true
+    },
+    {
+      "source": "D:\\学习资料\\大二上\\交互设计\\鼓点\\鼓点-带语音功能\\js\\kits.js",
+      "output": "js/kits.js",
+      "sha256": "c6d24968e495bf39d616e6c1f8845dd1767629b0b8333590730830eebe6875b1",
+      "unchanged_copy": true
+    },
+    {
+      "source": "D:\\学习资料\\大二上\\交互设计\\鼓点\\鼓点-带语音功能\\js\\demo-loops.js",
+      "output": "js/demo-loops.js",
+      "sha256": "6fa70b73205f23ee3e7a233c82c2274e8e99f69751f238c9ba3dae27d3db37d4",
+      "unchanged_copy": true
+    },
+    {
+      "source": "D:\\学习资料\\大二上\\交互设计\\和弦工作台_交接包_2026-11-23\\网页\\index.html",
+      "sha256": "111fa88031b62d72b17815eaa5ddb9a1c75110165c903d05b21d8215747d7ae5",
+      "use": "chord-rules.js extracts original voicing and ten rhythms; no independent transport"
+    }
+  ]
+}
