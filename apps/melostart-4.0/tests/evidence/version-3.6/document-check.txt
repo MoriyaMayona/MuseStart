@@ -1,5 +1,0 @@
-{
-  "markdownFiles": 29,
-  "localLinksChecked": 58,
-  "errors": []
-}

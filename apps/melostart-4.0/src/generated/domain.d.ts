@@ -283,6 +283,21 @@ export type LearningConcept =
   | "chordPlaying"
   | "recording"
   | "segments";
+export type LearningError =
+  | "wrongChord"
+  | "early"
+  | "late"
+  | "missed"
+  | "extra"
+  | "wrongNote"
+  | "shortHold"
+  | "longHold"
+  | "missingCell"
+  | "extraCell"
+  | "emptyRecording"
+  | "missingReview"
+  | "missingSection"
+  | "unsaved";
 
 export interface Project {
   id: Id;
@@ -746,6 +761,920 @@ export interface LearningEvidence {
   inputCount: number;
   completed: boolean;
   reason: string;
+  operation?: RecordingEvidence;
+  diagnosis?: PracticeDiagnosis;
+}
+export interface RecordingEvidence {
+  action:
+    "record" | "review" | "save" | "addSection" | "emptyRecording" | "missingReview" | "missingSection" | "unsaved";
+  projectId: Id;
+  sectionId: Id;
+  sectionCount: number;
+  /**
+   * @minItems 0
+   * @maxItems 3
+   */
+  tracks: [] | [Track] | [Track, Track] | [Track, Track, Track];
+  scope: "section" | "song";
+  outcome: "success" | "failed";
+}
+export interface PracticeDiagnosis {
+  version: 1;
+  assessed: boolean;
+  expected: number;
+  matched: number;
+  coverage: number;
+  accuracy: number | null;
+  /**
+   * @minItems 0
+   * @maxItems 20
+   */
+  errors:
+    | []
+    | [
+        {
+          kind: LearningError;
+          count: number;
+        }
+      ]
+    | [
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        }
+      ]
+    | [
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        }
+      ]
+    | [
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        }
+      ]
+    | [
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        }
+      ]
+    | [
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        }
+      ]
+    | [
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        }
+      ]
+    | [
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        }
+      ]
+    | [
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        }
+      ]
+    | [
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        }
+      ]
+    | [
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        }
+      ]
+    | [
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        }
+      ]
+    | [
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        }
+      ]
+    | [
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        }
+      ]
+    | [
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        }
+      ]
+    | [
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        }
+      ]
+    | [
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        }
+      ]
+    | [
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        }
+      ]
+    | [
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        }
+      ]
+    | [
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        },
+        {
+          kind: LearningError;
+          count: number;
+        }
+      ];
+  bpm: number;
+  support: "standard" | "reduced";
+  demoHeard: boolean;
+  completedRange: boolean;
 }
 export interface LearningProfile {
   schemaVersion: 1;
@@ -767,6 +1696,219 @@ export interface LearningProfile {
    */
   reviews: LearningReview[];
   updatedAt: Timestamp;
+  longTerm?: LongTermGoal | null;
+  /**
+   * @minItems 0
+   * @maxItems 20
+   */
+  longTermHistory?:
+    | []
+    | [LongTermGoal]
+    | [LongTermGoal, LongTermGoal]
+    | [LongTermGoal, LongTermGoal, LongTermGoal]
+    | [LongTermGoal, LongTermGoal, LongTermGoal, LongTermGoal]
+    | [LongTermGoal, LongTermGoal, LongTermGoal, LongTermGoal, LongTermGoal]
+    | [LongTermGoal, LongTermGoal, LongTermGoal, LongTermGoal, LongTermGoal, LongTermGoal]
+    | [LongTermGoal, LongTermGoal, LongTermGoal, LongTermGoal, LongTermGoal, LongTermGoal, LongTermGoal]
+    | [LongTermGoal, LongTermGoal, LongTermGoal, LongTermGoal, LongTermGoal, LongTermGoal, LongTermGoal, LongTermGoal]
+    | [
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal
+      ]
+    | [
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal
+      ]
+    | [
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal
+      ]
+    | [
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal
+      ]
+    | [
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal
+      ]
+    | [
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal
+      ]
+    | [
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal
+      ]
+    | [
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal
+      ]
+    | [
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal
+      ]
+    | [
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal
+      ]
+    | [
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal
+      ]
+    | [
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal,
+        LongTermGoal
+      ];
 }
 export interface StudyPlan {
   id: Id;
@@ -807,9 +1949,286 @@ export interface StudyItem {
    * @maxItems 1000
    */
   outcomeIds: Id[];
+  workflowBaseline?: {
+    projectId: Id;
+    /**
+     * @minItems 0
+     * @maxItems 1000
+     */
+    sectionIds: Id[];
+  };
+  adaptation?: StudyAdaptation;
+  demoHeard?: boolean;
+}
+export interface StudyAdaptation {
+  bpm: number | null;
+  support: "standard" | "reduced";
+  purpose: "practice" | "check" | "delayedReview";
+  /**
+   * @minItems 0
+   * @maxItems 20
+   */
+  errors:
+    | []
+    | [LearningError]
+    | [LearningError, LearningError]
+    | [LearningError, LearningError, LearningError]
+    | [LearningError, LearningError, LearningError, LearningError]
+    | [LearningError, LearningError, LearningError, LearningError, LearningError]
+    | [LearningError, LearningError, LearningError, LearningError, LearningError, LearningError]
+    | [LearningError, LearningError, LearningError, LearningError, LearningError, LearningError, LearningError]
+    | [
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError
+      ]
+    | [
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError
+      ]
+    | [
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError
+      ]
+    | [
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError
+      ]
+    | [
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError
+      ]
+    | [
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError
+      ]
+    | [
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError
+      ]
+    | [
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError
+      ]
+    | [
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError
+      ]
+    | [
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError
+      ]
+    | [
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError
+      ]
+    | [
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError
+      ]
+    | [
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError,
+        LearningError
+      ];
+  /**
+   * @minItems 0
+   * @maxItems 50
+   */
+  basedOnIds: Id[];
 }
 export interface LearningReview {
   at: Timestamp;
   fingerprint: string;
   summary: string;
+}
+export interface LongTermGoal {
+  id: Id;
+  target: ("chordAccompaniment" | "rhythm" | "melody" | "theory" | "segmentedRecording") | null;
+  title: string;
+  createdAt: Timestamp;
+  sessionsPerWeek: number | null;
+  sessionMinutes: number | null;
+  weeks: number | null;
+  status: "proposed" | "active" | "paused" | "completed";
+  stage: number;
+  stageStartedAt: Timestamp;
+  /**
+   * @minItems 0
+   * @maxItems 2000
+   */
+  stageBaselineIds: Id[];
+  pendingStage: "none" | "ready" | "choice";
+  /**
+   * @minItems 0
+   * @maxItems 80
+   */
+  checkpoints: LongTermCheckpoint[];
+}
+export interface LongTermCheckpoint {
+  id: Id;
+  at: Timestamp;
+  stage: number;
+  state: "insufficient" | "practice" | "ready" | "advanced" | "chosen";
+  summary: string;
+  /**
+   * @minItems 0
+   * @maxItems 100
+   */
+  evidenceIds: Id[];
+  fingerprint: string;
 }

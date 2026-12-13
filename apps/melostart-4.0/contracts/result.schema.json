@@ -2488,6 +2488,12 @@
           "type": "string",
           "minLength": 1,
           "maxLength": 500
+        },
+        "operation": {
+          "$ref": "#/$defs/RecordingEvidence"
+        },
+        "diagnosis": {
+          "$ref": "#/$defs/PracticeDiagnosis"
         }
       },
       "required": [
@@ -2572,6 +2578,33 @@
           },
           "maxItems": 1000,
           "minItems": 0
+        },
+        "workflowBaseline": {
+          "type": "object",
+          "properties": {
+            "projectId": {
+              "$ref": "#/$defs/Id"
+            },
+            "sectionIds": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/Id"
+              },
+              "maxItems": 1000,
+              "minItems": 0
+            }
+          },
+          "required": [
+            "projectId",
+            "sectionIds"
+          ],
+          "additionalProperties": false
+        },
+        "adaptation": {
+          "$ref": "#/$defs/StudyAdaptation"
+        },
+        "demoHeard": {
+          "type": "boolean"
         }
       },
       "required": [
@@ -2670,6 +2703,404 @@
       ],
       "additionalProperties": false
     },
+    "LearningError": {
+      "enum": [
+        "wrongChord",
+        "early",
+        "late",
+        "missed",
+        "extra",
+        "wrongNote",
+        "shortHold",
+        "longHold",
+        "missingCell",
+        "extraCell",
+        "emptyRecording",
+        "missingReview",
+        "missingSection",
+        "unsaved"
+      ]
+    },
+    "PracticeDiagnosis": {
+      "type": "object",
+      "properties": {
+        "version": {
+          "const": 1
+        },
+        "assessed": {
+          "type": "boolean"
+        },
+        "expected": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 10000
+        },
+        "matched": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 10000
+        },
+        "coverage": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "accuracy": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "errors": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "kind": {
+                "$ref": "#/$defs/LearningError"
+              },
+              "count": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 10000
+              }
+            },
+            "required": [
+              "kind",
+              "count"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 20,
+          "minItems": 0
+        },
+        "bpm": {
+          "type": "integer",
+          "minimum": 40,
+          "maximum": 180
+        },
+        "support": {
+          "enum": [
+            "standard",
+            "reduced"
+          ]
+        },
+        "demoHeard": {
+          "type": "boolean"
+        },
+        "completedRange": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "version",
+        "assessed",
+        "expected",
+        "matched",
+        "coverage",
+        "accuracy",
+        "errors",
+        "bpm",
+        "support",
+        "demoHeard",
+        "completedRange"
+      ],
+      "additionalProperties": false
+    },
+    "StudyAdaptation": {
+      "type": "object",
+      "properties": {
+        "bpm": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 40,
+              "maximum": 180
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "support": {
+          "enum": [
+            "standard",
+            "reduced"
+          ]
+        },
+        "purpose": {
+          "enum": [
+            "practice",
+            "check",
+            "delayedReview"
+          ]
+        },
+        "errors": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/LearningError"
+          },
+          "maxItems": 20,
+          "minItems": 0
+        },
+        "basedOnIds": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Id"
+          },
+          "maxItems": 50,
+          "minItems": 0
+        }
+      },
+      "required": [
+        "bpm",
+        "support",
+        "purpose",
+        "errors",
+        "basedOnIds"
+      ],
+      "additionalProperties": false
+    },
+    "LongTermCheckpoint": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Id"
+        },
+        "at": {
+          "$ref": "#/$defs/Timestamp"
+        },
+        "stage": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3
+        },
+        "state": {
+          "enum": [
+            "insufficient",
+            "practice",
+            "ready",
+            "advanced",
+            "chosen"
+          ]
+        },
+        "summary": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1500
+        },
+        "evidenceIds": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Id"
+          },
+          "maxItems": 100,
+          "minItems": 0
+        },
+        "fingerprint": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        }
+      },
+      "required": [
+        "id",
+        "at",
+        "stage",
+        "state",
+        "summary",
+        "evidenceIds",
+        "fingerprint"
+      ],
+      "additionalProperties": false
+    },
+    "LongTermGoal": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Id"
+        },
+        "target": {
+          "anyOf": [
+            {
+              "enum": [
+                "chordAccompaniment",
+                "rhythm",
+                "melody",
+                "theory",
+                "segmentedRecording"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 150
+        },
+        "createdAt": {
+          "$ref": "#/$defs/Timestamp"
+        },
+        "sessionsPerWeek": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 7
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "sessionMinutes": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 5,
+              "maximum": 60
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "weeks": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 52
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "status": {
+          "enum": [
+            "proposed",
+            "active",
+            "paused",
+            "completed"
+          ]
+        },
+        "stage": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3
+        },
+        "stageStartedAt": {
+          "$ref": "#/$defs/Timestamp"
+        },
+        "stageBaselineIds": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Id"
+          },
+          "maxItems": 2000,
+          "minItems": 0
+        },
+        "pendingStage": {
+          "enum": [
+            "none",
+            "ready",
+            "choice"
+          ]
+        },
+        "checkpoints": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/LongTermCheckpoint"
+          },
+          "maxItems": 80,
+          "minItems": 0
+        }
+      },
+      "required": [
+        "id",
+        "target",
+        "title",
+        "createdAt",
+        "sessionsPerWeek",
+        "sessionMinutes",
+        "weeks",
+        "status",
+        "stage",
+        "stageStartedAt",
+        "stageBaselineIds",
+        "pendingStage",
+        "checkpoints"
+      ],
+      "additionalProperties": false
+    },
+    "RecordingEvidence": {
+      "type": "object",
+      "properties": {
+        "action": {
+          "enum": [
+            "record",
+            "review",
+            "save",
+            "addSection",
+            "emptyRecording",
+            "missingReview",
+            "missingSection",
+            "unsaved"
+          ]
+        },
+        "projectId": {
+          "$ref": "#/$defs/Id"
+        },
+        "sectionId": {
+          "$ref": "#/$defs/Id"
+        },
+        "sectionCount": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1000
+        },
+        "tracks": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Track"
+          },
+          "maxItems": 3,
+          "minItems": 0
+        },
+        "scope": {
+          "enum": [
+            "section",
+            "song"
+          ]
+        },
+        "outcome": {
+          "enum": [
+            "success",
+            "failed"
+          ]
+        }
+      },
+      "required": [
+        "action",
+        "projectId",
+        "sectionId",
+        "sectionCount",
+        "tracks",
+        "scope",
+        "outcome"
+      ],
+      "additionalProperties": false
+    },
     "LearningProfile": {
       "type": "object",
       "properties": {
@@ -2751,6 +3182,24 @@
         },
         "updatedAt": {
           "$ref": "#/$defs/Timestamp"
+        },
+        "longTerm": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/LongTermGoal"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "longTermHistory": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/LongTermGoal"
+          },
+          "maxItems": 20,
+          "minItems": 0
         }
       },
       "required": [

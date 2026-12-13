@@ -19,7 +19,8 @@ if '--verify' not in sys.argv:
     entries=[{'path':rel,'bytes':path.stat().st_size,'sha256':digest(path)} for path,rel in current_files()]
     MANIFEST.write_text(json.dumps({'product':'乐启 MeloStart','version':'4.0.0','releaseDate':'2026-12-13','excludedDirectories':sorted(EXCLUDED_DIRS)+['tests/tmp'],'excludedFiles':sorted(EXCLUDED_FILES),'files':entries},ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 data=json.loads(MANIFEST.read_text(encoding='utf-8'));errors=[]
-listed={entry['path']:entry for entry in data['files']}; actual={rel:path for path,rel in current_files()}
+listed=data['files'] if isinstance(data['files'],dict) else {entry['path']:entry for entry in data['files']}
+actual={rel:path for path,rel in current_files()}
 for rel,entry in listed.items():
     path=actual.get(rel)
     if path is None:errors.append('missing: '+rel)

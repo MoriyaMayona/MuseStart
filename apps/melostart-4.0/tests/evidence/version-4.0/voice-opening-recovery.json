@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "cases": [
+    "suspended autoplay state injected",
+    "welcome waits for activation",
+    "Enter resumes welcome without mouse",
+    "button resumes pending welcome",
+    "welcome still asks experience",
+    "no recording on recovery",
+    "personal coach speaks through cloud route",
+    "personal coach does not start microphone"
+  ],
+  "transport": "mock cloud and injected activation gate; real browser AudioContext",
+  "humanListening": "pending",
+  "physicalBoard": "pending"
+}

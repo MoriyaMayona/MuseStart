@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "cases": [
+    "two actual late raw chord attempts",
+    "partial takes do not pass stage",
+    "repeated error selects connection exercise",
+    "recommendation cites real evidence IDs",
+    "60 BPM applied to actual workspace and recording settings"
+  ],
+  "cloud": "mock",
+  "physicalBoard": "decoder only; pending"
+}

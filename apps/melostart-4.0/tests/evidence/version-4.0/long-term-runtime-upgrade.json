@@ -1,0 +1,13 @@
+{
+  "projects": 98,
+  "lessons": 32,
+  "learningEvidence": 11,
+  "learningProfiles": 1,
+  "projectDigest": "73ebf0a2de6570abbc7c189ee3115554431b0c26eae9299aa596d187c72ddaba",
+  "integrity": "ok",
+  "credentialsChanged": false,
+  "schemaChange": "optional learning fields; no destructive migration",
+  "privateBackup": "runtime/backups/long-term-upgrade-20261213-162035",
+  "ready": true,
+  "originalProjectsUnchanged": true
+}

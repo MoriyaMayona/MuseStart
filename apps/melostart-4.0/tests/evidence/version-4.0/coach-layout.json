@@ -1,0 +1,58 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "width": 1920,
+      "height": 1080,
+      "expanded": false,
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "expanded": true,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "expanded": false,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "expanded": true,
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "expanded": false,
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "expanded": true,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "expanded": false,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "expanded": true,
+      "passed": true
+    }
+  ],
+  "emptyState": true,
+  "generateDoesNotEnterLesson": true,
+  "detailsCollapsed": true,
+  "restoresInstrument": true,
+  "pageErrors": []
+}

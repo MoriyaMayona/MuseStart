@@ -1,0 +1,6 @@
+
+> melostart@4.0.0 test:long-term
+> node tests/long-term-journey.mjs && node tests/long-term-adaptation.mjs
+
+PASS long-term goal, two dated real chord takes, stage confirmation, reload and pause
+PASS repeated raw timing error changes next task and actual tempo to 60 BPM

@@ -12,7 +12,10 @@
     "contracts": "python tools/build_contracts.py && python tools/check_contracts.py",
     "test:release": "node tests/version-port-guard.mjs && node tests/version-snapshot.mjs && node tests/chord-relaxed-and-demo.mjs && node tests/demo-target-consistency.mjs && node tests/ensemble-reference-review.mjs && node tests/recording-workshops.mjs && node tests/workshop-new-sections.mjs",
     "test:theory": "node tests/theory-entry.mjs && node tests/theory-navigation.mjs && node tests/theory-offline.mjs && node tests/theory-rhythm-journey.mjs && node tests/theory-journey.mjs && node tests/theory-lab.mjs && node tests/theory-practice-recovery.mjs && node --experimental-strip-types tests/theory-hands-on.mjs && node tests/rhythm-dotted.mjs && node tests/play-confirmation.mjs",
-    "test:learning": "node tests/learning-journey.mjs"
+    "test:learning": "node tests/learning-journey.mjs",
+    "test:long-term": "node tests/long-term-journey.mjs && node tests/long-term-adaptation.mjs",
+    "test:route-families": "node --experimental-strip-types tests/route-family-journey.mjs rhythm && node --experimental-strip-types tests/route-family-journey.mjs melody && node --experimental-strip-types tests/route-family-journey.mjs theory && node --experimental-strip-types tests/route-family-journey.mjs segmentedRecording",
+    "test:voice-routes": "node tests/real-voice-routing.mjs"
   },
   "devDependencies": {
     "json-schema-to-typescript": "^16.0.0",

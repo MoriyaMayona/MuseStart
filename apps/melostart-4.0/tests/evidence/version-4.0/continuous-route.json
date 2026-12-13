@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "request": "练习20分钟，主要想练习和弦",
+  "route": [
+    {
+      "chapter": "P16",
+      "unit": 0
+    },
+    {
+      "chapter": "P16",
+      "unit": 1
+    },
+    {
+      "chapter": "T03",
+      "unit": 0
+    },
+    {
+      "chapter": "P16",
+      "unit": 2
+    },
+    {
+      "chapter": "P16",
+      "unit": 3
+    }
+  ],
+  "cases": [
+    "five-task practical chord route",
+    "actual chord take advances to planned second task",
+    "second chord take crosses into targeted theory",
+    "both real T03 trials stay within current task",
+    "voice next returns to planned song accompaniment instead of T03 next unit",
+    "pause preserves route"
+  ],
+  "transport": "mock cloud; real recordings and WebAudio clock; hardware button decoder",
+  "physicalBoard": "pending",
+  "humanListening": "pending"
+}

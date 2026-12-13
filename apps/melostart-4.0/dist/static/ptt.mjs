@@ -32,11 +32,13 @@ export class PushToTalk {
   try{if(this.h.localCommand&&await this.h.localCommand(frames,()=>epoch===this.epoch,{reason,code,online:navigator.onLine!==false})){if(epoch===this.epoch)this.h.status(navigator.onLine===false?'未收音 · 离线基本指令处理完成':'未收音 · 云端未完成，已使用本地基本指令');return;}}catch{}
   if(epoch===this.epoch){this.h.status('未收音');this.h.report(reason+'；当前进度已保留。');}
  }
- async speak(text){text=spokenMusic(text);this.cancel();this.speechQueue=splitSpeech(text);await this.submit([],this.epoch,this.speechQueue.shift());}
+ prepareOutput(){if(!this.output||this.output.state==='closed'){this.output=new AudioContext();this.outputGain=this.output.createGain();this.outputGain.gain.value=2;this.outputGain.connect(this.output.destination);}return this.output;}
+ resumeOutput(){const output=this.prepareOutput();return output.resume();}
+ async speak(text){text=spokenMusic(text);this.cancel();this.speechQueue=splitSpeech(text);const epoch=this.epoch;try{await this.resumeOutput();if(epoch!==this.epoch)return;await this.submit([],epoch,this.speechQueue.shift());}catch(e){if(epoch===this.epoch)await this.recover([],epoch,e.message,e.code);}}
  async submit(frames,epoch,speechText=null){
   if(!this.speechRelease)this.speechRelease=this.h.claimSpeech?.();
   try{await this.h.beforeSubmit();if(epoch!==this.epoch)return;const status=await this.h.connection();if(epoch!==this.epoch)return;if(navigator.onLine===false){await this.recover(frames,epoch,'网络不可用');return;}if(!status.configured||!status.wsPort)throw Error('语音服务未配置，请打开作品与设置中的AI设置。');
-   this.output=new AudioContext();this.outputGain=this.output.createGain();this.outputGain.gain.value=2;this.outputGain.connect(this.output.destination);await this.output.resume();if(epoch!==this.epoch)return;
+   await this.resumeOutput();if(epoch!==this.epoch)return;
    const ws=this.socket=new WebSocket(`ws://127.0.0.1:${status.wsPort}/voice?token=${encodeURIComponent(status.token)}`);let submitted=false,text='',pendingTools=0,completed=false;const seen=new Set();let at=0,toolsStarted=false,recognizedInput='';
    const finishReply=()=>{if(epoch!==this.epoch||!completed||pendingTools||this.sources.size)return;ws.close();if(this.socket===ws)this.socket=null;this.output?.close().catch(()=>{});this.output=null;this.releaseSpeech();this.h.status('未收音 · 按住助手键继续');if(this.speechQueue?.length){const next=this.speechQueue.shift();setTimeout(()=>{if(epoch===this.epoch)void this.submit([],epoch,next);},500);}else this.h.finished?.();};
    this.timeout=setTimeout(()=>{if(epoch===this.epoch){if(!toolsStarted)void this.recover(frames,epoch,'语音请求超时');else{this.cancel();this.h.status('未收音');this.h.report('语音响应中断，请先确认当前状态再重试。');}}},90000);

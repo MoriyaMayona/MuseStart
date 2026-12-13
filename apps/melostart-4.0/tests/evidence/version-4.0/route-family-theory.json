@@ -1,0 +1,89 @@
+{
+  "passed": true,
+  "target": "theory",
+  "receipts": [
+    {
+      "stage": 0,
+      "chapter": "T01",
+      "unit": 0,
+      "date": "2026-12-14T10:00:00Z",
+      "assessment": "practice"
+    },
+    {
+      "stage": 0,
+      "chapter": "T01",
+      "unit": 1,
+      "date": "2026-12-15T10:00:00.000Z",
+      "assessment": "practice"
+    },
+    {
+      "stage": 0,
+      "chapter": "T02",
+      "unit": 0,
+      "date": "2026-12-16T10:00:00.000Z",
+      "assessment": "ready"
+    },
+    {
+      "stage": 1,
+      "chapter": "T02",
+      "unit": 1,
+      "date": "2026-12-17T10:00:00.000Z",
+      "assessment": "practice"
+    },
+    {
+      "stage": 1,
+      "chapter": "T03",
+      "unit": 0,
+      "date": "2026-12-18T10:00:00.000Z",
+      "assessment": "ready"
+    },
+    {
+      "stage": 2,
+      "chapter": "T04",
+      "unit": 0,
+      "date": "2026-12-19T10:00:00.000Z",
+      "assessment": "practice"
+    },
+    {
+      "stage": 2,
+      "chapter": "T05",
+      "unit": 0,
+      "date": "2026-12-20T10:00:00.000Z",
+      "assessment": "practice"
+    },
+    {
+      "stage": 2,
+      "chapter": "T06",
+      "unit": 0,
+      "date": "2026-12-21T10:00:00.000Z",
+      "assessment": "practice"
+    },
+    {
+      "stage": 2,
+      "chapter": "T07",
+      "unit": 0,
+      "date": "2026-12-22T10:00:00.000Z",
+      "assessment": "ready"
+    },
+    {
+      "stage": 3,
+      "chapter": "T08",
+      "unit": 0,
+      "date": "2026-12-26T10:00:00.000Z",
+      "assessment": "practice"
+    },
+    {
+      "stage": 3,
+      "chapter": "T08",
+      "unit": 3,
+      "date": "2026-12-27T10:00:00.000Z",
+      "assessment": "ready"
+    }
+  ],
+  "allFourStagesConfirmed": true,
+  "reloadPreserved": true,
+  "personalWorkUnchanged": true,
+  "calendar": "injected dates",
+  "voice": "scripted transcript through real handler; narration mock",
+  "hardware": "actual decoder event protocol; physical board pending"
+}

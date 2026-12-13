@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "before": {
+    "projectCount": 98,
+    "projectHash": "e1a5e7ce6162eb1f7946aaa8af80e75ef4689b2332dd13b7811bf9794fa987e3",
+    "lessonCount": 32,
+    "evidenceCount": 11,
+    "profileCount": 1
+  },
+  "after": {
+    "projectCount": 98,
+    "projectHash": "e1a5e7ce6162eb1f7946aaa8af80e75ef4689b2332dd13b7811bf9794fa987e3",
+    "lessonCount": 32,
+    "evidenceCount": 11,
+    "profileCount": 1
+  },
+  "backup": "runtime\\backups\\route-expansion-20261213-165451",
+  "configured": true,
+  "textConfigured": true,
+  "keysPrinted": false
+}

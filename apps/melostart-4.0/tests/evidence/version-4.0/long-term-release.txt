@@ -1,0 +1,112 @@
+
+> melostart@4.0.0 test:release
+> node tests/version-port-guard.mjs && node tests/version-snapshot.mjs && node tests/chord-relaxed-and-demo.mjs && node tests/demo-target-consistency.mjs && node tests/ensemble-reference-review.mjs && node tests/recording-workshops.mjs && node tests/workshop-new-sections.mjs
+
+PASS 4.0 launcher refuses a different revision on its port; isolated dummy service; no user service stopped.
+{"version":"4.0.0","title":"乐启 MeloStart 4.0","isolatedRuntime":true,"ready":true,"zipCreated":false}
+{
+  hint: '按键播报已开启，是否保留？可以按住助手说关闭按键播报，或在作品与设置中关闭。现在进入和弦教学。您可以随时按住助手打断、换课程、选练习或退出。欢迎来到和弦教学。本课目标是按给定键号和小节线换和弦，不考和声选择。可以随时按住助手提问、换课或退出。',
+  index: { index: 1, total: 8, title: '四小节主和弦定位与保持' },
+  prompt: '演奏教学 · A段 · 和弦 · 准备'
+}
+{
+  hint: '本次和弦练习已保存，不必与示范完全一致。单击播放键回听，按录制键可以重练；也可直接双击播放键进入下一组，或按住助手说继续。',
+  takes: [
+    'b457fc84-b6c3-44be-bfd0-b08741a1fb3a',
+    '9824f420-deda-4c1b-951f-f0867f232b7c'
+  ]
+}
+PASS incorrect chord take can continue without score gate; demonstration ending speaks all key/beat positions; P16 approved bridge/demo/D-major preview and recording persistence; P17 restores Dm.
+PASS P16 8 target slots, reference tracks and duration 64
+PASS P17 4 target slots, reference tracks and duration 16
+{
+  clock: 4.632,
+  base: 3.4453333333333336,
+  start: 3.4453333333333336,
+  queue: 96,
+  next: 12,
+  timer: true,
+  log: [
+    {
+      track: 'chords',
+      beat: 0,
+      duration: 0.9,
+      midi: 55,
+      velocity: 0.6,
+      instrument: [Object],
+      gain: 2.5
+    },
+    {
+      track: 'drums',
+      beat: 1,
+      duration: 0.1,
+      midi: 37,
+      velocity: 0.7874015748031497,
+      instrument: [Object],
+      slot: 'hihat_closed',
+      gain: 0.7
+    },
+    {
+      track: 'drums',
+      beat: 1,
+      duration: 0.1,
+      midi: 38,
+      velocity: 0.7874015748031497,
+      instrument: [Object],
+      slot: 'clap',
+      gain: 0.7
+    },
+    {
+      track: 'chords',
+      beat: 1,
+      duration: 0.9,
+      midi: 48,
+      velocity: 0.6,
+      instrument: [Object],
+      gain: 2.5
+    },
+    {
+      track: 'chords',
+      beat: 1,
+      duration: 0.9,
+      midi: 52,
+      velocity: 0.6,
+      instrument: [Object],
+      gain: 2.5
+    },
+    {
+      track: 'chords',
+      beat: 1,
+      duration: 0.9,
+      midi: 55,
+      velocity: 0.6,
+      instrument: [Object],
+      gain: 2.5
+    }
+  ],
+  first: [
+    {
+      track: 'chords',
+      beat: 0,
+      duration: 3.8800000000000003,
+      midi: 36,
+      velocity: 0.7,
+      instrument: [Object],
+      gain: 2.5
+    },
+    {
+      track: 'chords',
+      beat: 0,
+      duration: 3.8800000000000003,
+      midi: 48,
+      velocity: 0.7,
+      instrument: [Object],
+      gain: 2.5
+    }
+  ]
+}
+PASS P17 group3 demo all three voices, recording drums+chords through piano input, saved replay restores references; four-bar length.
+PASS P19 real melody/drums/chords recordings, interleaved reviews, shared project, re-record routing, voice naming.
+PASS P20 actual simultaneous three-part free capture, manual stop, review, replacement preserves versions, voice naming, completion prompt.
+PASS P19 appended segment, independent 3/4 D minor settings, confirm without recording, new-segment recording, whole-song review and return A preserve prior takes.
+PASS P20 appended segment inherits settings with no questionnaire, R only confirms entry, actual free recording and full-song playback preserve A.

@@ -1,0 +1,50 @@
+{
+  "passed": true,
+  "diagrams": [
+    {
+      "id": "01_三面板引导",
+      "parsed": true,
+      "width": 696,
+      "height": 1651
+    },
+    {
+      "id": "02_演奏教学",
+      "parsed": true,
+      "width": 672,
+      "height": 1985
+    },
+    {
+      "id": "03_乐理教学",
+      "parsed": true,
+      "width": 676,
+      "height": 2041
+    },
+    {
+      "id": "04_分轨录制",
+      "parsed": true,
+      "width": 757,
+      "height": 2298
+    },
+    {
+      "id": "05_自由演奏",
+      "parsed": true,
+      "width": 741,
+      "height": 1791
+    },
+    {
+      "id": "06_个人学习助手",
+      "parsed": true,
+      "width": 611,
+      "height": 2878
+    },
+    {
+      "id": "07_产品技术泳道图",
+      "parsed": true,
+      "width": 3796,
+      "height": 647
+    }
+  ],
+  "offlineHtml": true,
+  "externalResources": 0,
+  "physicalAcceptance": "pending"
+}

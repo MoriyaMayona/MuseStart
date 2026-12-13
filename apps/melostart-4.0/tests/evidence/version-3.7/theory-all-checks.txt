@@ -1,6 +1,0 @@
-{
-  "markdownFiles": 30,
-  "localLinksChecked": 72,
-  "errors": []
-}
-PASS 35 contract checks. No application or hardware tests executed.

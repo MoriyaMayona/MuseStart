@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "freshRuntime": true,
+  "apiRevision": "4.0.0",
+  "ready": true,
+  "privateVoiceConfigIncluded": false,
+  "privateTextConfigIncluded": false,
+  "mainJsServed": true,
+  "microphoneUsed": false,
+  "scope": "Unpacked 4.0 application starts with a fresh runtime and no private credentials"
+}

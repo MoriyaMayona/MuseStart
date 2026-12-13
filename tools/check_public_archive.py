@@ -1,13 +1,18 @@
 """Verify the publishable worktree without printing any credential value."""
 from pathlib import Path
-import hashlib,json,re,subprocess,sys,zipfile
+import hashlib,json,re,subprocess,sys,zipfile,os
 ROOT=Path(__file__).resolve().parents[1]
 SKIP={'.git','node_modules','.venv','__pycache__'}
 DENY={'runtime','.local','.env','library','temp','obj','logs','usersettings','video_deps','recognition','savedworks'}
 PATTERNS=[re.compile(rb'\bsk-[A-Za-z0-9_-]{20,}'),re.compile(rb'\bgh[pousr]_[A-Za-z0-9_]{25,}'),re.compile(rb'\bgithub_pat_[A-Za-z0-9_]{25,}'),re.compile(rb'-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----')]
 errors=[];files=[]
-for p in sorted(ROOT.rglob('*')):
- if not p.is_file() or any(part in SKIP for part in p.relative_to(ROOT).parts):continue
+def candidates():
+ for base,dirs,names in os.walk(ROOT,followlinks=False):
+  dirs[:]=sorted(d for d in dirs if d not in SKIP)
+  for name in sorted(names):yield Path(base)/name
+for p in candidates():
+ if p.is_symlink():errors.append(str(p.relative_to(ROOT))+': symlink is not a distribution file');continue
+ if not p.is_file():continue
  rel=p.relative_to(ROOT);low=[x.lower() for x in rel.parts]
  if any(x in DENY for x in low[:-1]) or p.name=='.env' or p.suffix.lower() in {'.sqlite','.db','.key','.pem','.pyc','.log','.pid'} or ('tests' in low and 'tmp' in low):errors.append(str(rel)+': private/generated path')
  if p.name in {'public-files.sha256.json'}:continue

@@ -199,6 +199,9 @@ class Repository:
         return json.loads(row[0]) if row else {'schemaVersion':1,'revision':0,'goal':'start','minutes':15,'focus':None,'piece':None,'enabled':True,'plan':None,'pastPlans':[],'reviews':[],'updatedAt':datetime.now(timezone.utc).isoformat().replace('+00:00','Z')}
     def save_learning_profile(self,profile,expected):
         self.validate('LearningProfile',profile)
+        goal=profile.get('longTerm')
+        if goal and goal['status']=='active' and (goal['target'] is None or goal['sessionsPerWeek'] is None or goal['sessionMinutes'] is None):raise RepositoryError('INVALID_REFERENCE','请补齐长期目标的练习频率和时长。')
+        if goal and goal['status']!='active' and goal['pendingStage']!='none':raise RepositoryError('INVALID_REFERENCE','非活动长期目标不能有待确认阶段。')
         plan=profile['plan']
         if plan and (plan['cursor']>len(plan['items']) or (plan['status']=='completed')!=(plan['cursor']==len(plan['items']))):
             raise RepositoryError('INVALID_REFERENCE','学习计划位置与状态不一致。')
@@ -212,6 +215,10 @@ class Repository:
         with self.connect() as db:return [json.loads(r[0]) for r in db.execute('SELECT doc FROM learning_evidence ORDER BY rowid DESC LIMIT 2000')][::-1]
     def save_learning_evidence(self,event):
         self.validate('LearningEvidence',event)
+        operation=event.get('operation')
+        if operation and ((operation['outcome']=='failed' and (event['completed'] or event['inputCount']>0)) or (operation['outcome']=='success' and (not event['completed'] or event['inputCount']<1))):raise RepositoryError('INVALID_REFERENCE','操作证据状态与实际完成标记不一致。')
+        diagnosis=event.get('diagnosis')
+        if diagnosis and (diagnosis['matched']>diagnosis['expected'] or diagnosis['assessed'] and (diagnosis['accuracy'] is None or diagnosis['expected']==0)):raise RepositoryError('INVALID_REFERENCE','实操诊断的目标数和匹配数不一致。')
         with self.lock,self.connect() as db:
             db.execute('INSERT OR IGNORE INTO learning_evidence VALUES(?,?)',(event['id'],json.dumps(event,ensure_ascii=False)))
             existing=db.execute('SELECT doc FROM learning_evidence WHERE id=?',(event['id'],)).fetchone()

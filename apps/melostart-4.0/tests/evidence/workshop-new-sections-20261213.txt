@@ -1,4 +1,0 @@
-Commands: npm run build; npm run test:unit; node tests/workshop-new-sections.mjs
-Build PASS; unit 123/123 PASS; Chrome actual segment recording flows PASS. Cloud speech callbacks mocked; human listening and hardware pending.
-PASS P19 appended segment, independent 3/4 D minor settings, confirm without recording, new-segment recording, whole-song review and return A preserve prior takes.
-PASS P20 appended segment inherits settings with no questionnaire, R only confirms entry, actual free recording and full-song playback preserve A.

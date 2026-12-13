@@ -218,7 +218,21 @@ D['LearningEvidence'] = obj({'id':ref('Id'),'at':ref('Timestamp'),'chapter':text
 D['StudyItem'] = obj({'id':ref('Id'),'chapter':text(20),'unit':integer(0,100),'concept':ref('LearningConcept'),'title':text(150),'reason':text(500),'estimatedMinutes':integer(1,30),'role':enum('review','learn','transfer'),'status':enum('pending','active','completed','skipped'),'baselineIds':arr(ref('Id'),1000),'outcomeIds':arr(ref('Id'),1000)})
 D['StudyPlan'] = obj({'id':ref('Id'),'createdAt':ref('Timestamp'),'goal':enum('start','theory','chords','melody','rhythm','record'),'minutes':integer(5,60),'status':enum('proposed','active','paused','completed'),'cursor':integer(0,20),'items':arr(ref('StudyItem'),6,1)})
 D['LearningReview'] = obj({'at':ref('Timestamp'),'fingerprint':text(120),'summary':text(1500)})
+D['LearningError'] = enum('wrongChord','early','late','missed','extra','wrongNote','shortHold','longHold','missingCell','extraCell','emptyRecording','missingReview','missingSection','unsaved')
+D['PracticeDiagnosis'] = obj({'version':{'const':1},'assessed':{'type':'boolean'},'expected':integer(0,10000),'matched':integer(0,10000),'coverage':num(0,1),'accuracy':nullable(num(0,100)),'errors':arr(obj({'kind':ref('LearningError'),'count':integer(1,10000)}),20),'bpm':integer(40,180),'support':enum('standard','reduced'),'demoHeard':{'type':'boolean'},'completedRange':{'type':'boolean'}})
+D['StudyAdaptation'] = obj({'bpm':nullable(integer(40,180)),'support':enum('standard','reduced'),'purpose':enum('practice','check','delayedReview'),'errors':arr(ref('LearningError'),20),'basedOnIds':arr(ref('Id'),50)})
+D['LongTermCheckpoint'] = obj({'id':ref('Id'),'at':ref('Timestamp'),'stage':integer(0,3),'state':enum('insufficient','practice','ready','advanced','chosen'),'summary':text(1500),'evidenceIds':arr(ref('Id'),100),'fingerprint':text(200)})
+D['LongTermGoal'] = obj({'id':ref('Id'),'target':nullable(enum('chordAccompaniment','rhythm','melody','theory','segmentedRecording')),'title':text(150),'createdAt':ref('Timestamp'),'sessionsPerWeek':nullable(integer(1,7)),'sessionMinutes':nullable(integer(5,60)),'weeks':nullable(integer(1,52)),'status':enum('proposed','active','paused','completed'),'stage':integer(0,3),'stageStartedAt':ref('Timestamp'),'stageBaselineIds':arr(ref('Id'),2000),'pendingStage':enum('none','ready','choice'),'checkpoints':arr(ref('LongTermCheckpoint'),80)})
+D['RecordingEvidence'] = obj({'action':enum('record','review','save','addSection','emptyRecording','missingReview','missingSection','unsaved'),'projectId':ref('Id'),'sectionId':ref('Id'),'sectionCount':integer(1,1000),'tracks':arr(ref('Track'),3),'scope':enum('section','song'),'outcome':enum('success','failed')})
+D['LearningEvidence']['properties']['operation'] = ref('RecordingEvidence')
+D['StudyItem']['properties']['workflowBaseline'] = obj({'projectId':ref('Id'),'sectionIds':arr(ref('Id'),1000)})
+D['LearningEvidence']['properties']['diagnosis'] = ref('PracticeDiagnosis')
+D['StudyItem']['properties']['adaptation'] = ref('StudyAdaptation')
+D['StudyItem']['properties']['demoHeard'] = {'type':'boolean'}
 D['LearningProfile'] = obj({'schemaVersion':{'const':1},'revision':integer(),'goal':enum('start','theory','chords','melody','rhythm','record'),'minutes':integer(5,60),'focus':nullable(ref('LearningConcept')),'piece':nullable(enum('mary','ode','twinkle')),'enabled':{'type':'boolean'},'plan':nullable(ref('StudyPlan')),'pastPlans':arr(ref('StudyPlan'),30),'reviews':arr(ref('LearningReview'),60),'updatedAt':ref('Timestamp')})
+
+D['LearningProfile']['properties']['longTerm'] = nullable(ref('LongTermGoal'))
+D['LearningProfile']['properties']['longTermHistory'] = arr(ref('LongTermGoal'),20)
 
 def build():
     OUT.mkdir(exist_ok=True)

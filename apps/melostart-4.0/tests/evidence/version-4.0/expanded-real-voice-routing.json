@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "source": "actual Doubao transcripts from synthesized Chinese audio, then actual UI transcript handler and hardware decoder confirmation",
+  "microphone": false,
+  "humanVoice": "pending",
+  "physicalBoard": "pending per user",
+  "results": [
+    {
+      "target": "rhythm",
+      "spoken": "建立长期节奏目标，每周练三次，每次二十分钟。",
+      "recognized": "建立长期节奏目标，每周练 3 次，每次 20 分钟。",
+      "passed": true,
+      "goalRoutingPassed": true,
+      "physicalDoubleConfirmed": true
+    },
+    {
+      "target": "melody",
+      "spoken": "建立长期旋律目标，每周练三次，每次二十分钟。",
+      "recognized": "建立长期旋律目标，每周练 3 次，每次 20 分钟。",
+      "passed": true,
+      "goalRoutingPassed": true,
+      "physicalDoubleConfirmed": true
+    },
+    {
+      "target": "theory",
+      "spoken": "建立长期乐理目标，每周练三次，每次二十分钟。",
+      "recognized": "建立长期阅历目标，每周练 3 次，每次 20 分钟。",
+      "passed": true,
+      "goalRoutingPassed": true,
+      "physicalDoubleConfirmed": true
+    },
+    {
+      "target": "segmentedRecording",
+      "spoken": "建立长期分段录制目标，每周练三次，每次二十分钟。",
+      "recognized": "建立长期分段录制目标，每周练 3 次，每次 20 分钟。",
+      "passed": true,
+      "goalRoutingPassed": true,
+      "physicalDoubleConfirmed": true
+    }
+  ]
+}

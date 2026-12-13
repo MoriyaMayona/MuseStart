@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "simulatedDates": [
+    "2026-12-14",
+    "2026-12-15"
+  ],
+  "cases": [
+    "spoken multi-field goal",
+    "physical double confirms goal",
+    "today route uses current stage",
+    "two real raw chord takes on simulated dates",
+    "stage diagnosis waits for physical confirmation",
+    "cross-date stage progresses",
+    "reload preserves goal cadence and stage",
+    "pause preserves goal",
+    "original work unchanged"
+  ],
+  "clock": "injected calendar dates; real WebAudio timing",
+  "voice": "mock cloud",
+  "hardware": "real decoder; physical board pending",
+  "humanListening": "pending"
+}

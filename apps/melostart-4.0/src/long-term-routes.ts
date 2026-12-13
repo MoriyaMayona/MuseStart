@@ -1,0 +1,12 @@
+import type {LongTermGoal,LearningProfile} from './generated/domain';
+export type LongTermTarget=Exclude<LongTermGoal['target'],null>;
+interface RouteDefinition{goal:LearningProfile['goal'];name:string;title:string;stages:string[];recipes:string[][];corrections:Record<string,string>;}
+export const longTermRoutes:Record<LongTermTarget,RouteDefinition>={
+ chordAccompaniment:{goal:'chords',name:'和弦伴奏',title:'跟着旋律为欢乐颂配和弦',stages:['熟悉和弦操作','学会和弦连接','应用到歌曲','巩固与迁移'],recipes:[['P16:0','P16:1','T03:0'],['P16:1','T03:0','T03:3','P16:2'],['P16:2','P16:3','P16:4','P16:5','P16:6'],['P16:1','P16:7']],corrections:{wrongChord:'P16:0',missed:'P16:0',extra:'P16:0',early:'P16:1',late:'P16:1',wrongNote:'T03:0',shortHold:'T03:0',longHold:'T03:0'}},
+ rhythm:{goal:'rhythm',name:'节奏',title:'跟稳节拍并编出不同拍号的鼓点',stages:['跟拍与重音','休止与长短','鼓点组合与拍号','节奏迁移与复测'],recipes:[['T01:0','T01:1'],['T01:2','T01:3'],['P15:0','P15:3','P15:8','P15:11','P15:12','P15:16'],['P15:13','P15:16']],corrections:{early:'T01:0',late:'T01:0',missed:'T01:2',extra:'T01:2',shortHold:'T01:3',longHold:'T01:3',missingCell:'P15:0',extraCell:'P15:3',wrongNote:'T01:0'}},
+ melody:{goal:'melody',name:'旋律',title:'从短句逐步连接并演奏完整旋律',stages:['琴键定位与音序','短乐句与连接','歌曲展开与连续演奏','旋律迁移与复测'],recipes:[['P12:0','P12:1','P12:2'],['P12:3','P12:4','P12:5','P12:6'],['P12:7','P13:0','P13:1','P13:2'],['P13:6','P14:2']],corrections:{wrongNote:'P12:1',missed:'P12:0',extra:'P12:0',early:'P12:2',late:'P12:2',shortHold:'T01:3',longHold:'T01:3'}},
+ theory:{goal:'theory',name:'乐理',title:'通过听辨和实操理解节拍、调性与和声结构',stages:['节拍与主音基础','调式与和弦构成','和声功能与乐句曲式','声部改编与综合复测'],recipes:[['T01:0','T01:1','T02:0'],['T02:1','T02:2','T03:0','T03:1'],['T04:0','T05:0','T06:0','T07:0'],['T08:0','T08:3']],corrections:{wrongNote:'T02:0',wrongChord:'T03:1',early:'T01:0',late:'T01:0',missed:'T01:2',extra:'T01:2',shortHold:'T01:3',longHold:'T01:3',missingCell:'T08:1',extraCell:'T08:1'}},
+ segmentedRecording:{goal:'record',name:'分段录制',title:'独立录制多轨、追加段落并保存完整作品',stages:['录制与回听','分轨叠加与检查','新增段落与保存','全曲检查与独立复测'],recipes:[['P19:1','P19:2'],['P19:3','P19:4','P19:5','P19:6'],['P19:8','P19:7'],['P19:6','P19:7','P19:8']],corrections:{emptyRecording:'P19:1',missingReview:'P19:2',missingSection:'P19:8',unsaved:'P19:7'}}
+};
+export const routeDefinition=(target:LongTermGoal['target'])=>target?longTermRoutes[target]:null;
+export const stageNamesFor=(target:LongTermGoal['target'])=>routeDefinition(target)?.stages??['待选择方向','待选择方向','待选择方向','待选择方向'];

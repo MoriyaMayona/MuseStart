@@ -1,0 +1,13 @@
+
+> melostart@4.0.0 build
+> tsc --noEmit && vite build
+
+vite v8.4.1 building client environment for production...
+transforming...
+✓ 113 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                  0.79 kB │ gzip:   0.36 kB
+dist/assets/index-YUY3U0Gg.js  462.46 kB │ gzip: 156.78 kB │ map: 1,219.04 kB
+
+✓ built in 187ms

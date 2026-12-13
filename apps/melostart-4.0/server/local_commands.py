@@ -1,7 +1,7 @@
 """Finite Windows speech grammar. In-memory PCM only; no network and no audio files."""
 import base64,binascii,json,os,subprocess,threading
 from studio_config import ServiceFault
-PHRASES={'我的学习':'learning','个人学习助手':'learning','今天学什么':'learningPlan','掌握情况':'learningStatus','暂停计划':'learningPause','继续计划':'learningResume','跳过本项':'learningSkip','换个任务':'learningReplace','曲库学习':'learningLibrary','推荐依据':'learningWhy','返回原课程':'learningBack','继续':'continue','继续讲解':'resume','重听':'repeat','重听这一章':'repeat','再练一次':'restart','退出教学':'exit','我在哪里':'status','我现在在哪里':'status','下一章':'next','进入下一章':'next','上一章':'previous','取消跳转':'cancel','继续回听':'play','开始引导':'onboarding','带我认识设备':'onboarding'}
+PHRASES={'查看长期目标':'longTermStatus','阶段诊断':'longTermDiagnosis','暂停长期目标':'longTermPause','恢复长期目标':'longTermResume','取消阶段确认':'longTermCancel','我的学习':'learning','个人学习助手':'learning','今天学什么':'learningPlan','掌握情况':'learningStatus','暂停计划':'learningPause','继续计划':'learningResume','跳过本项':'learningSkip','换个任务':'learningReplace','曲库学习':'learningLibrary','推荐依据':'learningWhy','返回原课程':'learningBack','继续':'continue','继续讲解':'resume','重听':'repeat','重听这一章':'repeat','再练一次':'restart','退出教学':'exit','我在哪里':'status','我现在在哪里':'status','下一章':'next','进入下一章':'next','上一章':'previous','取消跳转':'cancel','继续回听':'play','开始引导':'onboarding','带我认识设备':'onboarding'}
 SCRIPT=r'''
 $ErrorActionPreference='Stop'
 [Console]::InputEncoding=[System.Text.UTF8Encoding]::new($false)

@@ -1,0 +1,2165 @@
+{
+  "version": "4.0.0",
+  "date": "2026-12-13",
+  "scope": "public-distribution",
+  "excluded": [
+    "runtime",
+    "node_modules",
+    "credentials",
+    "personal works",
+    "tests/tmp",
+    "historical raw test evidence",
+    "caches",
+    "manifest itself"
+  ],
+  "files": {
+    ".gitignore": {
+      "bytes": 111,
+      "sha256": "4a4e1b57f2595d1f384c8bdf6aabe3af220540964a46cb925e29345608ce6c25"
+    },
+    "AGENTS.md": {
+      "bytes": 1958,
+      "sha256": "095fed703320cb09bd1762e2c9bdf2ec3abef809f5ada986fdd00c5a84d52c00"
+    },
+    "assets/20261211-odd-meter-extension.json": {
+      "bytes": 1014,
+      "sha256": "536022197381ce8d51df5f766f00f23957f9c23d9ccf625a3a1282da22eadd60"
+    },
+    "assets/approved-audio-baseline.json": {
+      "bytes": 3820,
+      "sha256": "77362bd83a057fef2b268a0ecbe5326efb7fce92d9636d8fca35d3e382bbaf83"
+    },
+    "assets/legacy-manifest.json": {
+      "bytes": 2262,
+      "sha256": "37bf9095652404fd07c04e5e598a4090cd1b1fbca370b8e3f8aab7e5bd8d32a0"
+    },
+    "contracts/assistant-tools.json": {
+      "bytes": 21050,
+      "sha256": "3f7c591ac7d4d5b2f61ca9aa0dfb3a458fbce782bb52e7e444018fe36d027aa4"
+    },
+    "contracts/command-catalog.json": {
+      "bytes": 9677,
+      "sha256": "9efce1647e86c14f9840c96d1aff71a97b5635230197f53ee7d7e582b747f105"
+    },
+    "contracts/commands.schema.json": {
+      "bytes": 149373,
+      "sha256": "250c272c50955bd3491a627e793cfa1510801a2011cfc5e86bf19e9cd55a5dad"
+    },
+    "contracts/domain.schema.json": {
+      "bytes": 76126,
+      "sha256": "b2a45e35811dd890c097a3821254ba19fec63aaa858e0fc2a0a1d89c7d3bb9be"
+    },
+    "contracts/examples/project.json": {
+      "bytes": 7198,
+      "sha256": "11e3d00cef4f40681fde3bd8ee9245d73a51d7c182a16077e91909f988346647"
+    },
+    "contracts/examples/recording-plan.json": {
+      "bytes": 1579,
+      "sha256": "f90a49f4a064d5943b3696f42f6d6b782bfe159aaab230d58b148501b0c67161"
+    },
+    "contracts/examples/status-command.json": {
+      "bytes": 216,
+      "sha256": "5f969c2ade458145e55748dedafb83a82025c3db076d8c29627d2ecce71294bd"
+    },
+    "contracts/examples/theory-task.json": {
+      "bytes": 1380,
+      "sha256": "3c27bfd1a11bbf23d70a3194e186f40963e5d428569f688ef0c50d1a4cbf724c"
+    },
+    "contracts/lesson-task.schema.json": {
+      "bytes": 84681,
+      "sha256": "a0df53486b7eb1d2e523d5c1c0e56bb1cdcaac12b790ae156630e43576b3a614"
+    },
+    "contracts/result.schema.json": {
+      "bytes": 74936,
+      "sha256": "c2dcdb54d3d23350bb3d15abf9f2adca318f209c5d006f5ef61ee2226ff1ace2"
+    },
+    "dist/assets/index-s9fZXwnD.js": {
+      "bytes": 497878,
+      "sha256": "7d6fee3823b55a0466d659e435f047c698f67196c4efdb087bc09af2c46dd38b"
+    },
+    "dist/assets/index-s9fZXwnD.js.map": {
+      "bytes": 1298704,
+      "sha256": "d322e6f7952355edf9dd4af8b1f459b911aad498013c2f65056c99dace54c693"
+    },
+    "dist/css/app.css": {
+      "bytes": 6095,
+      "sha256": "576663d23bcdf2b5685322958b009476c9daeeae1b110c36b98253bc1ecdbf35"
+    },
+    "dist/css/console.css": {
+      "bytes": 18186,
+      "sha256": "89762f6c74ed5ccdc8222071e008a02457e929b89cb2d435ae00ea196a8b31a7"
+    },
+    "dist/ethnic-samples/guzheng-original.mp3": {
+      "bytes": 253827,
+      "sha256": "5e0204e3f110922f9dc19b0f24d029406ec0bc0e0ae2eaa80e27682952eacacf"
+    },
+    "dist/ethnic-samples/README.md": {
+      "bytes": 340,
+      "sha256": "cba65eeaa05d0b5296f30b2b7e84497539186ee5ccbe6797d6f76223e9eb8b05"
+    },
+    "dist/ethnic-samples/SOURCES.json": {
+      "bytes": 297,
+      "sha256": "c1c9232c79f49700c2f5135c61ffd1e3c60eedeb4cec49fea04272b6ada7c44e"
+    },
+    "dist/index.html": {
+      "bytes": 792,
+      "sha256": "0504c5e4a9c25a9f57e01bcd26077d3e037850c9ac6c874fde5fc0648403d43f"
+    },
+    "dist/legacy/chord-data.js": {
+      "bytes": 8269,
+      "sha256": "15575c6a6a17ae66e10ac1434e868aef4976276c007150b62dc30595a06ed09a"
+    },
+    "dist/legacy/chord-rules.js": {
+      "bytes": 7436,
+      "sha256": "e3a69442c5d429500fb86b5487abec359ea1b203a99a8548a0a69f5e981d8a14"
+    },
+    "dist/legacy/demo-loops.js": {
+      "bytes": 128074,
+      "sha256": "6fa70b73205f23ee3e7a233c82c2274e8e99f69751f238c9ba3dae27d3db37d4"
+    },
+    "dist/legacy/kits.js": {
+      "bytes": 11612,
+      "sha256": "c6d24968e495bf39d616e6c1f8845dd1767629b0b8333590730830eebe6875b1"
+    },
+    "dist/legacy/legacy-patterns.js": {
+      "bytes": 1333,
+      "sha256": "f75e45dab3bf8e1ef5ad01438ca925e75ab9914395d164a42235596c7d683695"
+    },
+    "dist/legacy/meter-groove.js": {
+      "bytes": 590,
+      "sha256": "dc9711d21a9805506e514535ec3eefdb83a91909283577e5f4cc05bf7e4a7fc2"
+    },
+    "dist/legacy/sample-bank.js": {
+      "bytes": 2470,
+      "sha256": "8cffad75a14873034765aa2a7e467fe9e3546a0133586beffc964660018120c4"
+    },
+    "dist/legacy/synth-engine.js": {
+      "bytes": 14384,
+      "sha256": "945fa30dfb32bd795ae7b6a8677df1b7f35fbdbae25f0f186d28a2bed1b00807"
+    },
+    "dist/legacy/utils.js": {
+      "bytes": 3242,
+      "sha256": "2016e7543cef2ad8f961585f7fd217579b352e6ae0a49581f1d517486621a664"
+    },
+    "dist/resources.json": {
+      "bytes": 2505,
+      "sha256": "f332b503e46b992fbf83e9ea472fbdfbe75f4f7f615fbc4fff33936448e60d73"
+    },
+    "dist/stable-engine/bridge.js": {
+      "bytes": 468,
+      "sha256": "6dbd8ad01ef97d6a268f8e9b35e463fdbb7df78979ae17e9945753011019e7ac"
+    },
+    "dist/stable-engine/css/app.css": {
+      "bytes": 6095,
+      "sha256": "576663d23bcdf2b5685322958b009476c9daeeae1b110c36b98253bc1ecdbf35"
+    },
+    "dist/stable-engine/index.html": {
+      "bytes": 14057,
+      "sha256": "0438520eed06c35a46366d15c46a7ab020ea9336cdc55503049029d74e64afca"
+    },
+    "dist/stable-engine/js/app.js": {
+      "bytes": 27787,
+      "sha256": "d874401da739bb8fadd31cead78fccd3de46e660ec6a76dd1431832453a5b548"
+    },
+    "dist/stable-engine/js/balance.js": {
+      "bytes": 9064,
+      "sha256": "3698bac051e3135f30627dcc4f0a44518161d3968dc7e7585c1ae3cd8f751c63"
+    },
+    "dist/stable-engine/js/chord-data.js": {
+      "bytes": 8296,
+      "sha256": "46f96c6ad4cba50b7bd55339decaaf5adce1754d2aaa3def1d244da658a968cf"
+    },
+    "dist/stable-engine/js/chord-rules.js": {
+      "bytes": 7436,
+      "sha256": "e3a69442c5d429500fb86b5487abec359ea1b203a99a8548a0a69f5e981d8a14"
+    },
+    "dist/stable-engine/js/chord-ui.js": {
+      "bytes": 8894,
+      "sha256": "f28356f19ee2a46d1484125be45381ef1e32bd99073d121e3d28c374146af8f1"
+    },
+    "dist/stable-engine/js/demo-loops.js": {
+      "bytes": 128074,
+      "sha256": "6fa70b73205f23ee3e7a233c82c2274e8e99f69751f238c9ba3dae27d3db37d4"
+    },
+    "dist/stable-engine/js/kits.js": {
+      "bytes": 11612,
+      "sha256": "c6d24968e495bf39d616e6c1f8845dd1767629b0b8333590730830eebe6875b1"
+    },
+    "dist/stable-engine/js/legacy-patterns.js": {
+      "bytes": 1333,
+      "sha256": "f75e45dab3bf8e1ef5ad01438ca925e75ab9914395d164a42235596c7d683695"
+    },
+    "dist/stable-engine/js/sample-bank.js": {
+      "bytes": 2470,
+      "sha256": "8cffad75a14873034765aa2a7e467fe9e3546a0133586beffc964660018120c4"
+    },
+    "dist/stable-engine/js/synth-engine.js": {
+      "bytes": 14384,
+      "sha256": "945fa30dfb32bd795ae7b6a8677df1b7f35fbdbae25f0f186d28a2bed1b00807"
+    },
+    "dist/stable-engine/js/utils.js": {
+      "bytes": 3242,
+      "sha256": "2016e7543cef2ad8f961585f7fd217579b352e6ae0a49581f1d517486621a664"
+    },
+    "dist/static/dialogue-memory.mjs": {
+      "bytes": 1425,
+      "sha256": "98515b97ac72cb078181c73ba8780837f9149675232353c94a7a345e7dcbaded"
+    },
+    "dist/static/doubao.mjs": {
+      "bytes": 19717,
+      "sha256": "175bcc690c248cc127372b4cf6634a0a7314d934b1aded53b9aca2148b1870af"
+    },
+    "dist/static/microphone-resource.mjs": {
+      "bytes": 1437,
+      "sha256": "a54f4a8b2eeddcae94fc38251a9bd3e7a6c9830d89a4f4e833bc2a0a2a470c13"
+    },
+    "dist/static/p16-approved-ode-chords.json": {
+      "bytes": 191,
+      "sha256": "50dd5ba593eb7fdb5ad2dcfebeff676c34e8296ef2ae5ebeee35e27505a1bc05"
+    },
+    "dist/static/ptt-worklet.mjs": {
+      "bytes": 513,
+      "sha256": "e44d193d2b1e3930776a1eb5ceacb90112bc5a3d5aeaafae56abf7ce6a0e541c"
+    },
+    "dist/static/ptt.mjs": {
+      "bytes": 10920,
+      "sha256": "69cae2ccbf5fa6076f9626adf203adeb73216f4341e97decb65aeaf620ad4b09"
+    },
+    "dist/static/sample-acoustic_grand_piano.json": {
+      "bytes": 648139,
+      "sha256": "72ccd735d9cbb81b82becf0f2b61aeb6683d2fd5ba2f78288eddb688aabe866c"
+    },
+    "dist/static/sample-acoustic_guitar_nylon.json": {
+      "bytes": 448723,
+      "sha256": "8d98a2d8bd940de8a814bb974e2dfb341b9cd663e73da79a0237d3c476969f73"
+    },
+    "dist/static/sample-alto_sax.json": {
+      "bytes": 649947,
+      "sha256": "89879bbd2375e8c4c66ea0632570edb11a137b67f8d317e699841d109393e7dd"
+    },
+    "dist/static/sample-catalog.json": {
+      "bytes": 342,
+      "sha256": "073fef168b1c4b09ba37627d6c700a36b79819005aac864025153caf18743785"
+    },
+    "dist/static/sample-cello.json": {
+      "bytes": 717067,
+      "sha256": "5185919efa315e07b7d082f5e34fba6a953317fb182a71dce1b7c82224ff275e"
+    },
+    "dist/static/sample-clarinet.json": {
+      "bytes": 716995,
+      "sha256": "989ca8ae6989a3cca50277795f70a741f7fec34969f30635f411be3f1c7cdca8"
+    },
+    "dist/static/sample-electric_piano_1.json": {
+      "bytes": 540583,
+      "sha256": "f16e42e368f22032950af3dd3fb30f70de9937de98adae832f0c2f6495adcecf"
+    },
+    "dist/static/sample-flute.json": {
+      "bytes": 716859,
+      "sha256": "dc3789513938afd085a67e18c79556620aea955af5f848aef22435a95f490cc5"
+    },
+    "dist/static/sample-guzheng.json": {
+      "bytes": 147092,
+      "sha256": "58bb5c7d3dc0a4d452876c94b1a37bf93a917b786c63d8426c1e62e06a8279a2"
+    },
+    "dist/static/sample-harmonica.json": {
+      "bytes": 700827,
+      "sha256": "cf6ad3576759d9e77c996389201cff82cb116df5f78d47eb6d01d7154a9b9b18"
+    },
+    "dist/static/sample-string_ensemble_1.json": {
+      "bytes": 717067,
+      "sha256": "46483059cbe20e88a64c2de3104f3ec51783e200422a8ccc05168cb7d7b68baa"
+    },
+    "dist/static/sample-trumpet.json": {
+      "bytes": 712555,
+      "sha256": "f9a6278f4ff3e57f6ca20b548be6f2cf79a523ec2ee7b5ddcd5dd57e2edffcef"
+    },
+    "dist/static/sample-vibraphone.json": {
+      "bytes": 505055,
+      "sha256": "32520b33acd93aa56897e58b7b9d46c2285b2906e08e1700a7e811f5db6103d9"
+    },
+    "dist/static/sample-violin.json": {
+      "bytes": 717067,
+      "sha256": "2eeb9539b2ffbc36dcbcd65b96163d138aef129d1b1f296f0f12c556513aff50"
+    },
+    "dist/static/speech-text.mjs": {
+      "bytes": 1235,
+      "sha256": "ab850955469ae70f09a138b03867edf7f120ccb8c955f06e29b89f96d1d9b957"
+    },
+    "dist/static/voice-codec.mjs": {
+      "bytes": 2183,
+      "sha256": "ff6fc06ab3183b75544528a8ca028cfeacd37865e9d1785ea3835fe754706374"
+    },
+    "dist/static/voice-worklet.mjs": {
+      "bytes": 565,
+      "sha256": "9dcc1b894930a8a23af045fdafb9f1dc4a3ca97bc1ab28e87eb89c7e4331c277"
+    },
+    "docs/README.md": {
+      "bytes": 983,
+      "sha256": "3f058c0f56d3ab30711b5e0a12d1f6e19e766a3b7ea43d7d9ea2133691dc99d8"
+    },
+    "docs/个人学习助手/01_交互设计与技术架构.md": {
+      "bytes": 8360,
+      "sha256": "92c07f1feeec8592325df352a273fc9f7a2688d2ba0fdbb8ba944e78fbfc1cd4"
+    },
+    "docs/个人学习助手/02_跨周目标与阶段诊断.md": {
+      "bytes": 7489,
+      "sha256": "ca70f3e6cc84385c0878170bbbfb0af686c6b88fb4a6f48e92e9334756568a3d"
+    },
+    "docs/个人学习助手/03_五条长期路线与验收.md": {
+      "bytes": 5766,
+      "sha256": "7a397b18ade6207175be1b8b69afd61a03c54ccdbfd574c406f9551cf4314bb5"
+    },
+    "docs/交互交付手册/00_产品介绍与完整操作说明.md": {
+      "bytes": 13074,
+      "sha256": "4010bb2eed0dc14ed91cb222ad089ccd214b12f25c316b78893e947718b182e3"
+    },
+    "docs/交互交付手册/01_开场模块_详细交互与异常恢复手册.md": {
+      "bytes": 14863,
+      "sha256": "885abebe1139ebfdbf57354cd3e454cff16f20ed2474fc488947d1036ffdcd31"
+    },
+    "docs/交互交付手册/02_三面板引导_详细交互与异常恢复手册.md": {
+      "bytes": 21954,
+      "sha256": "4563e7da14ac698ffae8c96ca68b8a8c7e4b17bf8cb296cecc957d5913184a3f"
+    },
+    "docs/交互交付手册/03_分轨录制_详细交互与异常恢复手册.md": {
+      "bytes": 14664,
+      "sha256": "4ca0bc6a5ced3287ddd3e11b374ceea72acf283280a06f0986a88fc4cee8e4ec"
+    },
+    "docs/交互交付手册/04_测试发现与迭代记录.md": {
+      "bytes": 46860,
+      "sha256": "e835f8c5d4e2053b91b15a06deedc285f12e911ca6691271ed6bbbb43219bfd6"
+    },
+    "docs/交互交付手册/05_自由演奏与段落编辑_详细交互与异常恢复手册.md": {
+      "bytes": 10905,
+      "sha256": "d0d8729dd229225dfb93082b65993914763a69ee8c8796fbc37e2b46fd7f1851"
+    },
+    "docs/交互交付手册/06_演奏与乐理教学_用户旅程与异常恢复手册.md": {
+      "bytes": 23966,
+      "sha256": "2541429fb39e346bb0a8c100e24b2e660c0d47b8f725931711b1a3da2be98789"
+    },
+    "docs/交互交付手册/07_语音中断与异常回复手册.md": {
+      "bytes": 9358,
+      "sha256": "940b991eaa16f54dc8d8e07f4b3226edbe235709209bdece28e55af4c69ebc70"
+    },
+    "docs/交互交付手册/08_版本运行与验收记录.md": {
+      "bytes": 8244,
+      "sha256": "abf9b8e99445adb55ad85c9df7da160e6aa1613ec0e92ead1888983c265fc0b8"
+    },
+    "docs/交互交付手册/09_文件清理与版本整理记录.md": {
+      "bytes": 3588,
+      "sha256": "25d65bb091b2fbbb0a118e68bc397ad7b53b31dfa8809abe2e4bfae08bdc75c1"
+    },
+    "docs/交互交付手册/10_个人学习助手_用户旅程与异常恢复手册.md": {
+      "bytes": 7771,
+      "sha256": "a82734eb36f6ada29f7a77ed399152940a4e4deef3c34f5eb7bc63ba066de427"
+    },
+    "docs/交互交付手册/11_4.0发布与交接说明.md": {
+      "bytes": 3883,
+      "sha256": "1498f409a4b807087d1baabc7182160425166ff701aeabe2c1a3c49b51d06362"
+    },
+    "docs/交互交付手册/README.md": {
+      "bytes": 1730,
+      "sha256": "7e447abf77b0863e33d22e7e046fd1cbe5eba9ab9f9e7fd3c6d032bc276f0d68"
+    },
+    "docs/产品与技术规格/01_完整产品设计.md": {
+      "bytes": 2255,
+      "sha256": "0b42d4d2c8755fe26e5d3714e3d5146cd011599e9c4d78ab59a4d9df10ad9b36"
+    },
+    "docs/产品与技术规格/02_技术架构与数据契约.md": {
+      "bytes": 20462,
+      "sha256": "b5dd08451d1b43b3a066f826a0d0b77be8f0f01f90c030e2b82b70ed5df7f609"
+    },
+    "docs/产品与技术规格/03_教学规划.md": {
+      "bytes": 940,
+      "sha256": "78ed6ad595810834bb5c5a1ec07261bb593682969965fd541d50b9624841b018"
+    },
+    "docs/产品与技术规格/04_开发任务与验收.md": {
+      "bytes": 2156,
+      "sha256": "855415376d7ead67d305b045e3eb18d2d6134590b366b7397439ab7d75718e63"
+    },
+    "docs/产品与技术规格/05_操作手册.md": {
+      "bytes": 1236,
+      "sha256": "7c3e5129dbe5e1fa1cba7fc34f1936eadf50b9eb2d89fc7db69d32a025c002bc"
+    },
+    "docs/产品与技术规格/06_版本管理与决策记录.md": {
+      "bytes": 1389,
+      "sha256": "a59c4fdd33b8f0acf84a5cf09d99ccd6ea55529fff5ca6f023076667c88c4bb7"
+    },
+    "docs/产品与技术规格/08_编码前契约与决策基线.md": {
+      "bytes": 10889,
+      "sha256": "2fe391bda3a89e4a8b50fb01d70a1520c83a7b2ba9089dd70520a59e78715164"
+    },
+    "docs/产品与技术规格/09_状态转换与按键优先级.md": {
+      "bytes": 7854,
+      "sha256": "d899ef2163aaf6a9362314ec89ea2c4aeb2dac78c46370027201f08d15631912"
+    },
+    "docs/产品与技术规格/10_音频编辑与自动校正规格.md": {
+      "bytes": 8650,
+      "sha256": "01efd8fdcde39528bf7ac72b0a00ab73b68c950cc272112d167c498d300f56f4"
+    },
+    "docs/产品与技术规格/11_保存恢复与服务协议.md": {
+      "bytes": 8315,
+      "sha256": "943e404d814b416411cdef18568616068e50b9f8ca0446be759790d2c84febbe"
+    },
+    "docs/产品与技术规格/12_开发即时自测与人工检查计划.md": {
+      "bytes": 17669,
+      "sha256": "3de09566b673d205e53e74493165e13be9f4c6f6dcb1e546f6089a0ca476b1d3"
+    },
+    "docs/产品与技术规格/13_课程任务与素材制作规格.md": {
+      "bytes": 7440,
+      "sha256": "28741aedf60bc4c4d45da283f3ed2a901255b8ced54913d08e69492314170c2a"
+    },
+    "docs/产品与技术规格/14_本机交付与长期云端部署架构.md": {
+      "bytes": 13819,
+      "sha256": "46661ce0eeec7f86e8e9c20202362843424e1d3329c8d41bd45ab6afea4360ba"
+    },
+    "docs/流程图/01_三面板引导.md": {
+      "bytes": 926,
+      "sha256": "0ca26666fc08d869edd29d7d0f4affd10747e1d6caae00e457a3f497fd24011d"
+    },
+    "docs/流程图/01_三面板引导.mmd": {
+      "bytes": 708,
+      "sha256": "67ea446bdc8bf00c32ee12eed3e1568cfce157d58f870a6c759c165ff89150b4"
+    },
+    "docs/流程图/01_三面板引导.svg": {
+      "bytes": 31561,
+      "sha256": "a8e2b18b78de35d3e795e5124b968a86e77cde44c6e0e302fae46c42f0e953d9"
+    },
+    "docs/流程图/02_演奏教学.md": {
+      "bytes": 1076,
+      "sha256": "695b909534b1b41b94b18515d58416168736bc6947528c44ee32596b4b9eac22"
+    },
+    "docs/流程图/02_演奏教学.mmd": {
+      "bytes": 876,
+      "sha256": "7aa8be19a822d2b585bd59ff0533822a1aaf94c4bc9e2edcb80f56d05889c4a7"
+    },
+    "docs/流程图/02_演奏教学.svg": {
+      "bytes": 36524,
+      "sha256": "e58518383ddbc3858de12953350d8c8c67d2a1c10cf3e35e99e566dc9256353c"
+    },
+    "docs/流程图/03_乐理教学.md": {
+      "bytes": 1110,
+      "sha256": "fb9e95e35a2ad74acfae5a8845b5c07ffe8523c8ddcda768c38ee05d8a2bc83e"
+    },
+    "docs/流程图/03_乐理教学.mmd": {
+      "bytes": 883,
+      "sha256": "f4fb5d6fa8c83d775b7ccd808f304b348d9ac77684c8fc4577d99baa28610043"
+    },
+    "docs/流程图/03_乐理教学.svg": {
+      "bytes": 33687,
+      "sha256": "bf5d2399ef9dfeb4eeb665bff4dd648a6c43bd395f278a64bf9c7c64ac597a17"
+    },
+    "docs/流程图/04_分轨录制.md": {
+      "bytes": 1177,
+      "sha256": "9d08072ac9c59fb0da4964a434219ed0b3c92c66da4b3bbaab07e97dbaa69b22"
+    },
+    "docs/流程图/04_分轨录制.mmd": {
+      "bytes": 968,
+      "sha256": "bb38b053ac186d3f8a2d3ea059b5cbbed2f998204fbc2ceed6d7d28d59015844"
+    },
+    "docs/流程图/04_分轨录制.svg": {
+      "bytes": 39875,
+      "sha256": "1f36b4c2705e3ac89f0f93a73a41e8f0114c09928ae083763a0bc55d077c127b"
+    },
+    "docs/流程图/05_自由演奏.md": {
+      "bytes": 1046,
+      "sha256": "6367af9da5b1832500d1e517612e4b5e259ee828fd1a9abe0e4487970111b7fc"
+    },
+    "docs/流程图/05_自由演奏.mmd": {
+      "bytes": 855,
+      "sha256": "215e55693277abb11ee25cb6f89ef9f5bc2fb42540bb0068ef21cf69558326f6"
+    },
+    "docs/流程图/05_自由演奏.svg": {
+      "bytes": 37397,
+      "sha256": "8ee9dce55689bedd2192c535619b4a115b0cc47590b9c535d855258b5277293a"
+    },
+    "docs/流程图/06_个人学习助手.md": {
+      "bytes": 1282,
+      "sha256": "2465fbfafd06ee6b93a94ff20e4bafa66714f04f0b50769590f7742fa6f25ee2"
+    },
+    "docs/流程图/06_个人学习助手.mmd": {
+      "bytes": 1052,
+      "sha256": "62d170bf61843b776aafe32567530388419405c9cbdecc0ccd5aabe90e3b20d4"
+    },
+    "docs/流程图/06_个人学习助手.svg": {
+      "bytes": 43538,
+      "sha256": "1a8ff3c3ef5198ae2f7e70f516f8b074536af4b94b033440a3965c727a0f4d6f"
+    },
+    "docs/流程图/07_产品技术泳道图.md": {
+      "bytes": 2184,
+      "sha256": "cefe3534276588a45372ca135b91c991e0e1e3f2f3c25938fb428f42717791f2"
+    },
+    "docs/流程图/07_产品技术泳道图.mmd": {
+      "bytes": 1912,
+      "sha256": "8644b6d20876af4cfd02bbd9ff101c71a2d92a4b45beb1104776101f95e669f6"
+    },
+    "docs/流程图/07_产品技术泳道图.svg": {
+      "bytes": 60383,
+      "sha256": "bce8ff34fe77a90b62d604521c63f75b60ec4617f6c4e7fc22628ffa493d5782"
+    },
+    "docs/流程图/README.md": {
+      "bytes": 3617,
+      "sha256": "c76d804847b095d029098ba1ee0c992f6ee5c95e8a7175e693f3b125764e44e9"
+    },
+    "docs/流程图/图表索引.json": {
+      "bytes": 1482,
+      "sha256": "da944de563f46e1dbb897a4e9a2f31bdbea982efa7258d41e16c654dad881128"
+    },
+    "docs/流程图/流程图册.html": {
+      "bytes": 294817,
+      "sha256": "79b8749f931159bd51e773b2442ba8e1adeda5402e879e54508a0fca97cb1988"
+    },
+    "docs/课程资料/README.md": {
+      "bytes": 990,
+      "sha256": "0a22141cc79134c8d00a98ff1eea732a772dc844e95482fe2a71e2cd88d626da"
+    },
+    "docs/课程资料/乐理教学_小节讲解资产.json": {
+      "bytes": 7000,
+      "sha256": "0b29d4659ceaa5b6c6f0b0ee467b7c2bf10cc703cbbe8dd578a139d4692a8c71"
+    },
+    "docs/课程资料/乐理教学_章节与练习组检查清单.md": {
+      "bytes": 17016,
+      "sha256": "368e31c1e6fe6682136f5fd8bc1c2c4a7826f46e36064b786d96f1cd029ee79c"
+    },
+    "docs/课程资料/乐理教学_详细教程规划_PRD.md": {
+      "bytes": 1318,
+      "sha256": "6f972ca02cfedd7d07cafbb2cba6a813b2d318cf47fac77b9b8bf15884d0a6cb"
+    },
+    "docs/课程资料/乐理教学_课程与曲例资产.json": {
+      "bytes": 129485,
+      "sha256": "b6c7005fb507b903ee6b84c71a12cfe3add5d21eb0ec08aafd5c36e61fb4fa36"
+    },
+    "docs/课程资料/演奏教学_课程资产.json": {
+      "bytes": 107543,
+      "sha256": "ff97aabaac46098c864cbe56aa4d128afd58ba903b5c27858578c3cd18089d49"
+    },
+    "docs/课程资料/节拍时值_四拍三拍附点_详细教案.md": {
+      "bytes": 1065,
+      "sha256": "a2089ac4d7fcdbb84d4aea95922e54f720aa50081cf433a44446bb43b5130534"
+    },
+    "firmware/AllMCP_Controller/AllMCP_Controller.ino": {
+      "bytes": 7066,
+      "sha256": "a833ae46506a5a245f8a3ec1cac0bf5ec8494022e18dd1cae71c126acbbfe39b"
+    },
+    "firmware/AllMCP_Controller/BranchI2C.h": {
+      "bytes": 1801,
+      "sha256": "1c10d214bbd52a6323a1525f752857e43f661e4234741140be6a0b9143a7c7bf"
+    },
+    "firmware/AllMCP_Controller/ExtraMcp.h": {
+      "bytes": 3184,
+      "sha256": "7b80f16bb602afac9e6ac851d44540b4f9b8b3b8f315d4e23baa198189e4c9fb"
+    },
+    "firmware/当前接线映射.md": {
+      "bytes": 2812,
+      "sha256": "7b781c166981b38fd8f7f7a3fac9df9f589c19771fd030b2874b9b7123d14eab"
+    },
+    "firmware/接线与修订记录.md": {
+      "bytes": 4252,
+      "sha256": "08a24b69f7e1905921742395d3e1d3678830f23334248833c81878774714c765"
+    },
+    "index.html": {
+      "bytes": 764,
+      "sha256": "f985f09b0b3ab621aace52b26de194a74d830748a741ffc86d168978335c4d12"
+    },
+    "launch.py": {
+      "bytes": 468,
+      "sha256": "2d7e01d7157f036355d4e9551e8da8e2d75ab39ec59b3be50593f0b988216a41"
+    },
+    "package-lock.json": {
+      "bytes": 48875,
+      "sha256": "b4ddd3ea9678b965aad2d5c257b34375716fa7424c8d692873905578203ecdc2"
+    },
+    "package.json": {
+      "bytes": 1886,
+      "sha256": "1d9839541fa0949cf3dbccbef4f2d0d39835336ab0b28449b456fa3386589e76"
+    },
+    "public/css/app.css": {
+      "bytes": 6095,
+      "sha256": "576663d23bcdf2b5685322958b009476c9daeeae1b110c36b98253bc1ecdbf35"
+    },
+    "public/css/console.css": {
+      "bytes": 18186,
+      "sha256": "89762f6c74ed5ccdc8222071e008a02457e929b89cb2d435ae00ea196a8b31a7"
+    },
+    "public/ethnic-samples/guzheng-original.mp3": {
+      "bytes": 253827,
+      "sha256": "5e0204e3f110922f9dc19b0f24d029406ec0bc0e0ae2eaa80e27682952eacacf"
+    },
+    "public/ethnic-samples/README.md": {
+      "bytes": 340,
+      "sha256": "cba65eeaa05d0b5296f30b2b7e84497539186ee5ccbe6797d6f76223e9eb8b05"
+    },
+    "public/ethnic-samples/SOURCES.json": {
+      "bytes": 297,
+      "sha256": "c1c9232c79f49700c2f5135c61ffd1e3c60eedeb4cec49fea04272b6ada7c44e"
+    },
+    "public/legacy/chord-data.js": {
+      "bytes": 8269,
+      "sha256": "15575c6a6a17ae66e10ac1434e868aef4976276c007150b62dc30595a06ed09a"
+    },
+    "public/legacy/chord-rules.js": {
+      "bytes": 7436,
+      "sha256": "e3a69442c5d429500fb86b5487abec359ea1b203a99a8548a0a69f5e981d8a14"
+    },
+    "public/legacy/demo-loops.js": {
+      "bytes": 128074,
+      "sha256": "6fa70b73205f23ee3e7a233c82c2274e8e99f69751f238c9ba3dae27d3db37d4"
+    },
+    "public/legacy/kits.js": {
+      "bytes": 11612,
+      "sha256": "c6d24968e495bf39d616e6c1f8845dd1767629b0b8333590730830eebe6875b1"
+    },
+    "public/legacy/legacy-patterns.js": {
+      "bytes": 1333,
+      "sha256": "f75e45dab3bf8e1ef5ad01438ca925e75ab9914395d164a42235596c7d683695"
+    },
+    "public/legacy/meter-groove.js": {
+      "bytes": 590,
+      "sha256": "dc9711d21a9805506e514535ec3eefdb83a91909283577e5f4cc05bf7e4a7fc2"
+    },
+    "public/legacy/sample-bank.js": {
+      "bytes": 2470,
+      "sha256": "8cffad75a14873034765aa2a7e467fe9e3546a0133586beffc964660018120c4"
+    },
+    "public/legacy/synth-engine.js": {
+      "bytes": 14384,
+      "sha256": "945fa30dfb32bd795ae7b6a8677df1b7f35fbdbae25f0f186d28a2bed1b00807"
+    },
+    "public/legacy/utils.js": {
+      "bytes": 3242,
+      "sha256": "2016e7543cef2ad8f961585f7fd217579b352e6ae0a49581f1d517486621a664"
+    },
+    "public/resources.json": {
+      "bytes": 2505,
+      "sha256": "f332b503e46b992fbf83e9ea472fbdfbe75f4f7f615fbc4fff33936448e60d73"
+    },
+    "public/stable-engine/bridge.js": {
+      "bytes": 468,
+      "sha256": "6dbd8ad01ef97d6a268f8e9b35e463fdbb7df78979ae17e9945753011019e7ac"
+    },
+    "public/stable-engine/css/app.css": {
+      "bytes": 6095,
+      "sha256": "576663d23bcdf2b5685322958b009476c9daeeae1b110c36b98253bc1ecdbf35"
+    },
+    "public/stable-engine/index.html": {
+      "bytes": 14057,
+      "sha256": "0438520eed06c35a46366d15c46a7ab020ea9336cdc55503049029d74e64afca"
+    },
+    "public/stable-engine/js/app.js": {
+      "bytes": 27787,
+      "sha256": "d874401da739bb8fadd31cead78fccd3de46e660ec6a76dd1431832453a5b548"
+    },
+    "public/stable-engine/js/balance.js": {
+      "bytes": 9064,
+      "sha256": "3698bac051e3135f30627dcc4f0a44518161d3968dc7e7585c1ae3cd8f751c63"
+    },
+    "public/stable-engine/js/chord-data.js": {
+      "bytes": 8296,
+      "sha256": "46f96c6ad4cba50b7bd55339decaaf5adce1754d2aaa3def1d244da658a968cf"
+    },
+    "public/stable-engine/js/chord-rules.js": {
+      "bytes": 7436,
+      "sha256": "e3a69442c5d429500fb86b5487abec359ea1b203a99a8548a0a69f5e981d8a14"
+    },
+    "public/stable-engine/js/chord-ui.js": {
+      "bytes": 8894,
+      "sha256": "f28356f19ee2a46d1484125be45381ef1e32bd99073d121e3d28c374146af8f1"
+    },
+    "public/stable-engine/js/demo-loops.js": {
+      "bytes": 128074,
+      "sha256": "6fa70b73205f23ee3e7a233c82c2274e8e99f69751f238c9ba3dae27d3db37d4"
+    },
+    "public/stable-engine/js/kits.js": {
+      "bytes": 11612,
+      "sha256": "c6d24968e495bf39d616e6c1f8845dd1767629b0b8333590730830eebe6875b1"
+    },
+    "public/stable-engine/js/legacy-patterns.js": {
+      "bytes": 1333,
+      "sha256": "f75e45dab3bf8e1ef5ad01438ca925e75ab9914395d164a42235596c7d683695"
+    },
+    "public/stable-engine/js/sample-bank.js": {
+      "bytes": 2470,
+      "sha256": "8cffad75a14873034765aa2a7e467fe9e3546a0133586beffc964660018120c4"
+    },
+    "public/stable-engine/js/synth-engine.js": {
+      "bytes": 14384,
+      "sha256": "945fa30dfb32bd795ae7b6a8677df1b7f35fbdbae25f0f186d28a2bed1b00807"
+    },
+    "public/stable-engine/js/utils.js": {
+      "bytes": 3242,
+      "sha256": "2016e7543cef2ad8f961585f7fd217579b352e6ae0a49581f1d517486621a664"
+    },
+    "public/static/dialogue-memory.mjs": {
+      "bytes": 1425,
+      "sha256": "98515b97ac72cb078181c73ba8780837f9149675232353c94a7a345e7dcbaded"
+    },
+    "public/static/doubao.mjs": {
+      "bytes": 19717,
+      "sha256": "175bcc690c248cc127372b4cf6634a0a7314d934b1aded53b9aca2148b1870af"
+    },
+    "public/static/microphone-resource.mjs": {
+      "bytes": 1437,
+      "sha256": "a54f4a8b2eeddcae94fc38251a9bd3e7a6c9830d89a4f4e833bc2a0a2a470c13"
+    },
+    "public/static/p16-approved-ode-chords.json": {
+      "bytes": 191,
+      "sha256": "50dd5ba593eb7fdb5ad2dcfebeff676c34e8296ef2ae5ebeee35e27505a1bc05"
+    },
+    "public/static/ptt-worklet.mjs": {
+      "bytes": 513,
+      "sha256": "e44d193d2b1e3930776a1eb5ceacb90112bc5a3d5aeaafae56abf7ce6a0e541c"
+    },
+    "public/static/ptt.mjs": {
+      "bytes": 10920,
+      "sha256": "69cae2ccbf5fa6076f9626adf203adeb73216f4341e97decb65aeaf620ad4b09"
+    },
+    "public/static/sample-acoustic_grand_piano.json": {
+      "bytes": 648139,
+      "sha256": "72ccd735d9cbb81b82becf0f2b61aeb6683d2fd5ba2f78288eddb688aabe866c"
+    },
+    "public/static/sample-acoustic_guitar_nylon.json": {
+      "bytes": 448723,
+      "sha256": "8d98a2d8bd940de8a814bb974e2dfb341b9cd663e73da79a0237d3c476969f73"
+    },
+    "public/static/sample-alto_sax.json": {
+      "bytes": 649947,
+      "sha256": "89879bbd2375e8c4c66ea0632570edb11a137b67f8d317e699841d109393e7dd"
+    },
+    "public/static/sample-catalog.json": {
+      "bytes": 342,
+      "sha256": "073fef168b1c4b09ba37627d6c700a36b79819005aac864025153caf18743785"
+    },
+    "public/static/sample-cello.json": {
+      "bytes": 717067,
+      "sha256": "5185919efa315e07b7d082f5e34fba6a953317fb182a71dce1b7c82224ff275e"
+    },
+    "public/static/sample-clarinet.json": {
+      "bytes": 716995,
+      "sha256": "989ca8ae6989a3cca50277795f70a741f7fec34969f30635f411be3f1c7cdca8"
+    },
+    "public/static/sample-electric_piano_1.json": {
+      "bytes": 540583,
+      "sha256": "f16e42e368f22032950af3dd3fb30f70de9937de98adae832f0c2f6495adcecf"
+    },
+    "public/static/sample-flute.json": {
+      "bytes": 716859,
+      "sha256": "dc3789513938afd085a67e18c79556620aea955af5f848aef22435a95f490cc5"
+    },
+    "public/static/sample-guzheng.json": {
+      "bytes": 147092,
+      "sha256": "58bb5c7d3dc0a4d452876c94b1a37bf93a917b786c63d8426c1e62e06a8279a2"
+    },
+    "public/static/sample-harmonica.json": {
+      "bytes": 700827,
+      "sha256": "cf6ad3576759d9e77c996389201cff82cb116df5f78d47eb6d01d7154a9b9b18"
+    },
+    "public/static/sample-string_ensemble_1.json": {
+      "bytes": 717067,
+      "sha256": "46483059cbe20e88a64c2de3104f3ec51783e200422a8ccc05168cb7d7b68baa"
+    },
+    "public/static/sample-trumpet.json": {
+      "bytes": 712555,
+      "sha256": "f9a6278f4ff3e57f6ca20b548be6f2cf79a523ec2ee7b5ddcd5dd57e2edffcef"
+    },
+    "public/static/sample-vibraphone.json": {
+      "bytes": 505055,
+      "sha256": "32520b33acd93aa56897e58b7b9d46c2285b2906e08e1700a7e811f5db6103d9"
+    },
+    "public/static/sample-violin.json": {
+      "bytes": 717067,
+      "sha256": "2eeb9539b2ffbc36dcbcd65b96163d138aef129d1b1f296f0f12c556513aff50"
+    },
+    "public/static/speech-text.mjs": {
+      "bytes": 1235,
+      "sha256": "ab850955469ae70f09a138b03867edf7f120ccb8c955f06e29b89f96d1d9b957"
+    },
+    "public/static/voice-codec.mjs": {
+      "bytes": 2183,
+      "sha256": "ff6fc06ab3183b75544528a8ca028cfeacd37865e9d1785ea3835fe754706374"
+    },
+    "public/static/voice-worklet.mjs": {
+      "bytes": 565,
+      "sha256": "9dcc1b894930a8a23af045fdafb9f1dc4a3ca97bc1ab28e87eb89c7e4331c277"
+    },
+    "README.md": {
+      "bytes": 3706,
+      "sha256": "3e24dfbb7abf93717c5aeca9f3c4965093f2fb9c2510cccce96988948f5b2f6d"
+    },
+    "requirements.txt": {
+      "bytes": 19,
+      "sha256": "44ff0dc2f1e40311b8239e83146749ab9d9cee2a650e699f5464755d552ee20d"
+    },
+    "server/app.py": {
+      "bytes": 8595,
+      "sha256": "5334b136e757909550a4b17a5ce06ec9b5019008015b458a69933a632a7863f0"
+    },
+    "server/doubao.py": {
+      "bytes": 12804,
+      "sha256": "14c079c6d94cac319e2f3e9b06d31dd3645d512784b24f6e4e74d3eec150a7e9"
+    },
+    "server/guide_speech.py": {
+      "bytes": 2451,
+      "sha256": "dfa58d1c3b71cebd9afc22f698705fe932d4181691b1df535e25e38b6bbab9fd"
+    },
+    "server/local_commands.py": {
+      "bytes": 5067,
+      "sha256": "2d2eae0ca8f920296c594555367cf82e25ace556f3b364eeb3f68d7801511be5"
+    },
+    "server/repository.py": {
+      "bytes": 17111,
+      "sha256": "da79ca3e458ff29b272700a13a6bd3f457265b65d7148fd6c783efca5194c92b"
+    },
+    "server/studio_config.py": {
+      "bytes": 7682,
+      "sha256": "c6096202e87e588b57726b259aa8a0b98612cae290cffe91622bb8ffe96aa9e3"
+    },
+    "server/studio_tools.py": {
+      "bytes": 12655,
+      "sha256": "15c81c17afb10c62e7a8a6e5e5362c06b3f88292a6a6f0b07d379368aa530f8f"
+    },
+    "server/text_chat.py": {
+      "bytes": 6647,
+      "sha256": "aab3f7cc77a3445816bd3de20afae31e311270b25ab08ca304391ac9cc4ebbf2"
+    },
+    "server/vendor/websockets/__init__.py": {
+      "bytes": 7294,
+      "sha256": "8276756bcaa1ad65550a569fee51aa91255000f3e6f9c499de4df9db97e8cda6"
+    },
+    "server/vendor/websockets/__main__.py": {
+      "bytes": 67,
+      "sha256": "87542982f474f2d3ba4df407bb248a2a04224155d522841128b131e6c561b7f3"
+    },
+    "server/vendor/websockets/asyncio/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "server/vendor/websockets/asyncio/async_timeout.py": {
+      "bytes": 9253,
+      "sha256": "a15c3064d8f7775a876310b0716fe913fbefef2ab7495afb77854d098dde8507"
+    },
+    "server/vendor/websockets/asyncio/client.py": {
+      "bytes": 31654,
+      "sha256": "b4cd08e3845ae68d153537478bbf91a17f120c11d956919e67c83d5f01ad5468"
+    },
+    "server/vendor/websockets/asyncio/compatibility.py": {
+      "bytes": 816,
+      "sha256": "95de65a5b06027c606022ded73584c888c6e2de4160e0ea928360155b490325e"
+    },
+    "server/vendor/websockets/asyncio/connection.py": {
+      "bytes": 50346,
+      "sha256": "46fc59a447e3e0214c334b365818bd439786a50f71c6b76565564ead450b8a78"
+    },
+    "server/vendor/websockets/asyncio/messages.py": {
+      "bytes": 11445,
+      "sha256": "e69bc5122b3a74fd3118b9a8b45646c683c9d6b97d8bb935b3ce62fc76b84eb6"
+    },
+    "server/vendor/websockets/asyncio/router.py": {
+      "bytes": 7739,
+      "sha256": "f7ccb76112ad5a89a37e870b3d8cf88c6c14e9bbcbf53378780972bca99426ba"
+    },
+    "server/vendor/websockets/asyncio/server.py": {
+      "bytes": 38938,
+      "sha256": "1b4712252a7adeedfb4bb7143e68442563dd56297b3450ed097473210571cc55"
+    },
+    "server/vendor/websockets/auth.py": {
+      "bytes": 586,
+      "sha256": "359eb4ce8135d309256e8047ce3e16a1ff69895074f633b56c39ff28737c65c1"
+    },
+    "server/vendor/websockets/cli.py": {
+      "bytes": 5514,
+      "sha256": "74452b5cdea33aad3e1d96ddba3a6f1074d8d96b004d25f617a733196342fb9f"
+    },
+    "server/vendor/websockets/client.py": {
+      "bytes": 14180,
+      "sha256": "1deec122fbd31b361b1e6a7a1f7d4feb8c0b80644802da7cec286dd30768fea2"
+    },
+    "server/vendor/websockets/connection.py": {
+      "bytes": 335,
+      "sha256": "b88462e63792df35485aaf037040c93e8bacad835322d3ded22a0ac41af684eb"
+    },
+    "server/vendor/websockets/datastructures.py": {
+      "bytes": 5701,
+      "sha256": "77b5909846532dfe62fbf49d111e9633ec07d68eeee16b3649902fdb0726fb0f"
+    },
+    "server/vendor/websockets/exceptions.py": {
+      "bytes": 13332,
+      "sha256": "a72af36da26b49d9b07743eb50a8583517c529639c591f7746985cb50cca363f"
+    },
+    "server/vendor/websockets/extensions/__init__.py": {
+      "bytes": 102,
+      "sha256": "1dd41a4213959024794495512971b95e66fa70ca4084b68a8118a4611cceeb81"
+    },
+    "server/vendor/websockets/extensions/base.py": {
+      "bytes": 3026,
+      "sha256": "25ed553011eaeff82aab989db02a8c3c3f3b088ea6ef3a434918ff9422f7ed17"
+    },
+    "server/vendor/websockets/extensions/permessage_deflate.py": {
+      "bytes": 26469,
+      "sha256": "eaee16197dff93d4b39470074ae58bc398528f3ac81fbd7546c17c35c9b3810b"
+    },
+    "server/vendor/websockets/frames.py": {
+      "bytes": 13320,
+      "sha256": "99e3d1920e9929d5af3d93ae11d105561a07b0bb92f00a65fb5bd06dc8fdd1ed"
+    },
+    "server/vendor/websockets/headers.py": {
+      "bytes": 16632,
+      "sha256": "d9715b504d01cc421fb41476292db281e491218ccf07e6beab7e637dd719d4c0"
+    },
+    "server/vendor/websockets/http.py": {
+      "bytes": 679,
+      "sha256": "a5099dcd18982bf4ae8b0bd722b3ffaec259023f2d188a25efa7bf4efb0f52b8"
+    },
+    "server/vendor/websockets/http11.py": {
+      "bytes": 16057,
+      "sha256": "6e0ead9f3df7144a75d72426326dc3532307ce8e72f65f3884f26636fca60ccb"
+    },
+    "server/vendor/websockets/imports.py": {
+      "bytes": 2895,
+      "sha256": "a05756931ca98ff762baa9de46e0393961172cc43aa40b63fab2aa154e8f99d8"
+    },
+    "server/vendor/websockets/legacy/__init__.py": {
+      "bytes": 287,
+      "sha256": "552e6644fee84b791709c5d7ec5def3d42e65cf162e1573229b9eff0b935f0c6"
+    },
+    "server/vendor/websockets/legacy/auth.py": {
+      "bytes": 6721,
+      "sha256": "c082c8244dbc62c40a99071674f33399d33fd12c3aef876a528d971aac94bc7e"
+    },
+    "server/vendor/websockets/legacy/client.py": {
+      "bytes": 27518,
+      "sha256": "a78230fabf3fd074e5d299ca0f15e6ce981d03c1074945975a44b886dc827ad9"
+    },
+    "server/vendor/websockets/legacy/exceptions.py": {
+      "bytes": 1995,
+      "sha256": "2abbd4108df50d466cde097a33e43e760b129ec317cd4fdb0d1b8753a01c29b7"
+    },
+    "server/vendor/websockets/legacy/framing.py": {
+      "bytes": 6590,
+      "sha256": "5f851d6a1b31ce61da43de8b73587527160642695d2779500130082013cc435b"
+    },
+    "server/vendor/websockets/legacy/handshake.py": {
+      "bytes": 5443,
+      "sha256": "091471909f7a4c8816ba83082f48a89788e9e17ee594c03c6ee5f881fa344b01"
+    },
+    "server/vendor/websockets/legacy/http.py": {
+      "bytes": 7262,
+      "sha256": "38fbbf5258c5247ef89f193957e8e738e92acdd5dca49e8cd0bca7229b99ef8d"
+    },
+    "server/vendor/websockets/legacy/protocol.py": {
+      "bytes": 65267,
+      "sha256": "38570014727ca458fbe2e3462236f27aa4a45125c9841c0c7f174a1700494050"
+    },
+    "server/vendor/websockets/legacy/server.py": {
+      "bytes": 46442,
+      "sha256": "55a89beab10597f5e49acf2e40e6e1d76bb49dda263a216438bb4d6a5460f959"
+    },
+    "server/vendor/websockets/protocol.py": {
+      "bytes": 28015,
+      "sha256": "ae60727926d9adc11b008dadb934ef19f283ed283b8e7bf03ae3abfec46d63cf"
+    },
+    "server/vendor/websockets/proxy.py": {
+      "bytes": 5119,
+      "sha256": "571e8286f4256af019d83933966a04c392397bb6a50ea0422128bfc59a2d012d"
+    },
+    "server/vendor/websockets/py.typed": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "server/vendor/websockets/server.py": {
+      "bytes": 22379,
+      "sha256": "bd07438779b6064abbe78398b42f7521d906c1271316c51ec64c89b68abda78d"
+    },
+    "server/vendor/websockets/speedups.c": {
+      "bytes": 6149,
+      "sha256": "7163eff04d092974a7795f1bef7d9dc0d11bc83e495892b3c88e5baa61a25da6"
+    },
+    "server/vendor/websockets/speedups.cp313-win_amd64.pyd": {
+      "bytes": 11776,
+      "sha256": "dc38d5de91b62022b3bf46b909136076d227e712c2f857c6ce886df7020190da"
+    },
+    "server/vendor/websockets/speedups.pyi": {
+      "bytes": 105,
+      "sha256": "c49530b0c2dcd75b07d7d96f9f1966bb044e488c7341876f37742de734b4ebbe"
+    },
+    "server/vendor/websockets/streams.py": {
+      "bytes": 4222,
+      "sha256": "317881d9dea636c0111577705ea55ad861ea6fcc02c66d2772ab713dc7431689"
+    },
+    "server/vendor/websockets/sync/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "server/vendor/websockets/sync/client.py": {
+      "bytes": 22741,
+      "sha256": "10eae65d2d5685e6c0e9bb03c5e26a3a3d3e4908c5e99d159e9e7f0e55293d61"
+    },
+    "server/vendor/websockets/sync/connection.py": {
+      "bytes": 42946,
+      "sha256": "2a00c08d7a1a827359e605ee2c46c7c449ac0b2a9844c931238083e99b056a23"
+    },
+    "server/vendor/websockets/sync/messages.py": {
+      "bytes": 13206,
+      "sha256": "0c8cb26cf0d4888cc2ebebaf4aa73753b1630ced41ea994030fad981a41fd9dd"
+    },
+    "server/vendor/websockets/sync/router.py": {
+      "bytes": 7385,
+      "sha256": "4d5b0c5cdd1223288fe5297d371542e0ebf2fbcf053db1504c6415c394a33984"
+    },
+    "server/vendor/websockets/sync/server.py": {
+      "bytes": 28420,
+      "sha256": "464c4670e98f2fd361cc19a3b3f8c008b1b93a7f28e75821a76c27dd763f0f38"
+    },
+    "server/vendor/websockets/sync/utils.py": {
+      "bytes": 1152,
+      "sha256": "260415c4efcd7105d977c9ba843797a5243fb8de86605f2ef572c767b9acbf79"
+    },
+    "server/vendor/websockets/typing.py": {
+      "bytes": 2021,
+      "sha256": "1541b29fd0aace504dbdf0935341a6ef927420a631105716472c8a0e91936ba4"
+    },
+    "server/vendor/websockets/uri.py": {
+      "bytes": 3232,
+      "sha256": "82884caf8edb68a19f8e1c9db1a384d6c73c147ffb07c7f5d1276e9cda98da9d"
+    },
+    "server/vendor/websockets/utils.py": {
+      "bytes": 1250,
+      "sha256": "e62b64d311e1b3bf1fc399d0c2faf3bf6d6e305478235dda1759e4cfaf3b84c8"
+    },
+    "server/vendor/websockets/version.py": {
+      "bytes": 3294,
+      "sha256": "2c2b78de75182801695e39fca9450862ab0fd975eca25fc7a9bec2a084c4d471"
+    },
+    "server/voice_tools.py": {
+      "bytes": 2363,
+      "sha256": "0bf27dde9ab360a42d40e4699d0746952baf3dfdfc21cc5556128001d7f6cdd7"
+    },
+    "service_runner.py": {
+      "bytes": 2670,
+      "sha256": "4d36e04131820aec87fffa9069e877cf49a8658352fa121717685cea9701cde8"
+    },
+    "src/assistant.ts": {
+      "bytes": 3229,
+      "sha256": "a8d6d609ad907cd7ddf9c42d42df93b4119bd9618c290ece4f1b541b4fedf11e"
+    },
+    "src/audio.ts": {
+      "bytes": 15977,
+      "sha256": "72b979ae22a1f66640a55643cebec2dd0520a9ca77fa0d3470ed6adf32c24e8b"
+    },
+    "src/composition.ts": {
+      "bytes": 3912,
+      "sha256": "0d417d30d45ce1969e7fb77e86a285c2bcbc00b8f76218fae06af18e6e88626c"
+    },
+    "src/console.html": {
+      "bytes": 5173,
+      "sha256": "909ae48f97a3a1c4e30da059fd044b906cffd1eb0cfbbec4fdb1293c0ffab772"
+    },
+    "src/course-outline.ts": {
+      "bytes": 2045,
+      "sha256": "d989262baf226ddeed13fff7c1cd448a38dd5924c3f970c4f7d767097b603fd2"
+    },
+    "src/drum-matrix-check.ts": {
+      "bytes": 933,
+      "sha256": "0362cdc4b49299c90ec1e93e2d0fb1583beb7b12c3a684ce820ce64091c39e7d"
+    },
+    "src/entry-language.ts": {
+      "bytes": 2651,
+      "sha256": "97cb4da207903a95e8c145c93939cb3c482495cf34b8aa84e4ae9e7f8833f798"
+    },
+    "src/generated/domain.d.ts": {
+      "bytes": 44756,
+      "sha256": "ca410ce53c3259809d6d287e40040e456da10bed6edb3a4c0c49560e8d17aa6c"
+    },
+    "src/globals.d.ts": {
+      "bytes": 418,
+      "sha256": "ac512cdc4985200fc49715cce3913f37ad817e63b1d28dcd1af8fb7751f1dacb"
+    },
+    "src/groove.ts": {
+      "bytes": 1135,
+      "sha256": "9e8152cbc54d1539111f983908f9d08e632758edf9076ba7f1a6b3ece089f05a"
+    },
+    "src/guide-speech.ts": {
+      "bytes": 5504,
+      "sha256": "f74209605148482f64e4bc3f9a7bfb2dd5c4c6eb998a6b4ccc9c9bcec1cd1f57"
+    },
+    "src/hardware-layout.ts": {
+      "bytes": 4204,
+      "sha256": "53d9974150669eee7fd93cf9bfa98ac4279e7eeddc2bf24aa2b562f3e85843b3"
+    },
+    "src/hardware.ts": {
+      "bytes": 4440,
+      "sha256": "10a6714cc77ea3cf2ff24064fdfd2a3673b1deef176114d8819767805d15c538"
+    },
+    "src/key-speech.ts": {
+      "bytes": 1995,
+      "sha256": "d7b05db3a26f617330ab988f1b56b4e50022e0983d0fe68a13bb134b98421b3f"
+    },
+    "src/keyboard.ts": {
+      "bytes": 489,
+      "sha256": "5fc9b06a2f58fc207dfc0366aad103f8d4b66c2a5800fc9c266befdf116aa17f"
+    },
+    "src/learning-agent.ts": {
+      "bytes": 19178,
+      "sha256": "5126965564803a1ea56454ee63445fe67514c0c2156509fc1f90ae62579bbe58"
+    },
+    "src/learning-coach.ts": {
+      "bytes": 23603,
+      "sha256": "c28d8a5e1fcd639f561d6d7952ab7fe221082dfad2dffb02773ee13919b54146"
+    },
+    "src/lesson-navigation.ts": {
+      "bytes": 1266,
+      "sha256": "f1051c2119c790b442dd441ca150da69ef1a9bc096849058b26aa2fd3b891132"
+    },
+    "src/lessons.ts": {
+      "bytes": 15704,
+      "sha256": "84864f7edb722325e91ea9b9ae61c717669e8617a405687fc388ce0fbe43d528"
+    },
+    "src/long-term-learning.ts": {
+      "bytes": 16789,
+      "sha256": "d1a30f9a3346465d2120c1658b7d88523c5e268e85927007cd710cd45c4aeccf"
+    },
+    "src/long-term-routes.ts": {
+      "bytes": 2952,
+      "sha256": "8601a4572f657946955477f1da182c621f46f8e6a2f59196f15380ae38ee7204"
+    },
+    "src/main.ts": {
+      "bytes": 245562,
+      "sha256": "f9230970a28e0b4613ba35d1f99215eb863e2064d2938afbc285e71283792229"
+    },
+    "src/matrix-grid.ts": {
+      "bytes": 236,
+      "sha256": "a5a98c92dc576f1740e7166b73cde011a367ce4157c81a8525d038ed08b5f68e"
+    },
+    "src/mode-introductions.ts": {
+      "bytes": 1659,
+      "sha256": "e096f7984b6efde26ab90919f4a572eb7ee1ee605dae2461b2767270b1472de3"
+    },
+    "src/model.ts": {
+      "bytes": 8030,
+      "sha256": "2f440ea72c7aece8ab9a614162ced545ba369be5010d9e43672ee8280830f4da"
+    },
+    "src/onboarding.ts": {
+      "bytes": 7527,
+      "sha256": "e2a3f68a025885a1d07edcb83bbde4c3b47e489579c8845caebde2a17e7a97d0"
+    },
+    "src/performance-lesson.ts": {
+      "bytes": 34394,
+      "sha256": "ab680c7e3a3ba382dee73d88d0a45aa6d3dfb7da6267a4be3d7dc0b095d5a6b4"
+    },
+    "src/play-gesture.ts": {
+      "bytes": 739,
+      "sha256": "2dc6b669df671f8d2750134efce0e0e7d3fad901cf4a7087a02b2b699530bc00"
+    },
+    "src/playback.ts": {
+      "bytes": 2907,
+      "sha256": "075eaae9814b82b1f48183402acabc4f0ac211a44f64f21cdb44a4a44c036c3f"
+    },
+    "src/practice-navigation.ts": {
+      "bytes": 2942,
+      "sha256": "c3f5bad3e8195735f8e961a5eb9eeb5630f01315bb2bbc9a5cc80da69f7594b4"
+    },
+    "src/project-files.ts": {
+      "bytes": 1203,
+      "sha256": "007c187328df87917c56b1f3916f190811c5520392465b086473cf1dadc8e823"
+    },
+    "src/recording-entry.ts": {
+      "bytes": 3781,
+      "sha256": "2ee4a4dedec40ccfc1131645408251125f323cb8f2daf9ffb21fd9f1eda6df8c"
+    },
+    "src/recording-flow.ts": {
+      "bytes": 1759,
+      "sha256": "dd02509b64de81c84846a4af6b1ce0353d97410235ec5fe585026ae67fe6ecfc"
+    },
+    "src/section-commands.ts": {
+      "bytes": 4866,
+      "sha256": "6b1df2d0db4997cad23dd2de6a1b3203ee4639fcc7fc47a3249b239663524671"
+    },
+    "src/section-editing.ts": {
+      "bytes": 5247,
+      "sha256": "05128bb5962298b2644e8ff75f195f140198b0a57176013ab5a7e720367af304"
+    },
+    "src/stable-engine.ts": {
+      "bytes": 1107,
+      "sha256": "fc165a62581812599ee79e5bc5a5014dbacf4f7ae5c10b772bf8652ead65b0f3"
+    },
+    "src/state.ts": {
+      "bytes": 3126,
+      "sha256": "c70114eca1c0747e36edd0f59d323403e5826c38c82a283cf1bc63ac91e2dc93"
+    },
+    "src/storage.ts": {
+      "bytes": 2885,
+      "sha256": "f4937fd2188df113153f41df6f43ea49b972506b67cefa3501b17c996821a660"
+    },
+    "src/theory-curriculum.ts": {
+      "bytes": 20375,
+      "sha256": "d0b4870a78e6b480bf3a7c91d2e708169949dbcc135f47d58278bfb5ec6b43bd"
+    },
+    "src/theory-navigation.ts": {
+      "bytes": 2524,
+      "sha256": "87e7107c4e26724dfd3caabd317a44d06d04d2f9132fd801779abdf78b79eaac"
+    },
+    "src/theory-practice.ts": {
+      "bytes": 9536,
+      "sha256": "2a215754b6f05ed32c60a8719a4895ddcd8c20ff35a0d8f83d590c4d450fad54"
+    },
+    "src/theory-rhythm.ts": {
+      "bytes": 4843,
+      "sha256": "723f862a42011173e2f887ac3af3a448098558846a83e49c015a29f13a3b60ae"
+    },
+    "src/voice-opening.ts": {
+      "bytes": 3333,
+      "sha256": "d6e97762e3fb2fe536e69b27ae061d83820fcb852967961622b3257535dd03db"
+    },
+    "start_service.vbs": {
+      "bytes": 271,
+      "sha256": "2a542aca834b3706ab832c71f6e6de41abfe4e276ef24905d776023cdfd1cb8b"
+    },
+    "tests/app-harness.mjs": {
+      "bytes": 889,
+      "sha256": "20d5b21d92305e389f490101afd9a3c4eb790605423718e2f0af33c9873c6cda"
+    },
+    "tests/approved-chord-teaching.mjs": {
+      "bytes": 4947,
+      "sha256": "467f3b121721c5a5ff36a71e9e8dd29159043c45554856a47ca97e81b521326c"
+    },
+    "tests/assistant.mjs": {
+      "bytes": 7006,
+      "sha256": "066087174eb023a367a321ed29f9a8396b1709b0f3dff1d4ff7552d12c7e8306"
+    },
+    "tests/browser.mjs": {
+      "bytes": 3401,
+      "sha256": "1ca4c02d180678ceedbc21d358f8c7c8959e7664bcb8d968391fe26e764c17c2"
+    },
+    "tests/chapter-navigation.mjs": {
+      "bytes": 7161,
+      "sha256": "15dfe0861112eba2a89108a5c322d4518dafe71d9f9cd7b6fbbd64a4a23eb6df"
+    },
+    "tests/chord-four-bars-replay.mjs": {
+      "bytes": 4188,
+      "sha256": "b8846bdbf2100255ffd449164c5d141e67721563ecbdf161fc5c05f95e8a2e57"
+    },
+    "tests/chord-order.mjs": {
+      "bytes": 1470,
+      "sha256": "138e8e89639c6da289f89e92b4ccaa0df507312cc383bad0671e237e12b36f7a"
+    },
+    "tests/chord-relaxed-and-demo.mjs": {
+      "bytes": 5613,
+      "sha256": "21dba8c5ab761832ad6fc2050a4204d1ebb80616ce181bc9abc0b6466a086f14"
+    },
+    "tests/coach-layout.mjs": {
+      "bytes": 4003,
+      "sha256": "4d66209ff7f9df9ab09c9367c7ddad2db18ce1fdfd68d9a55786b697c81b136c"
+    },
+    "tests/composition-ai.mjs": {
+      "bytes": 2436,
+      "sha256": "aa1cec79e932fc1bc89e1f61c4a41226a3c597244092bfcd52b937153538c28e"
+    },
+    "tests/composition.mjs": {
+      "bytes": 8967,
+      "sha256": "7bcf5138473e1ade5d26a7b1ed6f2ec9788f196fc5ebc974661229e1d131db70"
+    },
+    "tests/continuous-route.mjs": {
+      "bytes": 6448,
+      "sha256": "4eec492622e74b781af1d8ea48e8d1bae66e5b6fbb636324c6955aa140080589"
+    },
+    "tests/course-outline.mjs": {
+      "bytes": 3961,
+      "sha256": "73f5dd21fc1baf7986c18f7d46b60d3587df858d677bc12b9550e0184c91b239"
+    },
+    "tests/creation-cloud-speech.mjs": {
+      "bytes": 1479,
+      "sha256": "e56489883332df97d2de6a9207bedea3c05461368c1a8744d554461a45a4750b"
+    },
+    "tests/demo-target-consistency.mjs": {
+      "bytes": 2890,
+      "sha256": "da18b653e617d8abc049dc5802ef2defa68a6a63f794b3c58c68ed25642d2c93"
+    },
+    "tests/drum-hardware.mjs": {
+      "bytes": 1847,
+      "sha256": "e7524bfd241c89267084925dcae427a924601adc0a4aab4e7e9fe3308d3e48cb"
+    },
+    "tests/drum-regression.mjs": {
+      "bytes": 3506,
+      "sha256": "a50f95e9d6d003ef327fd3f11f9c455bb411320e30e503ef8628f8abc6f66e3c"
+    },
+    "tests/ensemble-audio-levels.mjs": {
+      "bytes": 2921,
+      "sha256": "6d0d06b0c37761a3da4f82b83c6a5818de55ece17d058f8a3f782bfc80e5a5a0"
+    },
+    "tests/ensemble-reference-review.mjs": {
+      "bytes": 4848,
+      "sha256": "5e0c01c120b75435df39607a80eeb796745e9df6f17c7c4fa1461c4e0d68a16a"
+    },
+    "tests/ensemble-roles.mjs": {
+      "bytes": 143,
+      "sha256": "00251e4383a94528d55b50bd2d2ef09c876b1937bc4da2d5e60aac7ae61f173b"
+    },
+    "tests/entry-multi-parameters.mjs": {
+      "bytes": 2762,
+      "sha256": "e2a71e852608b5f99ce1c939b89a4712b2391a0bb6bd412a6528c9dc0864b563"
+    },
+    "tests/evidence/version-4.0/backend.txt": {
+      "bytes": 141,
+      "sha256": "8e58b17436169b8895adf7dbfb8813465cab10a62ba87ccb7591148a004343ee"
+    },
+    "tests/evidence/version-4.0/baseline-verification.json": {
+      "bytes": 93,
+      "sha256": "b185d49715ac8bfa3f39edd44a26ff7ac9bd4877bdc77d1e6c4ce3f6bd962068"
+    },
+    "tests/evidence/version-4.0/build.txt": {
+      "bytes": 377,
+      "sha256": "c2cd48a4953cb513fc555a5e3f5e5e742ea49fa8668916faed01473b4b1e0111"
+    },
+    "tests/evidence/version-4.0/coach-layout-1024.png": {
+      "bytes": 97533,
+      "sha256": "81edf38bf24b586d25ddd22e41b1d0ab6e5380a0aa8cde4271e987b52210580c"
+    },
+    "tests/evidence/version-4.0/coach-layout-1440.png": {
+      "bytes": 100502,
+      "sha256": "15a81570d855f0c2cff9bfc5b1949d313e4af3a7efa5b17bee1d3b49152152dc"
+    },
+    "tests/evidence/version-4.0/coach-layout-1920.png": {
+      "bytes": 104020,
+      "sha256": "805f9a7250b9c29da511f8a982e69782a251cea6f1fc33f1a8e7ef2aea5a765b"
+    },
+    "tests/evidence/version-4.0/coach-layout-390.png": {
+      "bytes": 93645,
+      "sha256": "36ab227203f617e217c9eab5678f09aab0aba8d6dac4df2dad860eadc71d5c36"
+    },
+    "tests/evidence/version-4.0/coach-layout-build.txt": {
+      "bytes": 377,
+      "sha256": "8920032e6e4b6e32602983e5bad31c4fde97be993f3cb90594c29b46fcb4c5fe"
+    },
+    "tests/evidence/version-4.0/coach-layout.json": {
+      "bytes": 979,
+      "sha256": "23d73dc70e1cb99681632abfbc74eafdf0e94b050f0b4f7756c052cdf8e290ce"
+    },
+    "tests/evidence/version-4.0/continuous-route.json": {
+      "bytes": 838,
+      "sha256": "dcf46e74bd2ab355b93ba94e1f907eed8c73e146ea52e44228ebd7b653d3380a"
+    },
+    "tests/evidence/version-4.0/contracts.txt": {
+      "bytes": 69,
+      "sha256": "1f095e0a3bc35c9e1aa671857dd3ae2f02a7ae482eccab13766683b3139b1212"
+    },
+    "tests/evidence/version-4.0/docs-check.json": {
+      "bytes": 74,
+      "sha256": "39f27a7dd662ca1487025f6653394bbd326697df3ea3e1d5a1a7e5956f976846"
+    },
+    "tests/evidence/version-4.0/docs-cleanup.json": {
+      "bytes": 6309,
+      "sha256": "0e8612585db3be0515db28467e0fae6c1a29a9c6c3273da3c3a1434feaac5d11"
+    },
+    "tests/evidence/version-4.0/expanded-real-asr.json": {
+      "bytes": 1216,
+      "sha256": "98b5a60a84a028d13f8903a2c84281bbb22f699f5a61f702910ee319b9462cfe"
+    },
+    "tests/evidence/version-4.0/expanded-real-voice-routing.json": {
+      "bytes": 1517,
+      "sha256": "a20e6be2c74e89a9004b514a25530b610b8ecda849c0a085f356582626fb1f31"
+    },
+    "tests/evidence/version-4.0/flowcharts-mobile-preview.png": {
+      "bytes": 46909,
+      "sha256": "7650b6b92a8fae2e018fe2f512cfb557eee1889f8fb4fccdd8df642407ab3d8d"
+    },
+    "tests/evidence/version-4.0/flowcharts-preview.png": {
+      "bytes": 70218,
+      "sha256": "7cbfad5396187af219a0eea9ba0eaa2eccb281e498c028bd738b53601fec76bb"
+    },
+    "tests/evidence/version-4.0/flowcharts-render.json": {
+      "bytes": 892,
+      "sha256": "1aeac816f6fc687956258b8193894af3a26ab2bc1abc077cc15ddb922d47dca2"
+    },
+    "tests/evidence/version-4.0/handoff-coldstart.json": {
+      "bytes": 321,
+      "sha256": "5a85f7bcf05a264f0e387b6db4eb7c79dd79c56f210f93d2fa54be936b4f91c2"
+    },
+    "tests/evidence/version-4.0/learning-journey.json": {
+      "bytes": 939,
+      "sha256": "13c71024b31185f9267d1a9d9f2013e229408be668a1f24692dbb20a6523c38a"
+    },
+    "tests/evidence/version-4.0/live-environment.json": {
+      "bytes": 382,
+      "sha256": "51f01ecc26841adfe195d8a5893e238e2253d8a6755f7cd1949301845bc0e14a"
+    },
+    "tests/evidence/version-4.0/long-term-adaptation.json": {
+      "bytes": 342,
+      "sha256": "f3bd3336255daaae82bfa1b57a5635fe63fb1cec48fb02949a31c18642f35993"
+    },
+    "tests/evidence/version-4.0/long-term-build.txt": {
+      "bytes": 377,
+      "sha256": "59cd860ced991726b5a1bb269d3160dc2e14b0636521e8b7cedda8da7caaf13d"
+    },
+    "tests/evidence/version-4.0/long-term-contracts.txt": {
+      "bytes": 69,
+      "sha256": "1f095e0a3bc35c9e1aa671857dd3ae2f02a7ae482eccab13766683b3139b1212"
+    },
+    "tests/evidence/version-4.0/long-term-docs.json": {
+      "bytes": 74,
+      "sha256": "cc2eba5f38d3116a63282baf312452441329a9e344fd3e6f87df83dd07fc81a9"
+    },
+    "tests/evidence/version-4.0/long-term-journey.json": {
+      "bytes": 622,
+      "sha256": "e689ad3040e82654bbeb103836f451aa30a028ba6873b4f536fe6aa5a108a708"
+    },
+    "tests/evidence/version-4.0/long-term-release.txt": {
+      "bytes": 3933,
+      "sha256": "88ade8e35ab379078b75f202b05beb400b8e735ab926188f90ff23bc3d87454b"
+    },
+    "tests/evidence/version-4.0/long-term-runtime-upgrade.json": {
+      "bytes": 437,
+      "sha256": "e1de41a46aaf259e0ea75b01df21d856e58c48d0f9e4af89ba4e278162e1dd77"
+    },
+    "tests/evidence/version-4.0/long-term-server.txt": {
+      "bytes": 143,
+      "sha256": "19430a1d043c0e977a290b38462149cc304048c09b1d0b7b7ad9560ddcb20d16"
+    },
+    "tests/evidence/version-4.0/long-term-typecheck.txt": {
+      "bytes": 49,
+      "sha256": "c6e9c1e409f07f8b2133f0c8aa40382a75ffe322d448726e07c2fa4e09a26536"
+    },
+    "tests/evidence/version-4.0/long-term-unit.txt": {
+      "bytes": 15471,
+      "sha256": "ac43d06cb7d1e2f9f6860b9795adcb02311abceb894adf79c7e7d76c0b8eefe5"
+    },
+    "tests/evidence/version-4.0/migration-verification.json": {
+      "bytes": 642,
+      "sha256": "6804c0ba3ae59b09ed991b8a94d4bedb37aa4920feb581de066d0e3efaa25a86"
+    },
+    "tests/evidence/version-4.0/release-final.txt": {
+      "bytes": 3945,
+      "sha256": "89736f03057a921f7d23ddc5f42b38f14a5fa0d87efce3ca00f745086da13f68"
+    },
+    "tests/evidence/version-4.0/release.txt": {
+      "bytes": 3933,
+      "sha256": "83adc1b09ac7674ac18b027ed6a67c638e8f80d7756e85571206f14472ba1943"
+    },
+    "tests/evidence/version-4.0/route-build.txt": {
+      "bytes": 377,
+      "sha256": "56a8c1f6b790f0e7a85efe9e1655f855218a791bf71896bf25c1c131f3d10c4c"
+    },
+    "tests/evidence/version-4.0/route-family-melody.json": {
+      "bytes": 1474,
+      "sha256": "80cb85928b5153f5d0d3c6067b82ad464f8d924ff39f2d63ae64de07f9e7472b"
+    },
+    "tests/evidence/version-4.0/route-family-rhythm.json": {
+      "bytes": 2059,
+      "sha256": "4f295719a7e36c40a48c88518a7b74c1d5d320bde7e78879ce496a4cf4496b0c"
+    },
+    "tests/evidence/version-4.0/route-family-segmentedRecording.json": {
+      "bytes": 1921,
+      "sha256": "349369ecabb9a26369c6edc6c93968d2a6683217acefc7876b92b3415ca9a8ca"
+    },
+    "tests/evidence/version-4.0/route-family-theory.json": {
+      "bytes": 1909,
+      "sha256": "f79bb4c30edabcc6003da696bcf93a0c09852f93765012cd87b60843651d2ad3"
+    },
+    "tests/evidence/version-4.0/route-unit.txt": {
+      "bytes": 14200,
+      "sha256": "e17223b000c400f336e0a959c483c51556187bf222f585e7137d7ffb4e9f92a4"
+    },
+    "tests/evidence/version-4.0/routes-expanded-build.txt": {
+      "bytes": 377,
+      "sha256": "f11a4f3a44c140563fdb0f2058060a8cfea7b1942b71be9a59084c62ebc1a1fe"
+    },
+    "tests/evidence/version-4.0/routes-expanded-chord-regression.txt": {
+      "bytes": 277,
+      "sha256": "e202be10a773b2f9d832bc1568c4c06d0e4500d9a3f83e25a357782c3f4e3ba7"
+    },
+    "tests/evidence/version-4.0/routes-expanded-migration.json": {
+      "bytes": 576,
+      "sha256": "cf36985f704cab1918a31eacf32a386b8bcfb09b8762237c27d7b817e0dd4837"
+    },
+    "tests/evidence/version-4.0/routes-expanded-release.txt": {
+      "bytes": 3945,
+      "sha256": "01111971b32269ecdbc4e4c7b6bc28e78e3a5b983313471c07ade66b3c9e5d83"
+    },
+    "tests/evidence/version-4.0/routes-expanded-server.txt": {
+      "bytes": 145,
+      "sha256": "38f9727b964005525f497cc4803a5672671fe6831c490b7fd753a476d766e98c"
+    },
+    "tests/evidence/version-4.0/routes-expanded-typecheck.txt": {
+      "bytes": 49,
+      "sha256": "c6e9c1e409f07f8b2133f0c8aa40382a75ffe322d448726e07c2fa4e09a26536"
+    },
+    "tests/evidence/version-4.0/routes-expanded-unit.txt": {
+      "bytes": 17534,
+      "sha256": "0b3d4de1746b82ba0a4789d8fdd9893612ba53041ba0c8dd4b0a9a24a81bd11a"
+    },
+    "tests/evidence/version-4.0/server.txt": {
+      "bytes": 141,
+      "sha256": "6e381541ad9c73a3b993867aed9e35372ca70f334df192e48b543e9d486831b7"
+    },
+    "tests/evidence/version-4.0/source-3.8-baseline.json": {
+      "bytes": 22317,
+      "sha256": "7725563162adbbb71c792720b0c0ca2f7353d445b5fc8c1f12e929094d348b06"
+    },
+    "tests/evidence/version-4.0/unit.txt": {
+      "bytes": 14037,
+      "sha256": "6fd04c28b3f5ce48cd2605b550d67b4d8c62967d54c52cea6894d30f082415a2"
+    },
+    "tests/evidence/version-4.0/voice-fix-unit.txt": {
+      "bytes": 14047,
+      "sha256": "0208f0416cbbd8fb209491b27eba63e14616ed098c56e76863f2ff4af1fa985d"
+    },
+    "tests/evidence/version-4.0/voice-opening-build.txt": {
+      "bytes": 377,
+      "sha256": "513bb7103f2d3933df63f10d7aecf48acc508e78bf8fe663204f60c8c9b9c2bb"
+    },
+    "tests/evidence/version-4.0/voice-opening-recovery.json": {
+      "bytes": 507,
+      "sha256": "24ef157c280362553ab2baaabfc329f288c6d0bb220d80c8df814e9e84e65dc0"
+    },
+    "tests/expanded-real-asr.py": {
+      "bytes": 3395,
+      "sha256": "a55bd89f7f33be553d32f1a7ed0add7c727f40c0c65114488c42dcb0ff001d91"
+    },
+    "tests/five-mode-smoke.mjs": {
+      "bytes": 4438,
+      "sha256": "9d0b7a1f9f9233db387a4a8c76e4107ce074b55fd8f99a7f05b1f01079e5e656"
+    },
+    "tests/fixtures/legacy-baseline/js/demo-loops.js": {
+      "bytes": 128074,
+      "sha256": "6fa70b73205f23ee3e7a233c82c2274e8e99f69751f238c9ba3dae27d3db37d4"
+    },
+    "tests/fixtures/legacy-baseline/js/kits.js": {
+      "bytes": 11612,
+      "sha256": "c6d24968e495bf39d616e6c1f8845dd1767629b0b8333590730830eebe6875b1"
+    },
+    "tests/fixtures/legacy-baseline/js/legacy-patterns.js": {
+      "bytes": 1333,
+      "sha256": "f75e45dab3bf8e1ef5ad01438ca925e75ab9914395d164a42235596c7d683695"
+    },
+    "tests/fixtures/legacy-baseline/js/meter-groove.js": {
+      "bytes": 590,
+      "sha256": "dc9711d21a9805506e514535ec3eefdb83a91909283577e5f4cc05bf7e4a7fc2"
+    },
+    "tests/fixtures/legacy-baseline/js/synth-engine.js": {
+      "bytes": 14384,
+      "sha256": "945fa30dfb32bd795ae7b6a8677df1b7f35fbdbae25f0f186d28a2bed1b00807"
+    },
+    "tests/fixtures/legacy-baseline/README.md": {
+      "bytes": 184,
+      "sha256": "8bff310d07f5f5ec1b33e6dba0a164f20b295e0aa1658b10690e6ad5ca81f3d3"
+    },
+    "tests/fixtures/legacy-baseline/v3.3/chord-rules.js": {
+      "bytes": 7413,
+      "sha256": "cc45f57f77c4276de6d0e9282873f4d981243846a130fec54076ac30bda83ec2"
+    },
+    "tests/free-project-reopen.mjs": {
+      "bytes": 2027,
+      "sha256": "c17fa569f5f6dbc22553f8eb818fafb1c6380383358b6ef8661a9cc71d136a02"
+    },
+    "tests/guide-knobs.mjs": {
+      "bytes": 5479,
+      "sha256": "fca6d008b73441f81e6350ea6744c9dc39314aa003824248d8f3b525d65d50ff"
+    },
+    "tests/guide-skip-ethnic.mjs": {
+      "bytes": 2343,
+      "sha256": "f16457672ebb00333654f6c3e3803b93823476318f2c16c5b94c142092cde4b6"
+    },
+    "tests/guide-speech.mjs": {
+      "bytes": 2884,
+      "sha256": "f99a9ce09948a92a567724646ef7ac0eae3ffc401f627fc5fa1ca07be3be7c7d"
+    },
+    "tests/guide-version.mjs": {
+      "bytes": 3338,
+      "sha256": "1bdc1f40ccae19ef3c62b83116d7c012577e2b42ed35054054fcf02ce35b2cdd"
+    },
+    "tests/hardware-buttons.mjs": {
+      "bytes": 2168,
+      "sha256": "565bc7e0aabd53f68fb6a494e51bf21196597bc47e8a03e6157da928528423a9"
+    },
+    "tests/hardware-encoder-distance.mjs": {
+      "bytes": 1929,
+      "sha256": "ed6ca21e2ed182c3977e2074607c697893953e1fab4af7e0f3a4a4a4f83612cf"
+    },
+    "tests/hardware-exploration.mjs": {
+      "bytes": 3982,
+      "sha256": "56dfc24c746356ebab701922f24848b51b6170749b1c5f1327aa1fe260994b2c"
+    },
+    "tests/hardware-location-ai.mjs": {
+      "bytes": 2158,
+      "sha256": "0e5fc9abc049cb658aa1693aa1654d50840e36a2925b475a48e6c96698c25da9"
+    },
+    "tests/hardware-manual-audition.mjs": {
+      "bytes": 2362,
+      "sha256": "59df4ac2eea42a0b894a06343ca06c1c1d9c55be37909de87230c27cb3bd3e07"
+    },
+    "tests/key-speech.mjs": {
+      "bytes": 4290,
+      "sha256": "3cf00409cd6856e5641bc12fd7777ddffad2d93ddbab28934925317e58d219d2"
+    },
+    "tests/keyboard.mjs": {
+      "bytes": 2099,
+      "sha256": "e5183bc2450a067fc3d3b8c8f5660a1eb2f304043da2ae4da27fbf79744f6d70"
+    },
+    "tests/learning-journey.mjs": {
+      "bytes": 9615,
+      "sha256": "e2f9b001f43fe4707c39a4b4c5a639b76c95ddf11f6e7705d1f507e2dbca0a3c"
+    },
+    "tests/lessons.mjs": {
+      "bytes": 2960,
+      "sha256": "317bdd452e9ed15de8a3ba1c7b23f9d1f187080614b82274c6f0f7971aa16290"
+    },
+    "tests/local-navigation.mjs": {
+      "bytes": 4844,
+      "sha256": "250da1580f009509d71bbd146d89aaa2a8f56cbd713edcf4559044b37120b438"
+    },
+    "tests/long-term-adaptation.mjs": {
+      "bytes": 5051,
+      "sha256": "d977563529b9be344bd3863ac2ff8ac5753978ace877b0cdd94294649a46db84"
+    },
+    "tests/long-term-journey.mjs": {
+      "bytes": 7147,
+      "sha256": "0dda7bcfe57c3ed37c34e9c0a8a12ea33fe0fd24c2e1da2b135c6bfb52b9fadf"
+    },
+    "tests/merged-matrix-guide.mjs": {
+      "bytes": 2433,
+      "sha256": "c67c1f18a54aecb8e96ece044d61db898ed403a6a9fb8de33cbdc624823002f6"
+    },
+    "tests/meter-chord-curriculum.mjs": {
+      "bytes": 3437,
+      "sha256": "6827924380459c64bb45d652a7570bfbeff07e285d3d8f9f8dd3fbae7e655084"
+    },
+    "tests/migrated-audio.mjs": {
+      "bytes": 3045,
+      "sha256": "02ac89a98fa06d7b6206e006e769956c6f78d22dd96e125a4237aa8c280007dd"
+    },
+    "tests/mode-menu-confirm.mjs": {
+      "bytes": 2149,
+      "sha256": "3e808747b687dd13ccddc5563ffd8c88f1af78964a19c5742b7be2b0907dd5a1"
+    },
+    "tests/modes.mjs": {
+      "bytes": 2931,
+      "sha256": "421eb45803d5d9c196bc319dbeab1f05267551dbab14c040f877725ce1be7364"
+    },
+    "tests/multitrack-menu-confirm.mjs": {
+      "bytes": 1804,
+      "sha256": "de568b01d3de303474911d04e49472d856a1327df924e6a096b02701d790b5b2"
+    },
+    "tests/named-save-ai.mjs": {
+      "bytes": 3085,
+      "sha256": "459fa5e84f52688bed67667b788e74478c4e25977766892a27a2e1cfbfeff2e9"
+    },
+    "tests/named-save.mjs": {
+      "bytes": 8475,
+      "sha256": "a56a48789a7cd7dca372cb792c962fc33d7f4a4318575bb1ac8c15af004769be"
+    },
+    "tests/new-section-recording-isolation.mjs": {
+      "bytes": 4509,
+      "sha256": "366ef3e4155c77df18c470569c6d07019d017d60b4c241445761919ca23aa8df"
+    },
+    "tests/odd-meters-speech-resume.mjs": {
+      "bytes": 1635,
+      "sha256": "f641a0b3adf2d3ec925e8b7c156295d611c753b34a541ab65c712532b2b988c7"
+    },
+    "tests/ode-complete.mjs": {
+      "bytes": 3958,
+      "sha256": "247e8c26858279968cc1ac14c8bd44f5779edb80218335de676aafaba5778ea2"
+    },
+    "tests/onboarding-ai.mjs": {
+      "bytes": 3143,
+      "sha256": "289c8e2475ea9007f422e732c209223b41b6c24480db6f7620a3526d8d48bead"
+    },
+    "tests/onboarding-location.mjs": {
+      "bytes": 4124,
+      "sha256": "b8ad54e60a4258d300df27fb4cc33b822c7f79612c9960d507d54dea38aba227"
+    },
+    "tests/onboarding-review.mjs": {
+      "bytes": 8295,
+      "sha256": "4e1f16d68f1ea4bc6e4a12a85e537f814b1ab8b24ccb09aa40b1cb051ead1e8d"
+    },
+    "tests/onboarding.mjs": {
+      "bytes": 5880,
+      "sha256": "5c59080fb80eb4a3cce577648d425ac5af963c1725f84aa83c9f0095ad17161d"
+    },
+    "tests/opening-config.mjs": {
+      "bytes": 1331,
+      "sha256": "f25edf1cd5a3f29c4c4800fff9fa08dcf7bf291e8cec668c875088485816fba1"
+    },
+    "tests/performance-concise.mjs": {
+      "bytes": 2685,
+      "sha256": "fb8507689634461d22a14778153a69a2287cbcba45c2a41437ced4dad44ca9d3"
+    },
+    "tests/performance-eight.mjs": {
+      "bytes": 3747,
+      "sha256": "b0727ea1f6cd05715e63128a768d759b0cb2d9d9f36a3ed1984ace798a32a35c"
+    },
+    "tests/performance-graduation.mjs": {
+      "bytes": 4465,
+      "sha256": "c3aebb233ae1848773f718b1d1b72d31bfa1b4a759e6d6067a5add7a8f40edb5"
+    },
+    "tests/performance-late-fixes.mjs": {
+      "bytes": 2775,
+      "sha256": "4f3e228b0695489519423316a3abfec0abcd4fbb5ca6eefaac0b6cd0c437b53e"
+    },
+    "tests/performance-meters.mjs": {
+      "bytes": 3300,
+      "sha256": "e40e3f58a082e1903bed0ccda93290f6f2b2192a0f2d49922cf8b1780af0e3f7"
+    },
+    "tests/performance-mode.mjs": {
+      "bytes": 4333,
+      "sha256": "3df647378ddebe12a7c973aa9f1cc5234157ff7723e7a5e909daea87504ab25c"
+    },
+    "tests/performance-modes-free.mjs": {
+      "bytes": 9139,
+      "sha256": "04991d7cf7a5e8625959046b3a5ba8d1db13d3c1c60a8a541bf383bafd26857f"
+    },
+    "tests/performance-transition.mjs": {
+      "bytes": 2564,
+      "sha256": "4cbb7f59b8958ef06963c54e5a9427080091841046b31cd87552165b979aba41"
+    },
+    "tests/play-confirmation.mjs": {
+      "bytes": 4188,
+      "sha256": "0e82c1df20f40259e78867f4aa5c47e34083ce1acfe0a7ac0b03a87d0ac899be"
+    },
+    "tests/practice-navigation-context.mjs": {
+      "bytes": 2165,
+      "sha256": "ca77ffe4cb11d057a95f4645f75efa917912aa36427df13a27ab3a4be871cccd"
+    },
+    "tests/README.md": {
+      "bytes": 1130,
+      "sha256": "09f56529a72cfaca3df4b54cdc483058039922387aaca225f78a42267f88dd94"
+    },
+    "tests/real-voice-routing.mjs": {
+      "bytes": 4080,
+      "sha256": "9d380a46f47cc2aee97f9ebb91c1783ab1289d1043513eecb0f816d4c290975b"
+    },
+    "tests/record-announcement-matrix.mjs": {
+      "bytes": 2473,
+      "sha256": "9d3920f39fe92391d5b52b009940adcc5c27fb84e10344e175622d3abbffa91c"
+    },
+    "tests/recording-16-bars.mjs": {
+      "bytes": 2731,
+      "sha256": "0da75e9c167f7e91a19b24f651d0d08b698cd00713bf93f47de580ce8b83af70"
+    },
+    "tests/recording-entry-ai.mjs": {
+      "bytes": 2882,
+      "sha256": "b49a9b350e248eec9012a6bf1bc3795d61cc77a88d768dd9f282e46d430d1fac"
+    },
+    "tests/recording-entry.mjs": {
+      "bytes": 5129,
+      "sha256": "724f8f1fe44f52530a0e193f965409d9007fd396cbfa4dbd77948a0edc38f9e2"
+    },
+    "tests/recording-flow.mjs": {
+      "bytes": 6643,
+      "sha256": "31f7a4fac53e91933e067cf3af0e40f28944e0f07e4f4e55cc9140d275ccf317"
+    },
+    "tests/recording-workshops.mjs": {
+      "bytes": 6571,
+      "sha256": "283863618eff3136a7e77cab3451477ce6bcb885f707a264084750dd88db977e"
+    },
+    "tests/rhythm-dotted.mjs": {
+      "bytes": 2952,
+      "sha256": "eeb3a99692e807ede7d0d511ecd30117db7c3d720ae6a8fc566656ac94534678"
+    },
+    "tests/route-family-journey.mjs": {
+      "bytes": 12353,
+      "sha256": "af2f27252801619c82bf69a8f4739cd29ad45a65318b386dc3b405b5f3d3fb1e"
+    },
+    "tests/section-management-voice.mjs": {
+      "bytes": 6507,
+      "sha256": "16a2766eac980196f1df2c5b4dd5f15d3bcc09547c776bb6828265a768940c00"
+    },
+    "tests/server/test_ai.py": {
+      "bytes": 3296,
+      "sha256": "d0e6137f3611aa5e2d2279e40383ceb366c15a213f763f9bee513eac390fbf6d"
+    },
+    "tests/server/test_guide_speech.py": {
+      "bytes": 1057,
+      "sha256": "8c36998e40ba47c65b9261411b8038589d4185151a9805d489fd72b9b5d54594"
+    },
+    "tests/server/test_learning.py": {
+      "bytes": 5318,
+      "sha256": "f11ce409f22fce579611ad30e9602a0bc9fcceb984de04326dc59ee9e17b7b0c"
+    },
+    "tests/server/test_local_commands.py": {
+      "bytes": 2210,
+      "sha256": "e698fe8bdb9f9efea71f60cbe851db42f3e7372146b42d20c9e66184abdce717"
+    },
+    "tests/server/test_repository.py": {
+      "bytes": 5074,
+      "sha256": "49d342477ec159159f4562638a4d41c09b55d049a94175c586f97f5ca94b2ecb"
+    },
+    "tests/server/test_voice_bridge.py": {
+      "bytes": 2752,
+      "sha256": "0d45ec4d4f8f27501e5802f81b43035c765eb0d14672e18031403873f9914990"
+    },
+    "tests/server/test_voice_tools.py": {
+      "bytes": 1620,
+      "sha256": "6ce48d1bfa9ebb2a7c0fead82316e9d77cc362cda7cfed51f34435e0a205abca"
+    },
+    "tests/song-review.mjs": {
+      "bytes": 6037,
+      "sha256": "3d3b441737d48947ec2f600ff8f95ba69001e6402641e5aef08c73d3383908a5"
+    },
+    "tests/speech-chunks.mjs": {
+      "bytes": 2493,
+      "sha256": "ad730a433435835e2697e60059f791ee1eb782c8268a81187b3bfa5af32e3194"
+    },
+    "tests/speech-focus.mjs": {
+      "bytes": 6310,
+      "sha256": "277e8d864e3a698c9329d7b02500613c330ed51c2666238f1b81609fb1dc887e"
+    },
+    "tests/stable-recovery.mjs": {
+      "bytes": 3121,
+      "sha256": "65a8090e533ead77efc4f1879b08c1a0ae8352cf5e09a805352c68bbde45928e"
+    },
+    "tests/supervisor-restart.py": {
+      "bytes": 1287,
+      "sha256": "bba984b79437d8b8f2289a3f35532085f29548b54497325aaa775bce6d13ca5a"
+    },
+    "tests/theory-catalog.mjs": {
+      "bytes": 3318,
+      "sha256": "7503a325f444b675885adc3fef2d74efb2739b9fcedfacb7a4f8e08989cb5fee"
+    },
+    "tests/theory-entry.mjs": {
+      "bytes": 4129,
+      "sha256": "62298cae7bc37670c03a5a03ba8aa417cf86879bc0d863ba9425d87a8bfdda0d"
+    },
+    "tests/theory-export.mjs": {
+      "bytes": 4447,
+      "sha256": "3fdab830ff8b91acbfb4dbaec141a52e71b07d97168560ca7327d626dfe09f98"
+    },
+    "tests/theory-hands-on.mjs": {
+      "bytes": 7634,
+      "sha256": "7d575430449d48f93ca235af00e0b3b0abcaad027399ff815e0f67d613d14ecd"
+    },
+    "tests/theory-journey.mjs": {
+      "bytes": 7032,
+      "sha256": "078944b5cd6589a49a6570af1682fc885448a4d5c31dce4a1ebfe906807bbb15"
+    },
+    "tests/theory-lab.mjs": {
+      "bytes": 6044,
+      "sha256": "5c6fc2e1318b36a1b8b3659a99b2b527f38d927a8ec34f468749c3e7de6c032c"
+    },
+    "tests/theory-navigation.mjs": {
+      "bytes": 4146,
+      "sha256": "a544e939f4f0f9cddd6a8d8357345f4e4bcfa1c7b58414d229518b2235283edc"
+    },
+    "tests/theory-offline.mjs": {
+      "bytes": 3849,
+      "sha256": "1ad32c8ac74323a8abeaa41e2ecc9f80f45872bfc910bb3505cca12905ffd61e"
+    },
+    "tests/theory-practice-recovery.mjs": {
+      "bytes": 5955,
+      "sha256": "a88a3e52984175242091e76a2eea99927e4f5f0d69ef4404720da6357c64d644"
+    },
+    "tests/theory-rhythm-journey.mjs": {
+      "bytes": 8630,
+      "sha256": "a8808b3f6aae0edfcbd63613ad3ce51a55e2e818851362da7bd2d2f13af88e3b"
+    },
+    "tests/three-note-flow.mjs": {
+      "bytes": 7074,
+      "sha256": "14f76f7f16e6438e2215d1a590e30cc4349146d1e32722dd57a50dd60a895d43"
+    },
+    "tests/track-review-rerecord-title.mjs": {
+      "bytes": 4668,
+      "sha256": "1ad567a5122c23341ed5472741e94c1ec544b97f60804c42b7d4beeabac224f2"
+    },
+    "tests/unit/approved-chord-teaching.test.ts": {
+      "bytes": 1475,
+      "sha256": "e85144c7aaa4591d850fb2a3015b4722ea577fe228a3f960b5ffec3bdac814c5"
+    },
+    "tests/unit/audio-scheduling.test.ts": {
+      "bytes": 817,
+      "sha256": "d8675aee10e72a83ebc71d8bf0f6f86c7e01f5bb2ba30a53abff59bfd1889014"
+    },
+    "tests/unit/chord-guidance.test.ts": {
+      "bytes": 1690,
+      "sha256": "f8704bb281810678bfaa7195aafb8401c6b818d5088df52fce7cf5a776fa2481"
+    },
+    "tests/unit/chord-relaxed.test.ts": {
+      "bytes": 912,
+      "sha256": "8426b15295722acbb6b9594598d52ec0e7e9a624571580273c39cd58f68e11bb"
+    },
+    "tests/unit/composition.test.ts": {
+      "bytes": 3879,
+      "sha256": "a2e8446d22e76a8f8011d63d8990f0731bc195b04506c8df6c85dd33dc16819f"
+    },
+    "tests/unit/course-outline.test.ts": {
+      "bytes": 1739,
+      "sha256": "a5983dfe1e8a5ee26a155a56f17b1ce9655e535a3aca57d64283cf29a292868a"
+    },
+    "tests/unit/drum-matrix-check.test.ts": {
+      "bytes": 587,
+      "sha256": "4cca05c9dedb1b5166f6845f21a10e6c6bcd02f66e8b56ec96c459c867e00f57"
+    },
+    "tests/unit/editing.test.ts": {
+      "bytes": 3798,
+      "sha256": "c9e27c1defb4f43190b8646efe00e0f91e9b285697b5022ec25c586a6c761e67"
+    },
+    "tests/unit/ensemble-length.test.ts": {
+      "bytes": 691,
+      "sha256": "a17354181b71a0b9bb4d2dddc2f1dbca3a701ad9fa583091ec93624eb834a47b"
+    },
+    "tests/unit/entry-language.test.ts": {
+      "bytes": 1435,
+      "sha256": "22c5bb481e56264b553dbcc018c3f6ab4167f6f19f06cf29982d6d9b35885702"
+    },
+    "tests/unit/expanded-routes.test.ts": {
+      "bytes": 6139,
+      "sha256": "75f11c984063ae9bfcb6ad19dcc8ffb6e509458c03671f8d943ca7721b42b85b"
+    },
+    "tests/unit/expressive-timing.test.ts": {
+      "bytes": 692,
+      "sha256": "64678195cd4c54208671a97833740770fc6022a2b54e93e9427f22a6f8423367"
+    },
+    "tests/unit/groove.test.ts": {
+      "bytes": 3795,
+      "sha256": "31e795ec9f9993a3d0897fe1cec78549a50bd0c887fb9ebb2c3eab299a88a23c"
+    },
+    "tests/unit/guide-feedback.test.ts": {
+      "bytes": 1336,
+      "sha256": "ece2616c7bbf466f833cd3b6439e8b795f396a3ae83309ee92bc03359dff20d9"
+    },
+    "tests/unit/guide-focus.test.ts": {
+      "bytes": 1429,
+      "sha256": "1c48e31b5afc52e40952e02f9e165ee5749b449a34b5a01a7a3ba8718bb57e09"
+    },
+    "tests/unit/hardware-layout.test.ts": {
+      "bytes": 1569,
+      "sha256": "4e06fca953d1466d31fb1158c8bf18e8b7222523c157f3624d3f74f7acad58c6"
+    },
+    "tests/unit/hardware.test.ts": {
+      "bytes": 1971,
+      "sha256": "8ed908efb934b090dcd997eb93cd03246043e827462c49f2f1f8944c34d09f84"
+    },
+    "tests/unit/keyboard.test.ts": {
+      "bytes": 766,
+      "sha256": "2a6d088f691bf2074d955b5e8ac347bd1d3b4d665d2d4aa859045576c07ca6bf"
+    },
+    "tests/unit/learning-agent.test.ts": {
+      "bytes": 7722,
+      "sha256": "8f07c6a4d3ed008d2bba2de1da705913f7c4173e08db55b038ae323b350b6f48"
+    },
+    "tests/unit/learning-coach.test.ts": {
+      "bytes": 8980,
+      "sha256": "526b0c35bc416e387aa30c914d29c4030fbacbd7024c18d42478e2047f25243d"
+    },
+    "tests/unit/lesson-navigation.test.ts": {
+      "bytes": 1190,
+      "sha256": "2efc02eecb092bf81d833188ae725716c46aaaad250adb744a0ea492d839558c"
+    },
+    "tests/unit/lesson-visits.test.ts": {
+      "bytes": 1607,
+      "sha256": "090e9b0f607b952827951e5e9f964ebcfde3ea98d50738bed24518dab6cb34e0"
+    },
+    "tests/unit/live-generation.test.ts": {
+      "bytes": 617,
+      "sha256": "9edbe7b40e8bb24c55cc0d07f8e8ccfb6266799ce8f83445b52166bdfacf1b7f"
+    },
+    "tests/unit/long-term-learning.test.ts": {
+      "bytes": 6412,
+      "sha256": "79a710a635315575d04e7e0d37dfb0b1fdabeb6ae1eb37c5cedd0ad8eedfd092"
+    },
+    "tests/unit/matrix-grid.test.ts": {
+      "bytes": 1255,
+      "sha256": "6fb2f3225ef540a05ecd1462c5c5db172da04aba67dd6c55f8519f58fc738a86"
+    },
+    "tests/unit/onboarding.test.ts": {
+      "bytes": 1589,
+      "sha256": "38bacd822c3c98edaf7d220936a67ecd99a165f9915b48e0a53f28f34849bc59"
+    },
+    "tests/unit/panel-navigation.test.ts": {
+      "bytes": 1664,
+      "sha256": "4d1dce001d562537dacb4b14a416967de0f280d8ac038d0dd4406836bc1e6dcf"
+    },
+    "tests/unit/performance-lesson.test.ts": {
+      "bytes": 9881,
+      "sha256": "5525a21dec7bc8f2274af4ecce2af3c0fa7ac5c348a43b7f94957efad6c52211"
+    },
+    "tests/unit/play-gesture.test.ts": {
+      "bytes": 867,
+      "sha256": "e8b32d09c2d725531dba33fee7063aed10447a2fcdfe7f8330f98a95c199b1a3"
+    },
+    "tests/unit/playback.test.ts": {
+      "bytes": 3525,
+      "sha256": "5fc6929cdcd16182499529f72755a3b50708dda10b568ba1b5ddbee636dbb12b"
+    },
+    "tests/unit/practice-navigation.test.ts": {
+      "bytes": 1123,
+      "sha256": "7ebb930631cfaf20d769680b36df56c6ab48195a41033cec5aaf1722d2ff45d2"
+    },
+    "tests/unit/project-files.test.ts": {
+      "bytes": 1587,
+      "sha256": "736ab6ae50a3d8df5e77b74445d180ec7b83bcf1a232995b438d03745f583c9d"
+    },
+    "tests/unit/recording-entry.test.ts": {
+      "bytes": 1140,
+      "sha256": "c31ed3c6dc41262cd6d7964dffd920c214e504d3dda647097d0e9c587396a14f"
+    },
+    "tests/unit/recording-flow.test.ts": {
+      "bytes": 1433,
+      "sha256": "30e306223974cc478de3eafa122d80f9dac9c850561bb725b763071a7c3aadae"
+    },
+    "tests/unit/section-commands.test.ts": {
+      "bytes": 982,
+      "sha256": "28ad47b4634a20ae6c955642569331d53eacb342aab7ee6a434c58f955d9d700"
+    },
+    "tests/unit/section-editing.test.ts": {
+      "bytes": 3640,
+      "sha256": "7f8bc2f09fb80bafce5539ec056bae2e677068b3278921459b3fe1d1204c75f6"
+    },
+    "tests/unit/spoken-meter.test.ts": {
+      "bytes": 1178,
+      "sha256": "d0cac8a88f1d88ef0b958330fdd18199f62db1db5ea39c7098caccbb23177b5b"
+    },
+    "tests/unit/state.test.ts": {
+      "bytes": 1414,
+      "sha256": "33fb2922a0f16f4e9cd48b1e72be44ad3a9d6352a1daf7cc548b869a8355d8f7"
+    },
+    "tests/unit/storage-reconnect.test.ts": {
+      "bytes": 1095,
+      "sha256": "cef459779ef15ccfc54ae21a2985f9ec73c0921ffe5e47ce02d5ed4602603f6a"
+    },
+    "tests/unit/theory-curriculum.test.ts": {
+      "bytes": 3482,
+      "sha256": "952dc0a8ef5d52d6370783419d78deb23b7756b062e3d03d78189c766200ce17"
+    },
+    "tests/unit/theory-navigation.test.ts": {
+      "bytes": 3114,
+      "sha256": "6edbc6206968a00db6d023f18c7df0329db149a48d21f23a2e5466440a11acca"
+    },
+    "tests/unit/theory-practice.test.ts": {
+      "bytes": 3084,
+      "sha256": "205eca4872f7bd40d04751e699400b269c5b35beae14c0e5b163b775fa648d0f"
+    },
+    "tests/unit/theory-rhythm.test.ts": {
+      "bytes": 2281,
+      "sha256": "46a68b5d28226307ffb7e2cf5d4d8bbeab02f51e6c430077f7b2305e45594ad8"
+    },
+    "tests/unit/voice-opening.test.ts": {
+      "bytes": 1806,
+      "sha256": "153b832fff729a5079994664cccba3fa1db0f6c579202b8b2fce38d0da97283a"
+    },
+    "tests/version-port-guard.mjs": {
+      "bytes": 1017,
+      "sha256": "2f01f43f8967f04a7fac95acb1f96a748fe914e444d0157f3ef7cc243b481bc8"
+    },
+    "tests/version-snapshot.mjs": {
+      "bytes": 518,
+      "sha256": "ac1881053644f255c19b7477f44439bba8408b3471f91b59ce73a8807ac83847"
+    },
+    "tests/voice-fallback.mjs": {
+      "bytes": 2283,
+      "sha256": "49bf7135d2c8df96644b1bbf277d9d3d0feec1ab21ebc1719ebda894a1425635"
+    },
+    "tests/voice-online.mjs": {
+      "bytes": 4499,
+      "sha256": "60ed85edc5ce820bb206f4418caf83e71e422946feb94255bf81d0d066acadeb"
+    },
+    "tests/voice-opening-recovery.mjs": {
+      "bytes": 3643,
+      "sha256": "c25c76fa5e7be85dd3d0bbdf02f2e1eb8ff09ea1dd261153617e281b34650c42"
+    },
+    "tests/voice-opening.mjs": {
+      "bytes": 3573,
+      "sha256": "96c96e7604f9fc853f109c215eacff7f291da1ff94c3275cc4b7bc3640da946f"
+    },
+    "tests/voice-sections-opening-hardware.mjs": {
+      "bytes": 4961,
+      "sha256": "52ea1ad9c3e9caad1db5ad6c89da4e6bb6b6a62d4cb3c36f40189920522400dd"
+    },
+    "tests/voice-tool-transcript-gate.mjs": {
+      "bytes": 2347,
+      "sha256": "6167885921a094abb30eb5e4aefc11e8ba09f80fcddd7313ac3fa1141555ed14"
+    },
+    "tests/workshop-new-sections.mjs": {
+      "bytes": 7312,
+      "sha256": "a4797c73ad28f2ce32c09a9acf070480cd3bcb964010a1877e0496006605609e"
+    },
+    "tests/人工检查记录模板.md": {
+      "bytes": 878,
+      "sha256": "a432eaa3e8b0a6913dc82972b7b119dd167ca6c1249ec73352cf3795e4bb8fc4"
+    },
+    "tools/build_assistant_contracts.py": {
+      "bytes": 7910,
+      "sha256": "6d8348818147464f649fbefd1411b0674e9028d5eea6c4f71983be276bcc7234"
+    },
+    "tools/build_contracts.py": {
+      "bytes": 24444,
+      "sha256": "18bfe484d3bd7e06f4f9a2996f264d7cbf9659979ab51018cea6bfd2a30c34f3"
+    },
+    "tools/build_flowcharts.py": {
+      "bytes": 10993,
+      "sha256": "b4665d60b0bc96717359a6c6ba73802d4b8700d7c16b8a7f08f03840db39d828"
+    },
+    "tools/build_handoff.py": {
+      "bytes": 6200,
+      "sha256": "e390b841c4ee2426ddd1e7fa8e207e3741840d1719bbbb4433b9e37c5b2f5d8e"
+    },
+    "tools/build_key_speech.py": {
+      "bytes": 860,
+      "sha256": "132b4cddbc3f22a01e3e13f3caa88a575086374020c63a73245eaf3ac92779ea"
+    },
+    "tools/build_recording_journey.py": {
+      "bytes": 256,
+      "sha256": "5c86e180106ce74d55adc4b47e21e8074501a58b676c678688db5beb91ba9050"
+    },
+    "tools/check_approved_audio.py": {
+      "bytes": 522,
+      "sha256": "47fe17f73981e9e93755791eb7df38999796d7ea3926d98b60531c4283c3e4b9"
+    },
+    "tools/check_contracts.py": {
+      "bytes": 13595,
+      "sha256": "de9fce13b607f1dc7f583a0e1af29de38b1d74da138b883a4194180119b08ecf"
+    },
+    "tools/check_docs.py": {
+      "bytes": 2040,
+      "sha256": "7ac0584afc4479f233932075a00c11a24385e0f2e7355ee5784053d67004e543"
+    },
+    "tools/check_handoff.py": {
+      "bytes": 3443,
+      "sha256": "9618da0bb05c748729d874f6ea73079b5bf729ed7126a46a1ee35a585820cacf"
+    },
+    "tools/check_live_environment.py": {
+      "bytes": 2574,
+      "sha256": "b1953b426be93dc5e11ee6e73226d0b147366557553786582ed66bfa1751ce96"
+    },
+    "tools/export_course_assets.mjs": {
+      "bytes": 1428,
+      "sha256": "ff37352bb19ef9956746d9d171c5ff383c00c94bd718e818d7143664599a7604"
+    },
+    "tools/manifest.py": {
+      "bytes": 2077,
+      "sha256": "03110043f791e2fa7a587db9ac66190146ade29db300910207208b183f24a386"
+    },
+    "tools/migrate_local_runtime.py": {
+      "bytes": 3007,
+      "sha256": "cdfd3d4fa6233db91ccca2d726d52b1e225d697f49830a3aaf8e84add5f16b32"
+    },
+    "tools/prepare_guzheng.py": {
+      "bytes": 1155,
+      "sha256": "211655deabd06ca51d73cbf210ba4436a8ba8df4347b3a080c6ff4e7bebb7a74"
+    },
+    "tools/recording-journey-notes.md": {
+      "bytes": 23232,
+      "sha256": "33c4ad879e675d8a4116a1a9ba473ea1cc2b759857c6ee4a3e2c85c9e36e0e0a"
+    },
+    "tools/render_flowcharts.mjs": {
+      "bytes": 5817,
+      "sha256": "88e1374d2db53b4de6bbef73afd5ef639d3b0ab6dfb40e681ca86b6a7ca29b08"
+    },
+    "tools/requirements-contracts.txt": {
+      "bytes": 20,
+      "sha256": "48ee7d1db1cfddbb445bdff4adca44ee15724e2d52b531d9d5bb7c77e2f1455f"
+    },
+    "tsconfig.json": {
+      "bytes": 258,
+      "sha256": "653bda3fcd267a1e047758fc93d3f6bf91083ca939c038c104da26b9f70b75a7"
+    },
+    "vite.config.ts": {
+      "bytes": 156,
+      "sha256": "8a8e5303be5a8a705a3a8488ff1e424188200e0cd38efc0a06fa00b8cc4d74e9"
+    },
+    "停止乐启MeloStart4.0.bat": {
+      "bytes": 94,
+      "sha256": "ccdd13eaa21be3b6db9c0d9f915782b47c93a599292161d9819f239932938886"
+    },
+    "启动乐启MeloStart4.0.bat": {
+      "bytes": 146,
+      "sha256": "7acc49da9112d5aa223e86145396c0a0bb1c53eeb3c326c586290fa2b1270333"
+    }
+  }
+}
