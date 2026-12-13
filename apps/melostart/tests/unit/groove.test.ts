@@ -1,7 +1,7 @@
 import {test} from 'node:test';import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';import vm from 'node:vm';
 import {sourceGroove} from '../../src/groove.ts';import {compile} from '../../src/audio.ts';
-const root=new URL('../../',import.meta.url),old=new URL('../点拍_交互重建版_20261205/',root);
+const root=new URL('../../',import.meta.url),old=new URL('tests/fixtures/legacy-baseline/',root);
 const context:any={console};context.window=context;vm.createContext(context);
 for(const f of ['utils','synth-engine','kits','demo-loops','chord-rules','legacy-patterns','meter-groove'])vm.runInContext(readFileSync(new URL('public/legacy/'+f+'.js',root),'utf8'),context);
 (globalThis as any).window=context;
@@ -26,4 +26,4 @@ test('recorded preset playback uses complete multi-bar events, not overview bits
 });
 
 test('7/8 and 11/8 fill every style and three presets with bounded events',()=>{for(const style of context.DM.grooves.STYLES)for(let i=0;i<3;i++)for(const meter of ['7/8','11/8']){const g=sourceGroove(style.id,i,meter);assert.equal(g.barTicks,Number(meter.split('/')[0])*48);assert.ok(g.events.length);assert.ok(g.events.every(e=>e.tick>=0&&e.tick<g.barTicks*g.bars));}});
-test('existing chord styles retain old-meter event output after odd-meter extension',()=>{const original:any={console,DM:{}};original.window=original;vm.createContext(original);vm.runInContext(readFileSync(new URL('public/legacy/demo-loops.js',root),'utf8'),original);vm.runInContext(readFileSync(new URL('public/legacy/chord-rules.js',new URL('../乐启MeloStart3.3/',root)),'utf8'),original);for(const meter of ['2/4','3/4','4/4','5/4','6/4','6/8','9/8','12/8'])for(const style of context.DM.grooves.STYLES){const s={bpm:90,meter,style:style.id},c={root:0,bass:0,intervals:[0,4,7]};const a:any[]=[],b:any[]=[];for(let half=0;half<24;half++){context.ChordRules.emit(s,c,half,0,(...x:any[])=>a.push(x));original.ChordRules.emit(s,c,half,0,(...x:any[])=>b.push(x));}assert.deepEqual(a,b);}});
+test('existing chord styles retain old-meter event output after odd-meter extension',()=>{const original:any={console,DM:{}};original.window=original;vm.createContext(original);vm.runInContext(readFileSync(new URL('public/legacy/demo-loops.js',root),'utf8'),original);vm.runInContext(readFileSync(new URL('tests/fixtures/legacy-baseline/v3.3/chord-rules.js',root),'utf8'),original);for(const meter of ['2/4','3/4','4/4','5/4','6/4','6/8','9/8','12/8'])for(const style of context.DM.grooves.STYLES){const s={bpm:90,meter,style:style.id},c={root:0,bass:0,intervals:[0,4,7]};const a:any[]=[],b:any[]=[];for(let half=0;half<24;half++){context.ChordRules.emit(s,c,half,0,(...x:any[])=>a.push(x));original.ChordRules.emit(s,c,half,0,(...x:any[])=>b.push(x));}assert.deepEqual(a,b);}});

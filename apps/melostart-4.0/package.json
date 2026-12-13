@@ -1,0 +1,26 @@
+{
+  "name": "melostart",
+  "version": "4.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "test:unit": "node --experimental-strip-types --test tests/unit/*.test.ts",
+    "test:e2e": "npm run test:release",
+    "contracts": "python tools/build_contracts.py && python tools/check_contracts.py",
+    "test:release": "node tests/version-port-guard.mjs && node tests/version-snapshot.mjs && node tests/chord-relaxed-and-demo.mjs && node tests/demo-target-consistency.mjs && node tests/ensemble-reference-review.mjs && node tests/recording-workshops.mjs && node tests/workshop-new-sections.mjs",
+    "test:theory": "node tests/theory-entry.mjs && node tests/theory-navigation.mjs && node tests/theory-offline.mjs && node tests/theory-rhythm-journey.mjs && node tests/theory-journey.mjs && node tests/theory-lab.mjs && node tests/theory-practice-recovery.mjs && node --experimental-strip-types tests/theory-hands-on.mjs && node tests/rhythm-dotted.mjs && node tests/play-confirmation.mjs",
+    "test:learning": "node tests/learning-journey.mjs"
+  },
+  "devDependencies": {
+    "json-schema-to-typescript": "^16.0.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
+  },
+  "dependencies": {
+    "ajv": "^8.20.0",
+    "ajv-formats": "^3.0.1"
+  }
+}

@@ -1,0 +1,7 @@
+PASS scored trial 1 1 100
+PASS scored trial 1 2 100
+PASS scored trial 2 1 100
+PASS scored trial 2 2 100
+PASS scored trial 3 1 100
+PASS scored trial 4 1 100
+PASS first theory chapter: six scored physical-input protocol tasks, metronome audio, no-input guard and cancellation

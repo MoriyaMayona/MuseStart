@@ -1,0 +1,26 @@
+{
+  "version": "3.8.0",
+  "build": "passed",
+  "unitTests": {
+    "passed": 138,
+    "failed": 0
+  },
+  "backend": {
+    "passed": 21,
+    "skipped": 1
+  },
+  "contracts": 35,
+  "releaseRegression": "passed",
+  "theoryEntryAndRecovery": "passed",
+  "migration": "98 projects (4 personal), 31 lessons; all original documents and configuration match",
+  "liveAI": "DeepSeek answer and Doubao 3 audio frames received",
+  "browser": "3.8 title and storage connected; opening waits user click; serial user selection required",
+  "humanASR": "pending",
+  "physicalHardware": "pending",
+  "humanListening": "pending",
+  "zipCreated": false,
+  "historicalEvidence": "version-3.7 retained; not relabelled as current tests",
+  "sourceStaticFilesUnchanged": 202,
+  "temporaryDatabasesCleaned": true,
+  "dependencies": "independent local node_modules; runtime private; no copied old logs"
+}

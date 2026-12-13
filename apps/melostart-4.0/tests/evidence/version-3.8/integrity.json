@@ -1,0 +1,20 @@
+{
+  "version": "3.8.0",
+  "sourceStaticFilesChecked": 202,
+  "original3_7Unchanged": true,
+  "migratedProjectsStillIdenticalAfterOpen": 98,
+  "currentProjectCount": 98,
+  "newBlankAfterBrowserOpen": 0,
+  "nodeModulesIndependent": true,
+  "zipCreated": false,
+  "browser": {
+    "url": "http://127.0.0.1:8793/?v=3.8",
+    "title": "乐启 MeloStart 3.8",
+    "storageConnected": true,
+    "openingRequiresClick": true,
+    "hardwareNeedsPortSelection": true
+  },
+  "runtimeExcludedFromStaticManifest": true,
+  "python": "3.12.5",
+  "node": "v24.14.1"
+}

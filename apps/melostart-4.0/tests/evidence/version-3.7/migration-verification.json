@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-13",
+  "source": "3.6/runtime",
+  "target": "3.7/runtime",
+  "projectsCopied": 96,
+  "personalProjects": 4,
+  "teachingProjects": 92,
+  "historyRows": 72,
+  "lessons": 19,
+  "projectDocumentsIdentical": true,
+  "otherPersistentTablesIdentical": true,
+  "integrity": "ok",
+  "staleDestinationLeasesCleared": 96,
+  "textLive": {
+    "httpStatus": 200,
+    "answerReceived": true
+  },
+  "voiceLive": {
+    "sessionCreated": true,
+    "audioFrames": 4,
+    "error": null
+  },
+  "browser": {
+    "url": "http://127.0.0.1:8793/?v=3.7",
+    "title": "乐启 MeloStart 3.7",
+    "storageConnected": true,
+    "openingAudioNeedsUserClick": true
+  },
+  "originalDatabaseRetained": true,
+  "backupUnderRuntime": true,
+  "credentialsInDocumentation": false
+}

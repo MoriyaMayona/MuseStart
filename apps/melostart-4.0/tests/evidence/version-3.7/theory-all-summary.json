@@ -1,0 +1,46 @@
+{
+  "version": "3.7.0",
+  "date": "2026-12-13",
+  "task": "I86",
+  "status": "autoPassed; manual acceptance pending",
+  "performance": {
+    "P11Before": 41,
+    "P11Now": 4,
+    "removed": 37,
+    "totalNow": 75
+  },
+  "theory": {
+    "chapters": 8,
+    "units": 32,
+    "postFirstChapterUnits": 28,
+    "postFirstChapterTrials": 33,
+    "allSimulatedTargetTrials100": true,
+    "firstChapterRegressionTrials": 6
+  },
+  "unitTests": {
+    "passed": 138,
+    "failed": 0
+  },
+  "backend": {
+    "passed": 21,
+    "skipped": 1
+  },
+  "releaseRegression": "passed",
+  "recovery": "passed: actual inputs vs demo, wrong matrix, reload",
+  "boundaries": "all32 explicit skips, entry no menu, next unit/chapter/final, fresh source versions",
+  "audio": "actual WebAudio nonzero; human listening pending",
+  "hardware": "actual decoder protocol simulation; physical board pending",
+  "voice": "mock cloud transport; real ASR pending",
+  "liveService": {
+    "apiRevision": "3.7.0",
+    "ready": true,
+    "backendReloaded": true,
+    "userTabReload": "blocked Windows1909; user refresh required"
+  },
+  "credentials": "not included",
+  "notes": [
+    "historical source and personal projects retained",
+    "CUA kernel and default shell startup blocked by Windows1909 near end; authorized workspace operations completed with elevated runner",
+    "no handoff zip requested or created"
+  ]
+}

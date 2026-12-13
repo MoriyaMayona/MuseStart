@@ -1,0 +1,11 @@
+import fs from 'node:fs/promises';
+import {performanceCourses,exerciseBank} from '../src/performance-lesson.ts';
+import {performanceSections,theoryUnits} from '../src/course-outline.ts';
+import {theoryCurriculum} from '../src/theory-curriculum.ts';
+import {theoryPractice} from '../src/theory-practice.ts';
+const version=JSON.parse(await fs.readFile(new URL('../package.json',import.meta.url),'utf8')).version;
+const save=(name,data)=>fs.writeFile(new URL('../docs/课程资料/'+name,import.meta.url),JSON.stringify(data,null,2)+'\n');
+await save('演奏教学_课程资产.json',{version,note:'当前实现快照；75组，P11四组；P18退役，保留既有确认旋律和和弦。',courses:performanceCourses.map(c=>({...c,sections:performanceSections(c.id),exercises:exerciseBank(c.id)}))});
+await save('乐理教学_课程与曲例资产.json',{version,flow:['讲解','一次听辨与回答','实体实操与评分','回听或继续'],chapters:theoryCurriculum,practice:theoryPractice});
+await save('乐理教学_小节讲解资产.json',{version,readiness:'implemented; real hardware and human listening pending',units:theoryUnits});
+console.log(JSON.stringify({version,performanceCourses:performanceCourses.length,performanceGroups:performanceCourses.reduce((n,c)=>n+exerciseBank(c.id).length,0),theoryUnits:Object.values(theoryCurriculum).flat().length,practiceTrials:Object.values(theoryPractice).flat(2).length}));

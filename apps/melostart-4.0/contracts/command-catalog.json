@@ -1,0 +1,488 @@
+{
+  "schemaVersion": 1,
+  "commands": [
+    {
+      "name": "status.get",
+      "origins": [
+        "assistant",
+        "text",
+        "ui",
+        "shortcut"
+      ],
+      "guard": "any",
+      "persistent": false,
+      "revisionScope": "session"
+    },
+    {
+      "name": "lessons.list",
+      "origins": [
+        "assistant",
+        "text",
+        "ui",
+        "shortcut"
+      ],
+      "guard": "any",
+      "persistent": false,
+      "revisionScope": "session"
+    },
+    {
+      "name": "navigation.propose",
+      "origins": [
+        "assistant",
+        "text",
+        "ui",
+        "shortcut"
+      ],
+      "guard": "safe",
+      "persistent": false,
+      "revisionScope": "session"
+    },
+    {
+      "name": "navigation.cancel",
+      "origins": [
+        "assistant",
+        "text",
+        "ui",
+        "shortcut"
+      ],
+      "guard": "any",
+      "persistent": false,
+      "revisionScope": "session"
+    },
+    {
+      "name": "mode.enter",
+      "origins": [
+        "assistant",
+        "text",
+        "ui",
+        "shortcut"
+      ],
+      "guard": "safe",
+      "persistent": false,
+      "revisionScope": "session"
+    },
+    {
+      "name": "lesson.report",
+      "origins": [
+        "assistant",
+        "text",
+        "ui",
+        "shortcut"
+      ],
+      "guard": "lesson",
+      "persistent": true,
+      "revisionScope": "lesson"
+    },
+    {
+      "name": "lesson.explanation",
+      "origins": [
+        "assistant",
+        "text",
+        "ui",
+        "shortcut"
+      ],
+      "guard": "lesson",
+      "persistent": false,
+      "revisionScope": "session"
+    },
+    {
+      "name": "recording.prepare",
+      "origins": [
+        "assistant",
+        "text",
+        "ui",
+        "shortcut"
+      ],
+      "guard": "stopped",
+      "persistent": false,
+      "revisionScope": "session"
+    },
+    {
+      "name": "transport.play",
+      "origins": [
+        "assistant",
+        "text",
+        "ui",
+        "shortcut"
+      ],
+      "guard": "playable",
+      "persistent": false,
+      "revisionScope": "session"
+    },
+    {
+      "name": "transport.pause",
+      "origins": [
+        "assistant",
+        "text",
+        "ui",
+        "shortcut"
+      ],
+      "guard": "playing",
+      "persistent": false,
+      "revisionScope": "session"
+    },
+    {
+      "name": "transport.stop",
+      "origins": [
+        "assistant",
+        "text",
+        "ui",
+        "shortcut"
+      ],
+      "guard": "any",
+      "persistent": false,
+      "revisionScope": "session"
+    },
+    {
+      "name": "playback.select",
+      "origins": [
+        "assistant",
+        "text",
+        "ui",
+        "shortcut"
+      ],
+      "guard": "safe",
+      "persistent": false,
+      "revisionScope": "session"
+    },
+    {
+      "name": "tracks.select",
+      "origins": [
+        "assistant",
+        "text",
+        "ui",
+        "shortcut"
+      ],
+      "guard": "safe",
+      "persistent": false,
+      "revisionScope": "session"
+    },
+    {
+      "name": "project.create",
+      "origins": [
+        "assistant",
+        "text",
+        "ui",
+        "shortcut"
+      ],
+      "guard": "safe",
+      "persistent": true,
+      "revisionScope": "newProject"
+    },
+    {
+      "name": "project.open",
+      "origins": [
+        "assistant",
+        "text",
+        "ui",
+        "shortcut"
+      ],
+      "guard": "safe",
+      "persistent": false,
+      "revisionScope": "session"
+    },
+    {
+      "name": "project.saveAs",
+      "origins": [
+        "assistant",
+        "text",
+        "ui",
+        "shortcut"
+      ],
+      "guard": "safe",
+      "persistent": true,
+      "revisionScope": "project"
+    },
+    {
+      "name": "section.create",
+      "origins": [
+        "assistant",
+        "text",
+        "ui",
+        "shortcut"
+      ],
+      "guard": "safe",
+      "persistent": true,
+      "revisionScope": "project"
+    },
+    {
+      "name": "section.select",
+      "origins": [
+        "assistant",
+        "text",
+        "ui",
+        "shortcut"
+      ],
+      "guard": "safe",
+      "persistent": false,
+      "revisionScope": "session"
+    },
+    {
+      "name": "section.clone",
+      "origins": [
+        "assistant",
+        "text",
+        "ui",
+        "shortcut"
+      ],
+      "guard": "safe",
+      "persistent": true,
+      "revisionScope": "project"
+    },
+    {
+      "name": "arrangement.set",
+      "origins": [
+        "assistant",
+        "text",
+        "ui",
+        "shortcut"
+      ],
+      "guard": "safe",
+      "persistent": true,
+      "revisionScope": "project"
+    },
+    {
+      "name": "takes.list",
+      "origins": [
+        "assistant",
+        "text",
+        "ui",
+        "shortcut"
+      ],
+      "guard": "any",
+      "persistent": false,
+      "revisionScope": "session"
+    },
+    {
+      "name": "take.adopt",
+      "origins": [
+        "assistant",
+        "text",
+        "ui",
+        "shortcut"
+      ],
+      "guard": "safe",
+      "persistent": true,
+      "revisionScope": "project"
+    },
+    {
+      "name": "layer.select",
+      "origins": [
+        "assistant",
+        "text",
+        "ui",
+        "shortcut"
+      ],
+      "guard": "safe",
+      "persistent": false,
+      "revisionScope": "session"
+    },
+    {
+      "name": "layer.mix",
+      "origins": [
+        "assistant",
+        "text",
+        "ui",
+        "shortcut"
+      ],
+      "guard": "safe",
+      "persistent": true,
+      "revisionScope": "project"
+    },
+    {
+      "name": "edit.clear",
+      "origins": [
+        "assistant",
+        "text",
+        "ui",
+        "shortcut"
+      ],
+      "guard": "safe",
+      "persistent": true,
+      "revisionScope": "project"
+    },
+    {
+      "name": "edit.undo",
+      "origins": [
+        "assistant",
+        "text",
+        "ui",
+        "shortcut"
+      ],
+      "guard": "safe",
+      "persistent": true,
+      "revisionScope": "project"
+    },
+    {
+      "name": "edit.quantizePreview",
+      "origins": [
+        "assistant",
+        "text",
+        "ui",
+        "shortcut"
+      ],
+      "guard": "safe",
+      "persistent": false,
+      "revisionScope": "session"
+    },
+    {
+      "name": "parameter.set",
+      "origins": [
+        "assistant",
+        "text",
+        "ui",
+        "shortcut"
+      ],
+      "guard": "parameter",
+      "persistent": false,
+      "revisionScope": "session"
+    },
+    {
+      "name": "matrix.respond",
+      "origins": [
+        "assistant",
+        "text",
+        "ui",
+        "shortcut"
+      ],
+      "guard": "matrix",
+      "persistent": false,
+      "revisionScope": "session"
+    },
+    {
+      "name": "lesson.copyToProject",
+      "origins": [
+        "assistant",
+        "text",
+        "ui",
+        "shortcut"
+      ],
+      "guard": "lesson",
+      "persistent": true,
+      "revisionScope": "newProject"
+    },
+    {
+      "name": "performance.convertPreview",
+      "origins": [
+        "assistant",
+        "text",
+        "ui",
+        "shortcut"
+      ],
+      "guard": "safe",
+      "persistent": false,
+      "revisionScope": "session"
+    },
+    {
+      "name": "performance.convertCommit",
+      "origins": [
+        "assistant",
+        "text",
+        "ui",
+        "shortcut"
+      ],
+      "guard": "safe",
+      "persistent": true,
+      "revisionScope": "project"
+    },
+    {
+      "name": "export.project",
+      "origins": [
+        "assistant",
+        "text",
+        "ui",
+        "shortcut"
+      ],
+      "guard": "snapshot",
+      "persistent": false,
+      "revisionScope": "session"
+    },
+    {
+      "name": "export.audio",
+      "origins": [
+        "assistant",
+        "text",
+        "ui",
+        "shortcut"
+      ],
+      "guard": "snapshot",
+      "persistent": false,
+      "revisionScope": "session"
+    },
+    {
+      "name": "import.validate",
+      "origins": [
+        "assistant",
+        "text",
+        "ui",
+        "shortcut"
+      ],
+      "guard": "safe",
+      "persistent": false,
+      "revisionScope": "session"
+    },
+    {
+      "name": "import.commit",
+      "origins": [
+        "assistant",
+        "text",
+        "ui",
+        "shortcut"
+      ],
+      "guard": "safe",
+      "persistent": true,
+      "revisionScope": "project"
+    },
+    {
+      "name": "job.cancel",
+      "origins": [
+        "assistant",
+        "text",
+        "ui",
+        "shortcut"
+      ],
+      "guard": "any",
+      "persistent": false,
+      "revisionScope": "session"
+    },
+    {
+      "name": "lease.takeover",
+      "origins": [
+        "ui"
+      ],
+      "guard": "stopped",
+      "persistent": false,
+      "revisionScope": "session"
+    },
+    {
+      "name": "input.dispatch",
+      "origins": [
+        "hardware",
+        "ui",
+        "keyboard",
+        "test"
+      ],
+      "guard": "input",
+      "persistent": false,
+      "revisionScope": "session"
+    },
+    {
+      "name": "capture.checkpoint",
+      "origins": [
+        "engine"
+      ],
+      "guard": "capture",
+      "persistent": true,
+      "revisionScope": "capture"
+    },
+    {
+      "name": "recording.finalize",
+      "origins": [
+        "engine"
+      ],
+      "guard": "finalizing",
+      "persistent": true,
+      "revisionScope": "project"
+    }
+  ]
+}

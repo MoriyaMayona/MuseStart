@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "cases": [
+    "voice entry without menu",
+    "sixth mode heading",
+    "R cannot record in planner",
+    "P single cannot confirm",
+    "compound goal time and topic",
+    "voice start waits physical double",
+    "actual metronome task through decoder",
+    "measured result stored separately",
+    "double resumes study plan",
+    "daily review and completed plan",
+    "song-specific chord task",
+    "reload profile and evidence",
+    "short time rejected without replacing plan",
+    "unsupported song does not invent evaluation",
+    "replace pause return",
+    "original project untouched",
+    "explicit course proposal takes precedence",
+    "manual navigation pauses plan",
+    "real recording task with null score",
+    "recording completion returns plan"
+  ],
+  "voice": "mock cloud transport; real ASR pending",
+  "hardware": "decoder simulation; physical board pending",
+  "humanListening": "pending"
+}

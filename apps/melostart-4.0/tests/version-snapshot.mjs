@@ -1,0 +1,2 @@
+import {startTestApp} from './app-harness.mjs';import assert from 'node:assert/strict';
+const app=await startTestApp();try{const status=await (await fetch(app.url+'api/status')).json(),html=await(await fetch(app.url)).text();assert.equal(status.apiRevision,'4.0.0');assert.match(html,/<title>乐启 MeloStart 4\.0<\/title>/);assert.ok(status.ready);console.log(JSON.stringify({version:status.apiRevision,title:'乐启 MeloStart 4.0',isolatedRuntime:true,ready:status.ready,zipCreated:false}));}finally{app.close();}

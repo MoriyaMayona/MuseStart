@@ -1,0 +1,19 @@
+{
+  "version": "3.8.0",
+  "ready": true,
+  "configured": true,
+  "textConfigured": true,
+  "storageRootMatches": true,
+  "textLive": {
+    "httpStatus": 200,
+    "answerReceived": true
+  },
+  "voiceLive": {
+    "sessionCreated": true,
+    "audioFrames": 3,
+    "errorCode": null,
+    "passed": true
+  },
+  "microphoneUsed": false,
+  "humanListening": "pending"
+}

@@ -1,0 +1,46 @@
+{
+  "version": "3.6.0",
+  "date": "2026-12-11",
+  "sourceVersion": "3.5",
+  "sourceTextFilesChecked": 323,
+  "sourceChanged": [],
+  "courseJsonUnchanged": [
+    "课程资料/乐理教学_小节讲解资产.json",
+    "课程资料/乐理教学_课程与曲例资产.json",
+    "课程资料/演奏教学_课程资产.json"
+  ],
+  "docsBefore": 63,
+  "docsAfter": 31,
+  "mergedRemoved": 39,
+  "retainedMovedOrRewritten": 24,
+  "personalDataCopied": false,
+  "zipCreated": false,
+  "manualSpeechMicrophoneHardware": "pending",
+  "markdownFiles": 29,
+  "localLinksChecked": 58,
+  "brokenLinks": 0,
+  "manifestFiles": 539,
+  "build": "passed",
+  "unit": {
+    "passed": 103,
+    "failed": 0
+  },
+  "contracts": {
+    "passed": 35
+  },
+  "backend": {
+    "passed": 21,
+    "skipped": 1,
+    "failed": 0
+  },
+  "browserScripts": [
+    "version-snapshot.mjs",
+    "section-management-voice.mjs",
+    "entry-multi-parameters.mjs",
+    "new-section-recording-isolation.mjs",
+    "voice-sections-opening-hardware.mjs"
+  ],
+  "browserExitCode": 0,
+  "manifestVerified": 539,
+  "manifestGenerationRetried": true
+}
